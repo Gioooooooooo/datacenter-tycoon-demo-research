@@ -1,0 +1,54 @@
+﻿# DataCenter Tycoon Demo — Reverse-Engineering Research
+
+A reproducible, evidence-led analysis of the installed Windows demo build. This repository documents what can be established from the shipped executable, Unreal package headers, embedded game strings, and public Steam-store imagery. It deliberately distinguishes recovered evidence from inferred mechanics.
+
+## Findings at a glance
+
+- **Game:** DataCenter Tycoon — developer metadata identifies Baqu.
+- **Build:** Unreal Engine 5.8 Windows Shipping build (`++UE5+Release-5.8-CL-58210709`).
+- **Native executable:** 177,851,136-byte AMD64 PE32+ binary.
+- **Debug-symbol boundary:** executable references `AITycoonDemo-Win64-Shipping.pdb` (RSDS, age 1, GUID `ab677652-2a43-487b-d12a-b102081f0fb7`); that PDB is absent. Ghidra explicitly skipped PDB processing. A full Ghidra analysis attempt hit its 600-second timeout.
+- **String evidence:** 6,913 unique matching game-domain strings were recovered from native PE sections. They expose names and help text for racks, compute roles, projects/products, cloud contracts/SLAs, reputation, mining, the AI platform, staff, cooling/power, automation, and Project AGI.
+- **Package evidence:** PAK and IoStore headers were inspected. The IoStore TOC exposes a 3,951 entry-count field and 9,504 compressed-block-count field; entries have not yet been enumerated.
+- **Visual evidence:** one installed splash asset plus 23 official Steam-store screenshots are catalogued. Steam screenshots are external references, not captures from the installed demo session.
+
+## What is in this repository
+
+| File | Contents |
+|---|---|
+| `DECOMPILATION_LIMIT.md` | Concrete boundary of native decompilation, missing PDB evidence, Ghidra timeout, and package-tool limits |
+| `PDB_DEBUG_METADATA.md` | RSDS record and PDB identity |
+| `NATIVE_BINARY_ANALYSIS.md` | PE sections, imports, debug records, and string-analysis observations |
+| `ENTRYPOINT_DISASSEMBLY.txt` | Real x64 instruction disassembly excerpt at the PE entry point |
+| `GAME_SPECIFIC_STRINGS.md` | 6,913 matching strings recovered from `.rdata`, `_RDATA`, and `.data` |
+| `SYSTEMS_AND_MECHANICS.md` | Evidence-backed index of game systems and mechanic text |
+| `GAME_LOOP.md` | Behavioral reconstruction, with confidence boundaries and explicit caveats |
+| `PACKAGE_ANALYSIS.md` / `PACKAGE_HEADER_EVIDENCE.md` | PAK/IoStore header observations and extraction status |
+| `ASSET_CATALOG.md` | Packaged asset inventory status and missing metadata |
+| `UI_AND_MODELS.md` | UI identifiers, visible screen concepts, mesh evidence, and screenshot status |
+| `Screenshots/` | Installed splash and sourced Steam-store visual references |
+| `*.py` | Small local analysis scripts used to inspect PE metadata and extract strings |
+
+## How far can the demo be decompiled?
+
+**Native machine code:** yes, partially. PE headers, sections, imports, debug metadata, strings, and instruction disassembly are recoverable. A decompiler can produce approximate C-like pseudocode for functions once a suitable analysis database and function boundaries are available.
+
+**Original C++ source:** no. The matching PDB is not shipped, source files are absent, and Ghidra's first full analysis timed out after 600 seconds. Decompiled output cannot restore original comments, source formatting, local names, macros/templates, or exact source structure. The current repository does not claim a full gameplay-function decompilation.
+
+**Blueprints and assets:** not yet. The installed build uses IoStore containers. Headers were inspected, but a compatible Unreal 5.8 TOC parser/extractor was not available in the environment. The `.sig` file alone is not proof of encryption; no keys were guessed and no DRM or encryption bypass was attempted. No `.uasset`/`.umap` extraction is claimed.
+
+**Gameplay behavior:** help/localization strings support a detailed behavioral reconstruction, but exact tick order, formulas, edge cases, and demo feature reachability remain unverified without parsed assets or a working play session.
+
+See `DECOMPILATION_LIMIT.md` for the detailed proof and `GAME_LOOP.md` for the reconstructed systems.
+
+## Reproducibility
+
+The included Python scripts use local installed binaries and standard PE/disassembly tooling to inspect the executable. Paths in the scripts currently point to the observed Steam installation; adjust them for another machine. No game executable, proprietary container payload, credentials, or decryption key is included.
+
+## Provenance and rights
+
+`Screenshots/Splash.png` is converted from the installed demo's splash bitmap. `Screenshots/Steam_Reference/` contains official screenshots retrieved from the game's public Steam store page; they are clearly identified as external references and are not claimed as locally captured demo output. Game assets, screenshots, trademarks, and product names remain the property of their respective rights holders. This private research repository is for analysis and documentation, not redistribution of the game.
+
+## Status
+
+The current milestone is **binary reconnaissance + game-system reconstruction + proof of decompilation limits**. Full native function analysis and Unreal asset enumeration remain open work items.

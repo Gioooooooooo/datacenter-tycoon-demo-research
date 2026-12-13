@@ -1,0 +1,2004 @@
+# Game-domain strings recovered from the Shipping executable
+
+Method: read-only scan of PE `.rdata`, `_RDATA`, and `.data` for printable ASCII/UTF-16LE strings. These are embedded identifiers, UI/diagnostic format strings, and metadata; not complete code or proof that each feature is reachable in this demo.
+
+- Unique matching strings: **6,913**
+
+## Product identity (7 strings)
+
+- `# session %s | DataCenter Tycoon %s %s%s | %s, %d cores, %.0f GB | %s | %dx%d, preset %d (-1 custom), screen %% %.0f, fps limit %.0f | hitch > %.0f ms`
+- `DataCenter Tycoon`
+- `DataCenter Tycoon has 12 company levels. Your XP counts under the new thresholds and every location has a minimum level, so your company moved up from level {0} to level {1} ("{2}").`
+- `DatacenterCard`
+- `DatacenterCell`
+- `Get DataCenter Tycoon on Steam: company menu`
+- `Playing DataCenter Tycoon`
+## Economy / contracts / progression (576 strings)
+
+- `%.2f $/s (expected %.2f), paid %lld $, last minutes: income %lld / expense %lld`
+- `%.2f -> %.2f $/min, automatic income %lld -> %lld`
+- `%d / %d offers, %d / %d contracts, %d / %d racks rented, reputation %.2f / %.2f`
+- `%d live, %.1f $/min, automatic income %lld / %d, %lld`
+- `%d mails (tutorial %d, level-up %d, research %d, upgrade %d), tutorial step %d/%d`
+- `%d mails, tutorial %d / %d (+%d after the load), %d`
+- `%lld (expected %lld, running costs so far %lld, automatic income %lld = rewards %lld + products %lld %+lld)`
+- `%s, price %lld (expected %lld), work %.0f, rack cap %d`
+- `%s.Researcher`
+- `'%s' quality %.3f (avg %.3f), speed %.2f, viral %.2f, flop %.2f, benchmark %.1f; XP %lld (expected %lld + up to %lld from products), mail %s`
+- `(upgraded to SSL)`
+- `(via h1 upgrade)`
+- `+15 % on the AI platform and cloud contracts; -10 % anywhere else.`
+- `.$/Script/TakeTrackRecorders`
+- `1 to 5 stars. Fulfilled contracts raise it (research most), broken or cancelled ones lower it. More stars: more and bigger offers, better pay, research contracts from 2 stars, enterprise customers, and from 3 stars your hot spares (group F) step in for a rente`
+- `<key action="Upgrade"/> upgrades a rack in place.`
+- `A flop would also cost {0} {1} of its revenue ({2} now)`
+- `A flopped Bold update costs the product {0} of its revenue. Safe and Balanced updates cannot lose revenue.`
+- `A loan is paid back every minute from your revenue.`
+- `A product's revenue fades with its hype. Once it shows "Update ready", update it at the flatscreen: {Path}`
+- `A strip carries {0} kW; upgraded {1} kW. Big loads get a line of their own: a second source with its own strip.`
+- `A training gets free racks after products and updates.`
+- `above that its racks slow down. {Upgrade} on the strip makes it {Next} (from level {NextLevel})`
+- `accept an offer your free racks can serve ({Offers} open)`
+- `ACH_INCOME_100M`
+- `ACH_INCOME_10M`
+- `ACH_INCOME_1B`
+- `ACH_INCOME_1M`
+- `ACH_INCOME_20M`
+- `ACH_INCOME_50M`
+- `ACH_INCOME_5M`
+- `ActAgiResearch`
+- `ActionPrice`
+- `ADCTWallRevenueBoard`
+- `AI platform`
+- `AI platform demand`
+- `AI platform ready`
+- `AI platform: its users want {0} tok/s, the pool gives {1}`
+- `AI platform: the market grows`
+- `AI platform: users pay {0} more per token`
+- `All revenue plaques are unlocked.`
+- `All revenue plaques unlocked`
+- `All upgrades are installed.`
+- `All upgrades done`
+- `All {0} plaques unlocked: {1} revenue since the founding`
+- `AllFlashOnlyUpgrade`
+- `Allows to cull debug shapes against the view frustum. This helps in high item number situations but incurs a price on the CPU.`
+- `ALPN: curl offers %s`
+- `An ops manager (Staff) accepts offers by your rules.`
+- `An ops manager takes cloud contracts, switches rack groups and sells coins by your rules (Staff).`
+- `An own model is the requirement for the company's own AI platform.`
+- `an update brings their revenue back.`
+- `and your AI platform.`
+- `Any price`
+- `At most {0} contracts at once`
+- `at most {3} of the revenue. After the term, what is left grows a little every minute.`
+- `Automation.Researcher`
+- `BaseMaxOffers`
+- `BasePrice`
+- `Big companies pay big. +20 % price per token.`
+- `BonusCloudOffers`
+- `Bot hub task: restart tripped Cryo Plants and immersion tanks (with the hub's 6th upgrade)`
+- `Bots: sealed loops (hub upgrade 6)`
+- `BotsUpgrade`
+- `bRequireSearchSampleCoverage`
+- `Broken machines pay {0}, worn ones {1}. Repair them first for the full price.`
+- `Building: move, sell, upgrade, copy`
+- `BuildUpgrade`
+- `BuildUpgradeShort`
+- `BuildUpgradeV2`
+- `Business: AI platform, mining and cloud rental.`
+- `Businesses run whole agents on your platform. +15 % price, 15 % faster growth, +60 % users without marketing.`
+- `Buy its upgrades right in its window.`
+- `Capacity and prices are unchanged.`
+- `CatResearch`
+- `CatUpgrade`
+- `Cloud offers`
+- `Cloud reputation {0} stars: hot spares are active.`
+- `Cloud reputation: {0} stars`
+- `Cloud: enterprise contracts for mainframes with Inference blades`
+- `CloudContracts`
+- `CloudOffers`
+- `Coin prices drop by 40 % and recover slowly towards the end.`
+- `CompanyRevenue`
+- `connection buffer size could not take all data from HTTP Upgrade response header: copied=%zu, datalen=%zu`
+- `Connection: Upgrade, HTTP2-Settings`
+- `Contracts`
+- `Contracts on their SLA right now / running contracts.`
+- `ContractsCard`
+- `ContractsCount`
+- `ContractsEmpty`
+- `ContractsInfoBody`
+- `ContractsInfoTitle`
+- `ContractsTitle`
+- `Copied HTTP/2 data in stream buffer to connection buffer after upgrade: len=%zu`
+- `Costs exceed income. Launch or update products, or switch off spare racks.`
+- `Counted from the start of the stage. Researchers make the points (Staff`
+- `created session via Upgrade`
+- `CustUniResearch`
+- `DA_Build_WallRevenueBoard`
+- `DCTMailsChanged__DelegateSignature`
+- `DCTModelResearchSettings`
+- `DCTUpgradeChain`
+- `DCTUpgrades`
+- `DCTUpgradeSettings`
+- `DCTWallRevenueBoard`
+- `DetailResearch`
+- `Dev-NaniteResearch`
+- `Developers and researchers work {0}`
+- `Developers pay for access. +12 % price per token.`
+- `DisplayPrice`
+- `DoneOfferSkipped`
+- `Each blade's role fits one use: Compute for projects, Inference for the AI platform and the cloud, Mining for mining. The bay tiles in the rack view show the factor.`
+- `EDCTChipTone::Price`
+- `EDCTCloudKind::Research`
+- `EDCTInputAction::Upgrade`
+- `EDCTMailCategory::Research`
+- `EDCTMailCategory::Upgrade`
+- `EDCTMarketEffect::ByteCoinPrice`
+- `EDCTMarketEffect::GreenHashPrice`
+- `EDCTMarketEffect::HypeCoinPrice`
+- `EDCTMilestoneCheck::CloudReputation`
+- `EDCTStaffRole::Researcher`
+- `EffectBonusOffers`
+- `EffectCloudOffers`
+- `EffectInferenceOffers`
+- `EffectOffers`
+- `EmployeeMaxPrice`
+- `EmptyPrice`
+- `Enable Substrate material layering and UI (Experimental). Note: This support is one way; the legacy layer materials auto-upgrade and can only be reversed manually after assets are re-saved.`
+- `ENetCloseResult::Upgrade`
+- `Enterprise contracts`
+- `ERemoteHeapCoverageFlow::TickSubsystem_SharedRequest_HasPendingExclusiveUpgrade`
+- `error on copying HTTP Upgrade response: %d`
+- `eUpgrade`
+- `Events change prices for a while: watch the ticker.`
+- `Every coin in the wallet at today's prices. Nothing is sold by itself: sell on the coin cards.`
+- `Every few minutes an event moves the cloud pay, the coin prices or the AI platform's demand for a while. React on the board: switch groups, rent racks out, sell coins.`
+- `Every revenue step unlocks a free award plaque: {Path}. Revenue counts products, platform, bonuses, coins and cloud`
+- `Every working researcher makes research points (their output per second). Project AGI's Alignment stage needs them.`
+- `Everybody, once. +10 % of the value on launch day, fewer loyal customers, the revenue fades faster.`
+- `Everything built can be moved, sold, upgraded or copied later.`
+- `Everything sells for the price you paid`
+- `Everything sells for the price you paid.`
+- `FastFixRevenueSeconds`
+- `Final.Mails`
+- `FinDevicePrice`
+- `FinRevenueSub`
+- `FirstOfferSeconds`
+- `FixUpgrade`
+- `FixUpgradeOrBranch`
+- `FOnlineStoreV2Null::QueryOffersByFilter User invalid`
+- `ForecastPrice`
+- `Found your AI platform`
+- `Found your AI platform first ({0}).`
+- `Found your own AI platform at the flatscreen ({Use}): {Path} ({Cost})`
+- `Found your own AI platform at the flatscreen: {Path} ({Cost}). It sells your own model's tokens`
+- `Four stages on everything you built: data, a training run, alignment research and a launch. The finale ends the story; after it the endless mode goes on.`
+- `from {0} {0}|plural(one=researcher,other=researchers)`
+- `Fulfilled contracts pay their bonus and raise the reputation; breached ones lower it.`
+- `Fulfilled contracts raise the reputation, breaches lower it. With a good reputation spare racks step in.`
+- `Fulfilled contracts raise the reputation: more stars bring better customers and hot spares.`
+- `Generators and coolers only cost money while they supply a running rack: a price per kW delivered plus a base fee. Distributors, hubs and solar panels are free. Platform campaigns are paid once at the start.`
+- `GetRecentIncome`
+- `GetRevenuePerMinute`
+- `GetRevenuePerSecond`
+- `GetTotalAutomaticIncome`
+- `GigRevenueSeconds`
+- `Give your AI platform more capacity: it turns tokens into money. Or go bigger.`
+- `GoalResearch`
+- `GoalResearcher`
+- `Governments and banks get a region of their own. +25 % price per token, +60 % users without marketing.`
+- `Hackathon! Developers and researchers work {0} as fast for {1}`
+- `HandleMailsChanged`
+- `HeadIncomeSub`
+- `HeadIncomeTip`
+- `HeadResearcher`
+- `Hire a researcher`
+- `Hire a researcher (company menu`
+- `Hire developers or researchers first`
+- `Hire researchers`
+- `Hiring, moods, offers from rivals and people leaving.`
+- `history %d (test project %s), products %d (live %s, earned %lld $, now %.1f $/min), running %d`
+- `HubDronesUpgrade`
+- `HubRangeUpgraded`
+- `HubUpgradeCosts`
+- `HubUpgradesTitle`
+- `Hype fades in ~{0} min, loyal customers stay ~{1} min. Updates add revenue: right after a launch or update almost nothing, {2} once {3} of the hype is gone (UPDATE READY), 100% once all of it is.`
+- `If false, the global tasks complete the root tree execution (even for linked assets). 5.5 behavior.You should upgrade your asset. This option is to help migrate to the new behavior.`
+- `Implementation from research paper "Pannini: A New Projection for Rendering Wide Angle Perspective Images"`
+- `Improve your AI models, not your products: Model Lab trainings up to 2x faster, between trainings they fine-tune your best own model (up to +15 % quality). Better models make new products, updates and your AI platform worth more. Also research for Project AGI.`
+- `Income`
+- `Income stacks up, costs down; the white line is the net. Pick a minute to see its numbers.`
+- `Income vs. expenses`
+- `IncomeLegend`
+- `IncomeLegendCell`
+- `IncomeReferencePerMinute`
+- `Inference blades in a running mainframe open enterprise cloud contracts.`
+- `Inference offers`
+- `It is paid back every minute from your revenue.`
+- `it makes your products better, and your own AI platform runs on it.`
+- `Its range upgrade makes it {0} m.`
+- `KindResearch`
+- `Kpi_Reputation`
+- `KpiRevenue`
+- `L11HeadUpgrade`
+- `L11SubUpgrade`
+- `L11Upgrade`
+- `L11UpgradeAction`
+- `Large sales lower the price: sell in parts.`
+- `Later: the Model Lab (own AI models), your own AI platform and bigger locations.`
+- `Launch pays once, then revenue fades`
+- `Launch result: flop. The product still generates a small revenue every minute.`
+- `Launches, updates and product revenue earn experience (XP). Enough XP raises the company level, from {2} up to {3}.`
+- `launches, updates and product revenue earn money`
+- `launches, updates and revenue earn XP`
+- `Left the offer: the Cloud offers rule is off`
+- `Lesson_Did_Upgrade`
+- `level %d (%lld XP), money +%lld (expected %lld: grant + bonus), level-up mails %d`
+- `level %d, %lld XP (expected %lld + up to %lld from product revenue), hall stage %d`
+- `Level 3 brings pro hardware: upgrade a rack to Tier 3 (look at it: U) or build a new one, fill it with the new parts and get it running.`
+- `LevelPriceScale`
+- `Line limit: every strip and junction carries {0} kW. Above that the racks behind it slow down. The upgrade key on the strip makes it {1} kW (level {2}). Its screen shows the load.`
+- `Logged entries carry EPSOPrecacheResult::Active; the result is upgraded to the actual runtime outcome if the PSO is later used at draw time.`
+- `Logistics_Reputation3`
+- `LogisticsReputation`
+- `LogisticsReputationHint`
+- `Look at something you built to pick it up, move it or sell it for the full price.`
+- `Machines sell without the part you took out of them: its price is kept back. Put the part back in first for the full price.`
+- `MacMiniUpgradeBodyV2`
+- `MacMiniUpgradeSubjectV2`
+- `Mails`
+- `MailScroll`
+- `MailSize`
+- `MailSound`
+- `Managers update their products when they are due. The size follows your tokens and racks; colleagues cover during breaks.`
+- `Market events come every few minutes and change what pays most: cloud offers, the AI platform's demand, coin prices.`
+- `Market events, mining, cloud contracts, the AI platform and the bank.`
+- `Marketing people run your campaigns, developers keep the AI platform stable and build its features, project managers keep your products up to date.`
+- `MaxContracts`
+- `MaxMails`
+- `MaxOffersPerStar`
+- `MaxRevenueShare`
+- `MinReputation`
+- `MissingResearchLater`
+- `Model trained. Next: your own AI platform`
+- `Money, projects, tokens, the AI platform, hype, breakdowns and the overdrive stand still. Building, cabling and selling go on.`
+- `Monitor the running costs (company menu`
+- `More users = more load. Developers (hire them at a workstation) keep the platform stable; low stability costs demand. Spare work raises the price per token and builds the roadmap: features with lasting boosts (company menu`
+- `MulticastUpgradeEffect`
+- `MvUpgradeBodyV2`
+- `MvUpgradeSubject`
+- `NET PROFIT`
+- `New cloud offers pay`
+- `new cloud offers pay more. Running contracts keep their price.`
+- `New offers come every few minutes`
+- `New ones start at {0}. Look at one and press [{4}] to upgrade it.`
+- `Next plaque: {0} (revenue so far: {1}).`
+- `Next step: found your own AI platform at the flatscreen`
+- `nghttp2_session_upgrade2() failed: %s(%d)`
+- `NiagaraVersionUpgradeBase`
+- `No offers`
+- `No offers right now`
+- `No racks, no new tokens: projects and trainings pause. Live products keep earning.`
+- `No racks, no new tokens: projects and trainings pause. Your AI platform lives on stored tokens, then loses users.`
+- `no running costs`
+- `No upgrade graph on deformer (%ls).`
+- `Nothing to manage: the Cloud offers rule is off, no mining yet`
+- `NotUpgradeable`
+- `NumericPrice`
+- `Off: no goal panel, no markers, no highlights, no lesson pop-ups. DataAI mails still arrive in the inbox; progress keeps counting.`
+- `Offers`
+- `Offers come every few minutes and leave after 2-5 (a competitor may take one first). The pay runs per minute while your racks are available, plus a bonus when the contract ends with the promised SLA. Below the SLA you pay 2 % of the pay per point. Training run`
+- `OffersCard`
+- `OffersCount`
+- `OffersEmpty`
+- `OffersFit`
+- `OffersFitCompact`
+- `OffersInfoBody`
+- `OffersInfoTitle`
+- `OffersTitle`
+- `OfferStorage`
+- `One loan at a time. Payments run every minute with your running costs and take at most half of your revenue. If that stretches the term, what is left earns interest, up to the fee of the longest term. Stopping time pauses the loan.`
+- `Only the server can shut products down`
+- `OnMailsChanged`
+- `OnRep_Mails`
+- `Open offers`
+- `Open the AI platform`
+- `OverwhelmedRevenuePerStep`
+- `Paid every minute (running costs, Finance`
+- `ParcelStationUnlockPrice`
+- `ParcelUnlockPriceFact`
+- `Pays {0} when the update is done; the rest adds to {1}'s revenue and fades over ~{2} min (hype ~{3} min`
+- `PendingRevenue`
+- `Pick it up to move it for free; hold the sell key to sell it at full price.`
+- `Platform ({0}). Users pay for every token they use, every minute. This revenue does not decrease like a product's hype.{1}`
+- `Platform price +{0}`
+- `PlatformMarketPriceDetail`
+- `PlatformPrice`
+- `PlatformPriceDetail`
+- `PlatformPriceTip`
+- `PlatformPriceValue`
+- `PlatformRevenueSub`
+- `PlatformRevenueTip`
+- `Press <key action="Interact"/> at the workbench, then hold <key action="Upgrade" hold="1"/> on the rack.`
+- `Price`
+- `price %lld, racks %d, racks working on it %d, work rate %.1f, tokens %lld -> %lld`
+- `Price, once`
+- `Price: {7} tokens`
+- `PriceAccumulator`
+- `PriceBonus`
+- `PriceChip`
+- `PriceHalf`
+- `PriceImpactShare`
+- `PriceMedium`
+- `PricePerToken`
+- `PriceRounding`
+- `PriceSmall`
+- `PriceSteps`
+- `PriceStepSeconds`
+- `PriceText`
+- `PriceTip`
+- `PriceTipBody`
+- `Product launched. {0} was paid on launch day. The remaining revenue is paid every minute and decreases over time.`
+- `QualityExponentPrice`
+- `Racks for new contracts`
+- `Racks in Mining mode mine coins instead of tokens. Coins collect in your wallet; sell them when the price suits you. Mining racks run at full power`
+- `Racks mine coins; sell them when the price is right.`
+- `Racks stop working on {0}, progress is lost. Only {1} of the unused price ({2}) fit into the token storage`
+- `Racks stop working on {0}. The unused part of the price comes back ({1}), progress is lost.`
+- `Racks upgrade in place: look at {Rack} and press {Upgrade}`
+- `Racks upgrade in place; the copy key places a rack with the same parts.`
+- `Racks work on projects; launched products earn money.`
+- `Raise the AI platform's capacity (at the flatscreen: {0}): its users buy tokens every minute.`
+- `Raises the platform's price per token, keeps it stable and builds its roadmap.`
+- `Raises your platform's price per token at once, keeps it stable and builds its roadmap.`
+- `RawPrice`
+- `Recommendation: keep the racks busy with projects, update faded products, switch off racks that are not needed (on the rack) or build cheaper power sources.`
+- `Refused WebSockets upgrade: %d`
+- `RegularPrice`
+- `RegularPriceText`
+- `Rent racks out to cloud customers: training runs, inference bursts, render farms, research. Pay per minute plus a bonus when you keep the promised availability.`
+- `Reputation`
+- `reputation +{1} /`
+- `reputation +{3}`
+- `Research`
+- `Research for Project AGI`
+- `Research points`
+- `research pts/s`
+- `ResearchAgiTip`
+- `ResearchAtStageStart`
+- `ResearchBox`
+- `Researcher`
+- `Researchers`
+- `ResearchFrom`
+- `ResearchPoints`
+- `ResearchRow`
+- `ResearchSlowHintSeconds`
+- `ResearchTipBody`
+- `ResearchTipTitle`
+- `Restarts a tripped Cryo Plant or immersion tank at its restart lever. Needs the hub's Sealed loops upgrade. A machine a player switched off stays off.`
+- `Revenue`
+- `Revenue milestone: {0}`
+- `Revenue minus every running cost - the net chip at the top right.`
+- `Revenue plaques`
+- `Revenue since founding`
+- `Revenue: {4} ({5} now), fading over the next minutes`
+- `RevenueGain`
+- `RevenuePerMinute`
+- `RoleResearcher`
+- `RoleResearcherDescV2`
+- `RoleResearchers`
+- `RoleResearcherTipV2`
+- `Roles: Compute for projects, Inference for the AI platform and the cloud, Mining for mining, Storage for drives. A blade in the wrong use computes less.`
+- `rProduct revenue`
+- `Rules) accepts offers and switches rack groups by your rules.`
+- `Run price`
+- `Running contracts`
+- `Running costs`
+- `Runs the AI platform's campaigns.`
+- `Save {Cost} to found your own AI platform`
+- `SavedSledsMailSubject`
+- `SectionUpgradesTipV2`
+- `Selects shader permutation of the quality of the update of the history in the TSR HistoryUpdate pass currently driven by the sg.AntiAliasingQuality scalability group. For further details about what each offers, you are invited to look at DIM_UPDATE_QUALITY in `
+- `Sell the coins when the price is right.`
+- `Selling, upgrades, cables and what other players build.`
+- `Sells everything that is built, at the price you paid. You see the sum first.`
+- `Send back {0}: +{1} (half the price)`
+- `Served tokens x price`
+- `Server upgrade cannot be used`
+- `Server upgrade does not support multiplex yet, wait`
+- `ServerUpgradeBuildable`
+- `Shortages, hype and crashes move the prices for a while.`
+- `Six upgrades, one after the other. Buy the next one with the button below.`
+- `SizeShortNoIncome`
+- `SmallPlatformRevenue`
+- `Sold back at full price (it was never used)`
+- `SpareMinReputation`
+- `Splitter upgrade to {0} kW ({1} of air)`
+- `SplitterUpgradeCosts`
+- `start a project or feed the AI platform`
+- `Start a project or feed the AI platform.`
+- `Start a project, or raise the AI platform's capacity.`
+- `StartReputation`
+- `StatRevenue`
+- `status %s, %.1f / %.1f tokens/s, load %.0f W / psu %.0f W, cost %.2f $/s`
+- `Step_RoleResearcher_2V2`
+- `Step_RoleResearcher_3`
+- `Step_RoleResearcher_4`
+- `Step_RoleResearcher_5`
+- `Stops its revenue and frees its slot for good.`
+- `Stops the company's time for everybody: money, projects, tokens, the AI platform, hype, breakdowns and the overdrive stand still.`
+- `TaskNeedsUpgrade`
+- `Tasks). With the hub's upgrade Sealed loops ({0}) its drones restart a tripped Cryo Plant or immersion tank at the restart lever.`
+- `The AI platform always runs on the best own model: a better model attracts more users and earns more per token.`
+- `The AI platform is turned off`
+- `The bar is the revenue against the product's best day. An update pays most once it has faded.`
+- `the first storage racks with drives hold them. A water softener lets CDUs change their coolant by themselves, bots turn the valves and do supply runs, researchers join the team and a 30 kW UPS bridges whole rows.`
+- `The flatscreen: projects, models and income are run there.`
+- `The launch hype decreases fast, loyal customers stay longer. The Products tab at the flatscreen shows each product's revenue and its update impact.`
+- `The launch pays at once; then the revenue fades.`
+- `The money arrives at once. The amount plus the fee is paid back every minute with the running costs`
+- `The ops manager takes over the compute market: accepts cloud offers and assigns racks, switches rack groups between projects and mining, sells mined coins. Rules: company menu`
+- `The parts that fit the chosen slot. A bought part lies on the tray until you fit it by hand at the bench; until then it goes back at full price.`
+- `The price a coin needs before they sell, against the average price its coins were mined at (the coin card's "mined at").`
+- `the price climbs`
+- `The racks do the work: more racks, or faster racks, finish sooner. Tokens are only the price of a project.`
+- `The stages run one after the other and need everything you built: storage, fast racks with UPS and buffer tanks, researchers, the AI platform. After the launch comes the endless mode: AGI v2, v3`
+- `The update impact (Products screen) a product must reach before its manager updates it. Below {0} an update is too early and adds less for its tokens; a higher impact adds more, but the revenue dips longer.`
+- `The upgrade did not work - nothing was charged`
+- `Their research points also go to Project AGI.`
+- `then: {Next}. Projects, launches, updates and revenue earn XP.`
+- `They accept cloud offers that pay more than the racks they take earn now and give them racks: idle and mining racks first, never group F (hot spares) or a group set to Hands off.`
+- `They move cloud offers, platform demand and coin prices.`
+- `they move cloud pay, platform demand and coin prices (ticker on the HUD)`
+- `They sell newly mined coins by the rules below, in parts so the price does not slip. The coins already in the wallet when they start (or when this rule is turned on) stay yours.`
+- `This can't be upgraded`
+- `This price is above your token storage ({0}): the pool can never hold it. Build storage first.`
+- `TierLockedUpgrade`
+- `Time is stopped: offers, contracts and their SLA wait until it runs again.`
+- `Time is stopped: prices, difficulty and the racks' coins wait until it runs again.`
+- `To reposition: look at anything you built and press G (by default) to pick it up; G or the left mouse button puts it down at no cost. Hold X to sell it for the full price.`
+- `Today's price and its change over the chart (one market day: 24 company minutes). Prices walk with calm, bull and bear phases around their usual level - they have no lasting trend. Market events push them; big sales press them down.`
+- `TokenCutPriceShare`
+- `TokenOverflowPrice`
+- `Tokens are only the price of a project. The racks do the work: their speed sets the duration.{1}`
+- `TotalAutomaticIncome`
+- `Training runs and enterprise contracts check your storage capacity.`
+- `Twice the viral chance, more flops. A flopped UPDATE costs the product 10 % revenue.`
+- `UDCTUpgradeSettings`
+- `UInAppPurchaseQueryCallbackProxy2::OnInAppPurchaseRead - Getting Cached Offers`
+- `UNiagaraVersionUpgradeBase`
+- `UniResearch`
+- `UnitResearchPoints`
+- `Update flopped: "{0}" v{1} only {2} and lost {4} revenue`
+- `Update. The update brings the revenue back`
+- `UpdateFlopRevenueLoss`
+- `UpdateReadyRevenueShare`
+- `Updates restore a product's revenue:`
+- `upgrade`
+- `Upgrade`
+- `Upgrade ({Upgrade})`
+- `Upgrade a rack`
+- `Upgrade a T3 rack with <key action="Upgrade"/>: its air duct comes off.`
+- `Upgrade it ([{0}]) or plug some racks into another branch.`
+- `Upgrade it to the next tier with <key action="Upgrade"/>.`
+- `Upgrade it: look at it and press [{0}].`
+- `Upgrade it: look at it and press [{4}] (sizes: {5}).`
+- `Upgrade the rack or splitter you look at`
+- `Upgrade to tier 4`
+- `Upgrade to {0}`
+- `Upgrade {0}`
+- `Upgrade {0} ({1}): {2}`
+- `Upgrade {0}: {1}`
+- `Upgrade1`
+- `Upgrade1DescV2`
+- `Upgrade2`
+- `Upgrade2Desc`
+- `Upgrade3`
+- `Upgrade3Desc`
+- `Upgrade4`
+- `Upgrade4Desc`
+- `Upgrade4Short`
+- `Upgrade5DescV4`
+- `Upgrade5V3`
+- `Upgrade6`
+- `Upgrade6Desc`
+- `Upgrade6Short`
+- `Upgrade: %s`
+- `Upgrade: the upgrade key (U by default) makes a rack the next tier in place, a power strip or junction the next size.`
+- `UpgradeAllDone`
+- `UpgradeAllDoneTipV2`
+- `UpgradeBox`
+- `UpgradeCount`
+- `UpgradedHubV2`
+- `UpgradedLevelSequenceBindingReferences`
+- `UpgradeDone`
+- `UpgradedV2`
+- `UpgradeFailed`
+- `UpgradeFooter`
+- `UpgradeFooterHub`
+- `UpgradeFooterStorage`
+- `UpgradeGamepadKey`
+- `UpgradeLaterChip`
+- `UpgradeLevel`
+- `UpgradeMaxTip`
+- `UpgradePart`
+- `UpgradeRack`
+- `UpgradeRow`
+- `Upgrades`
+- `Upgrades in its window: more drones, more range, faster charging, predictive maintenance, faster work at the machines.`
+- `upgrades {2}/{3}`
+- `UpgradeTip`
+- `UpgradeTipBodyStorage`
+- `UpgradeTipBodyV2`
+- `UpgradeTipShort`
+- `UPGRADETLS`
+- `UpgradeTooFar`
+- `UpgradeTrack`
+- `Use them for a project at the flatscreen. Tokens are only the price, the racks do the work.`
+- `Users pay for every token they use, every minute. This revenue does not decrease over time.`
+- `UxAttnOffers`
+- `UxContractsEmptyTitle`
+- `UxOffersEmptyTitle`
+- `UxReqRunPrice`
+- `UxRevenueTip`
+- `UxStartPrice`
+- `UxTipContracts`
+- `UxTipOffers`
+- `UxUpdatePrice`
+- `v%d, %.1f -> %.1f $/min (gain %.1f, %s), momentum %.2f, freshness %.2f, balance ex. automatic income %lld -> %lld`
+- `value %lld $ (%s) -> product %d %s at %.1f $/min (gain %.1f), balance ex. automatic income %lld -> %lld, agents released %s`
+- `ValueResearchLater`
+- `ValueResearchPoints`
+- `Viral payout capped at {0} min of company revenue ({1})`
+- `Waiting for the AI platform`
+- `What the agents use up. Press <key action="Interact"/> at a rack to see its share; hold <key action="Upgrade" hold="1"/> to upgrade it.`
+- `What the mining racks mine per minute at today's prices, and what is left after their power (their share of fuel and cooling). Red: mining loses money right now.`
+- `What the place offers.`
+- `What the running contracts pay per minute at their availability right now.`
+- `What this rack mines per minute at today's price minus its power and cooling share.`
+- `When a product has faded, update it. The flatscreen then shows "Update ready". An update costs {1} of a launch and restores the revenue.`
+- `When it is full, use mining, cloud or the AI platform.`
+- `While your racks' uptime is below what an offer promises, they only take offers up to this SLA. A missed SLA costs a penalty and reputation.`
+- `Whole teams sign up. +10 % price, 20 % faster growth.`
+- `WhyCoinPrice`
+- `With an own model, the company can run its own AI platform ({Path}). Users pay for every token, every minute. There is no hype that fades.`
+- `You got {0} (the price of a CDU) to get your liquid racks going again.`
+- `You got {0} (the price of a substation) to build one.`
+- `You should upgrade your asset. This option is to help migrate to the new behavior.`
+- `Your AI platform runs on this model (your best one).`
+- `Your existing ones got the size their load needs, free of charge ({3} upgraded).`
+- `Your own AI platform grows with its capacity, campaigns and roadmap.`
+- `Your racks work on it; launched products earn money.`
+- `{0} AI platform users`
+- `{0} at {1} of its mined price`
+- `{0} clean cloud contracts in a row`
+- `{0} cloud {0}|plural(one=offer,other=offers)`
+- `{0} is tier {1}. This rack is tier {2}: upgrade it with the button below.`
+- `{0} net profit per minute`
+- `{0} new cloud {0}|plural(one=offer,other=offers)`
+- `{0} only fits the all-flash array (S2). This is a storage array (S1): upgrade it with the button below.`
+- `{0} price per token: dev points left over the load`
+- `{0} research points`
+- `{0} research pts/s`
+- `{0} Start a Small project at the flatscreen. E-Commerce generates revenue fastest. The first launch cannot flop.`
+- `{0} upgraded to {1}`
+- `{0} work on your AI platform: found it first`
+- `{0} {0}|plural(one=contract,other=contracts)`
+- `{0} {0}|plural(one=offer,other=offers)`
+- `{0} {0}|plural(one=researcher,other=researchers)`
+- `{0}: {1} (needs your own AI platform first)`
+- `{0}: {1} {1}|plural(one=rack,other=racks) at {2}/min a rack (pay and bonus), now {3}/min a rack. {4} of {5} {5}|plural(one=offer,other=offers) fit your racks now.`
+- `{Path}: the bank lends up to {Line} at your level, paid back every minute from your revenue. A loan is optional`
+- `{To} for {Price}. Its parts, cables and project stay. Power strips and junctions upgrade the same way to a bigger size`
+- `| %s price %.4f difficulty %.3f value %.3f hash %.0f / network %.0f MH/s (%d racks) %.0f $/min power %.0f $/min wallet %.6f`
+## Datacenter / infrastructure / cooling (6046 strings)
+
+- `!session->server`
+- `"Unspecified" track type`
+- `# session %s | DataCenter Tycoon %s %s%s | %s, %d cores, %.0f GB | %s | %dx%d, preset %d (-1 custom), screen %% %.0f, fps limit %.0f | hitch > %.0f ms`
+- `%.4f Megabytes (%.3f%% of total capacity)`
+- `%d / %d offers, %d / %d contracts, %d / %d racks rented, reputation %.2f / %.2f`
+- `%d cable management entries, %d misc`
+- `%d of %d machines with their condition`
+- `%d of %d modules of storage racks at their slots, %d in old drive bays, %d of %d racks hold their sleds (%d in the file)%s`
+- `%d of %d racks restored (name, power, cables, %d network links, %d laid cable routes, %d hand-laid cables%s)`
+- `%d players, anchor %.0fs, server time %.1fs`
+- `%d racks; %s: %s, %.1f tokens/s, power %s, cooling %s; %s: %s`
+- `%d Tracks`
+- `%s, price %lld (expected %lld), work %.0f, rack cap %d`
+- `%s,Total Time (sec),Average Time (msec),Full Precached,Full Used,Full Usage,Full Missed,Full TooLate,Full Untracked,ShaderOnly Precached,ShaderOnly Used,ShaderOnly Usage,ShaderOnly Missed,Minimal Precached,Minimal Used,Minimal Usage,Minimal Missed`
+- `%s: no cable;`
+- `'%s' mode %d at %s, cable handles %s, focus %s, interaction %s`
+- `(!session->server && session->pending_no_rfc7540_priorities != 1) || (session->server && !session_no_rfc7540_pri_no_fallback(session))`
+- `(Default: 0.1) Sets the tension for the cubic splines of the perlin noise generator.`
+- `(Default: 200ms. Defines the threshold at which clients and servers must be forcibly re-synced during playback.`
+- `(Default: false) Specifies whether to use scoped legacy template evaluation for control rig tracks in Sequencer.`
+- `(Default: true) Enables cubic splines for perlin noise generator.`
+- `(Default: true) Specifies whether control rig tracks compile their legacy template as a back up. When disabled, ControlRig.UseLegacySequencerTemplate has no effect.`
+- `(Default: true) Specifies whether to use legacy template evaluation for control rig tracks in Sequencer.`
+- `(NOTE: Must be power of 2!) The maximum number of packets to cache while waiting for missing packet sequences, before treating missing packets as lost.`
+- `(Server Streaming %s)`
+- `)FRecastTileGenerator`
+- `-1: auto, 1 if TemporalAA is disabled (without TemporalAA the quality is more noticable)`
+- `-CookOnTheFlyServerWaitTime=`
+- `-ServerPID`
+- `-ServerPort`
+- `-SteamServerName=`
+- `.$/Script/TakeTrackRecorders`
+- `.?AUAppendItemFormatsSink@DateTimePatternGenerator@icu_64@@`
+- `.?AUAppendItemNamesSink@DateTimePatternGenerator@icu_64@@`
+- `.?AUAvailableFormatsSink@DateTimePatternGenerator@icu_64@@`
+- `.?AV<lambda_1>@?1???$create@$$V@?$ManagedInstance@V?$unique_ptr@VMachineLearnedBehaviorEvaluator@rl4@@V?$function@$$A6AXPEAVMachineLearnedBehaviorEvaluator@rl4@@@Z@std@@@std@@VMachineLearnedBehaviorNullEvaluator@rl4@@VMachineLearnedBehaviorEvaluator@4@@impl@pm`
+- `.?AV<lambda_1>@?1???$create@$$V@?$ManagedInstance@V?$unique_ptr@VMachineLearnedBehaviorOutputInstance@rl4@@V?$function@$$A6AXPEAVMachineLearnedBehaviorOutputInstance@rl4@@@Z@std@@@std@@VMachineLearnedBehaviorNullOutputInstance@rl4@@VMachineLearnedBehaviorOutpu`
+- `.?AV<lambda_1>@?1???$create@V?$unique_ptr@VMachineLearnedBehaviorEvaluator@rl4@@V?$function@$$A6AXPEAVMachineLearnedBehaviorEvaluator@rl4@@@Z@std@@@std@@AEAPEAVMemoryResource@pma@@@?$ManagedInstance@V?$unique_ptr@VMachineLearnedBehavior@rl4@@V?$function@$$A6AX`
+- `.?AV<lambda_1>@?1???$create@V?$unique_ptr@VMachineLearnedBehaviorEvaluator@rl4@@V?$function@$$A6AXPEAVMachineLearnedBehaviorEvaluator@rl4@@@Z@std@@@std@@V?$vector@GV?$PolyAllocator@G$07VDefaultMemoryResource@pma@@@pma@@@2@@?$ManagedInstance@V?$unique_ptr@VMach`
+- `.?AV<lambda_1>@?1??create@Factory@cpu@ml@rl4@@SA?AV?$unique_ptr@VMachineLearnedBehaviorEvaluator@rl4@@V?$function@$$A6AXPEAVMachineLearnedBehaviorEvaluator@rl4@@@Z@std@@@std@@AEBUConfiguration@5@PEAURigMetadata@5@PEBVReader@dna@@PEAVMemoryResource@pma@@@Z@`
+- `.?AV<lambda_1>@?7??process@FilteredBinaryInputArchive@dna@@AEAAXAEAURawMachineLearnedBehavior@3@@Z@`
+- `.?AV<lambda_1>@?BB@??process@FilteredBinaryInputArchive@dna@@AEAAXAEAURawMachineLearnedBehaviorExt@3@@Z@`
+- `.?AV?$_Binder@U_Unforced@std@@P8MachineLearnedBehaviorExtReader@dna@@EBA?AV?$ArrayView@$$CBG@av@@GGG@ZAEAPEBV34@AEAGAEBGAEBU?$_Ph@$00@2@@std@@`
+- `.?AV?$_Binder@U_Unforced@std@@P8MachineLearnedBehaviorExtWriter@dna@@EAAXGGGG@ZAEAPEAV34@AEAGAEBGAEBU?$_Ph@$00@2@AEBU?$_Ph@$01@2@@std@@`
+- `.?AV?$_Binder@U_Unforced@std@@P8MachineLearnedBehaviorExtWriter@dna@@EAAXGGGPEBGG@ZAEAPEAV34@AEAGAEBGAEBU?$_Ph@$00@2@AEBU?$_Ph@$01@2@AEBU?$_Ph@$02@2@@std@@`
+- `.?AV?$_Binder@U_Unforced@std@@P8MachineLearnedBehaviorReader@dna@@EBA?AV?$ArrayView@$$CBG@av@@G@ZAEAPEBV34@AEBU?$_Ph@$00@2@@std@@`
+- `.?AV?$_Binder@U_Unforced@std@@P8MachineLearnedBehaviorWriter@dna@@EAAXGG@ZAEAPEAV34@AEBU?$_Ph@$00@2@AEBU?$_Ph@$01@2@@std@@`
+- `.?AV?$_Binder@U_Unforced@std@@P8MachineLearnedBehaviorWriter@dna@@EAAXGPEBGG@ZAEAPEAV34@AEBU?$_Ph@$00@2@AEBU?$_Ph@$01@2@AEBU?$_Ph@$02@2@@std@@`
+- `.?AV?$DepthFirstTraverser@VCornerTable@draco@@V?$MeshAttributeIndicesEncodingObserver@VCornerTable@draco@@@2@@draco@@`
+- `.?AV?$DepthFirstTraverser@VMeshAttributeCornerTable@draco@@V?$MeshAttributeIndicesEncodingObserver@VMeshAttributeCornerTable@draco@@@2@@draco@@`
+- `.?AV?$MaxPredictionDegreeTraverser@VCornerTable@draco@@V?$MeshAttributeIndicesEncodingObserver@VCornerTable@draco@@@2@@draco@@`
+- `.?AV?$MeshTraversalSequencer@V?$DepthFirstTraverser@VCornerTable@draco@@V?$MeshAttributeIndicesEncodingObserver@VCornerTable@draco@@@2@@draco@@@draco@@`
+- `.?AV?$MeshTraversalSequencer@V?$DepthFirstTraverser@VMeshAttributeCornerTable@draco@@V?$MeshAttributeIndicesEncodingObserver@VMeshAttributeCornerTable@draco@@@2@@draco@@@draco@@`
+- `.?AV?$MeshTraversalSequencer@V?$MaxPredictionDegreeTraverser@VCornerTable@draco@@V?$MeshAttributeIndicesEncodingObserver@VCornerTable@draco@@@2@@draco@@@draco@@`
+- `.?AV?$TraverserBase@VCornerTable@draco@@V?$MeshAttributeIndicesEncodingObserver@VCornerTable@draco@@@2@@draco@@`
+- `.?AV?$TraverserBase@VMeshAttributeCornerTable@draco@@V?$MeshAttributeIndicesEncodingObserver@VMeshAttributeCornerTable@draco@@@2@@draco@@`
+- `.?AVAudioTrack@mkvparser@@`
+- `.?AVDateTimePatternGenerator@icu_64@@`
+- `.?AVEOSBlock@Track@mkvparser@@`
+- `.?AVMicroPropsGenerator@impl@number@icu_64@@`
+- `.?AVTrack@mkvparser@@`
+- `.?AVVideoTrack@mkvparser@@`
+- `.GetAllowNonPowerOfTwo`
+- `.GetbUseTemperature`
+- `.GetCompositePower`
+- `.GetFlattenTracks`
+- `.GetGroomCacheAttributes`
+- `.GetImportBoneTracks`
+- `.GetImportBoneTracksRangeStart`
+- `.GetImportBoneTracksRangeStop`
+- `.GetImportBoneTracksSampleRate`
+- `.GetPowerOfTwoMode`
+- `.GetPropertyTrack`
+- `.GetTemperature`
+- `.GetTrackSetDependencyUid`
+- `.GetUseTemperature`
+- `.Power`
+- `.SetAllowNonPowerOfTwo`
+- `.SetbUseTemperature`
+- `.SetCompositePower`
+- `.SetFlattenTracks`
+- `.SetGroomCacheAttributes`
+- `.SetImportBoneTracks`
+- `.SetImportBoneTracksRangeStart`
+- `.SetImportBoneTracksRangeStop`
+- `.SetImportBoneTracksSampleRate`
+- `.SetPowerOfTwoMode`
+- `.SetPropertyTrack`
+- `.SetTemperature`
+- `.SetTrackSetDependencyUid`
+- `.SetUseTemperature`
+- `.uondemandtoc`
+- `/ +). Users grow up to what the capacity can serve. These tokens are not available for projects.`
+- `/Engine/Private/MegaLights/MegaLightsLightPowerDelta.usf`
+- `/Game/DCT/Art/Materials/MI_DCT_PP_RackCutaway.MI_DCT_PP_RackCutaway`
+- `/Game/DCT/Art/Meshes/SM_DCT_CableClip.SM_DCT_CableClip`
+- `/Game/DCT/Art/Meshes/SM_DCT_CablePlug.SM_DCT_CablePlug`
+- `/Game/DCT/Art/Meshes/SM_DCT_CablePlug_HV.SM_DCT_CablePlug_HV`
+- `/Game/DCT/Art/Meshes/SM_DCT_CableShelf.SM_DCT_CableShelf`
+- `/Game/DCT/Art/Meshes/SM_DCT_CableSocket_Air.SM_DCT_CableSocket_Air`
+- `/Game/DCT/Art/Meshes/SM_DCT_CableSocket_Cooling.SM_DCT_CableSocket_Cooling`
+- `/Game/DCT/Art/Meshes/SM_DCT_CableSocket_Data.SM_DCT_CableSocket_Data`
+- `/Game/DCT/Art/Meshes/SM_DCT_CableSocket_HV.SM_DCT_CableSocket_HV`
+- `/Game/DCT/Art/Meshes/SM_DCT_CableSocket_MV.SM_DCT_CableSocket_MV`
+- `/Game/DCT/Art/Meshes/SM_DCT_CableSocket_Power.SM_DCT_CableSocket_Power`
+- `/Game/DCT/Art/Meshes/SM_DCT_ItemBatteryPack.SM_DCT_ItemBatteryPack`
+- `/Game/DCT/Art/Meshes/SM_DCT_PowerCombiner.SM_DCT_PowerCombiner`
+- `/Game/DCT/Art/Meshes/SM_DCT_SupplyShelf.SM_DCT_SupplyShelf`
+- `/Game/DCT/Art/Meshes/SM_DCT_SvcCableCore.SM_DCT_SvcCableCore`
+- `/Game/DCT/Data/DA_Build_CableShelf.DA_Build_CableShelf`
+- `/Game/DCT/Data/DA_Build_CableShelf_1x1.DA_Build_CableShelf_1x1`
+- `/Game/DCT/Data/DA_Build_CoolingPump.DA_Build_CoolingPump`
+- `/Game/DCT/Data/DA_Build_CoolingTower.DA_Build_CoolingTower`
+- `/Game/DCT/Data/DA_Build_GasGenerator.DA_Build_GasGenerator`
+- `/Game/DCT/Data/DA_Build_PowerCombiner.DA_Build_PowerCombiner`
+- `/Game/DCT/Data/DA_Build_PowerDistributor8.DA_Build_PowerDistributor8`
+- `/Game/DCT/Data/DA_Build_PowerRepeater.DA_Build_PowerRepeater`
+- `/Game/DCT/Data/DA_Build_ServerRack.DA_Build_ServerRack`
+- `/Game/DCT/Data/DA_Build_ServerRackT2.DA_Build_ServerRackT2`
+- `/Game/DCT/Data/DA_Build_ServerRackT3.DA_Build_ServerRackT3`
+- `/Game/DCT/Data/DA_Build_ServerRackT4.DA_Build_ServerRackT4`
+- `/Game/DCT/Data/DA_Build_ServerRackT5.DA_Build_ServerRackT5`
+- `/Game/DCT/Data/DA_Build_ServerWorkbench.DA_Build_ServerWorkbench`
+- `/Game/DCT/Data/DA_Build_StorageRackS1.DA_Build_StorageRackS1`
+- `/Game/DCT/Data/DA_Build_StorageRackS2.DA_Build_StorageRackS2`
+- `/Game/DCT/Data/DA_Build_VendingMachine.DA_Build_VendingMachine`
+- `/Game/DCT/Interactables/BP_DCT_CoolingPump.BP_DCT_CoolingPump_C`
+- `/Game/DCT/Interactables/BP_DCT_DieselGenerator.BP_DCT_DieselGenerator_C`
+- `/Game/DCT/Interactables/BP_DCT_GasGenerator.BP_DCT_GasGenerator_C`
+- `/Game/DCT/VFX/Materials/M_DCT_CableHandle.M_DCT_CableHandle`
+- `/rack-min`
+- `/Script/AIModule.EnvQueryGenerator`
+- `/Script/AIModule.EnvQueryGenerator_Composite`
+- `/Script/AIModule.EnvQueryGenerator_OnCircle`
+- `/Script/AIModule.EnvQueryGenerator_PathingGrid`
+- `/Script/AIModule.EnvQueryGenerator_ProjectedPoints`
+- `/Script/AIModule.EnvQueryGenerator_SimpleGrid`
+- `/Script/AITycoon.DCTCoolingPump`
+- `/Script/AITycoon.DCTPowerGenerator`
+- `/Script/AndroidFileServer`
+- `/Script/CableComponent`
+- `/Script/Engine.AnimCompress_PerTrackCompression`
+- `/Script/EyeTracker`
+- `/Script/GeometryCacheTracks`
+- `/Script/GeometryCollectionTracks`
+- `/Script/MovieScene.MovieSceneTrack`
+- `/Script/MovieSceneTracks`
+- `/Script/MovieSceneTracks.MovieScene3DTransformSection`
+- `/Script/MovieSceneTracks.MovieScene3DTransformTrack`
+- `/Script/MovieSceneTracks.MovieSceneAudioSection`
+- `/Script/MovieSceneTracks.MovieSceneAudioTrack`
+- `/Script/MovieSceneTracks.MovieSceneBoolTrack`
+- `/Script/MovieSceneTracks.MovieSceneByteSection`
+- `/Script/MovieSceneTracks.MovieSceneByteTrack`
+- `/Script/MovieSceneTracks.MovieSceneColorSection`
+- `/Script/MovieSceneTracks.MovieSceneColorTrack`
+- `/Script/MovieSceneTracks.MovieSceneFloatSection`
+- `/Script/MovieSceneTracks.MovieSceneFloatTrack`
+- `/Script/MovieSceneTracks.MovieSceneParticleSection`
+- `/Script/MovieSceneTracks.MovieSceneParticleTrack`
+- `/Script/MovieSceneTracks.MovieScenePropertyTrack`
+- `/Script/TakeTrackRecorders`
+- `0: Cable meshes with world position offset visible in ray tracing, WPO evaluation disabled.`
+- `0: Do not collapse to a single memory barrier, useful for tracking single resource transitions in external tools`
+- `0: Limit performance on devices with a battery.(default)`
+- `0: Output variance texture on demand`
+- `0: Uses constant tracking of an infinite homogeneous medium`
+- `1 - Paused. No culling will occur but FX will still be tracked internally so culling can be resumed correctly later.`
+- `1: Cable meshes with world position offset visible in ray tracing, WPO evaluation enabled (default).`
+- `1: Do not limit performance due to device having a battery.`
+- `1: feature is enabled, texture is created on demand`
+- `1: If RHI supports multi-threaded shader creation, create them on demand on tasks threads, at the time of submitting the draws.`
+- `1: lightweight tracking (counter stats)`
+- `1: Only include PSOs which were not successfully compiled with PSO precaching (Missed, Untracked & TooLate)`
+- `1: Retain audio data on load, 2: prime audio data on load, 3: load on demand (No audio data is loaded until a USoundWave is played or primed).`
+- `1: Uses constant tracking of a finite homogeneous medium whose extent is determined by transmission sampling distance (default)`
+- `1: Visualize active pixels with heatmap (converged pixels are displayed as is)`
+- `2 - Disabled. No culling will occur and no FX will be tracked. Culling may not work correctly for some FX if enabled again after this.`
+- `200k tokens are built in; storage racks add more.`
+- `2: full tracking (counter stats by vertex factory, mesh pass type) and detailed logging on PSO misses in development builds`
+- `2: Visualize sample count heatmap (against current max samples)`
+- `4 racks running`
+- `5 racks, mainframes and GPUs up to the BX301; storage racks for your tokens.`
+- `5 racks, mainframes, GPUs up to the BX301`
+- `6 drive sleds, power and network only`
+- `88 racks`
+- `90 kW (45 L/min of water) in a sealed loop that needs no coolant changes. Water in at its station, a drain line, power at its back, water out to the racks at its front.`
+- `: pick them yourself. Rush: takes racks from the other projects.`
+- `<key action="CableAddCorner"/> adds a corner, <key action="CableUndo"/> undoes the last change.`
+- `<key action="CablePoints"/> turns it on: aim at a cable on the floor.`
+- `<key action="CableStraighten"/> straightens a run; hold it for an automatic route.`
+- `<key action="ChainInfo"/> on a machine shows what feeds it and what holds it back. Again: off.`
+- `<key action="CopyRack"/> places a copy of a rack with its parts.`
+- `<key action="Upgrade"/> upgrades a rack in place.`
+- `= the biggest your racks finish in about 5 minutes. Sizes unlock with your level.`
+- `= the racks without a group. Set a rack's group in its rack view.`
+- `??$?5V?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaultAllocator@$0CA@@@UFImageMemoryCounter@MemoryCounters@Private@Mutable@UE@@@Private@Mutable@UE@@@Private@Mutable@UE@@YAXAEAVFInputArchive@012@AEAV?$TArray@EV?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaul`
+- `??$?5V?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaultAllocator@$0CA@@@UFMeshMemoryCounter@MemoryCounters@Private@Mutable@UE@@@Private@Mutable@UE@@@Private@Mutable@UE@@YAXAEAVFInputArchive@012@AEAV?$TArray@EV?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefault`
+- `??$?6V?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaultAllocator@$0CA@@@UFImageMemoryCounter@MemoryCounters@Private@Mutable@UE@@@Private@Mutable@UE@@@Private@Mutable@UE@@YAXAEAVFOutputArchive@012@AEBV?$TArray@EV?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefau`
+- `??$?6V?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaultAllocator@$0CA@@@UFMeshMemoryCounter@MemoryCounters@Private@Mutable@UE@@@Private@Mutable@UE@@@Private@Mutable@UE@@YAXAEAVFOutputArchive@012@AEBV?$TArray@EV?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaul`
+- `[cuts off %d racks]`
+- `[UNetConnection] RemoteAddr: %s, Name: %s, Driver: %s, IsServer: %s, PC: %s, Owner: %s, UniqueId: %s`
+- `[{0}] on the generator's socket, then [{0}] on the rack's power socket.`
+- `[{0}] on the rack, then Switch on.`
+- `[{1}] on the rack, then + on the empty slots.`
+- `[{3}] with a spare blade in your hands swaps it in one go (or hold [{3}] to pull it first); repair the faulty one at the server workbench. Next: {2}.`
+- `\AnimationTrack\`
+- `\HKEY_LOCAL_MACHINE\`
+- `\Registry\Machine\`
+- `A big launch for a big datacenter.`
+- `A billion-dollar valuation. The water main has its limits: a cooling tower stretches it. SSDs and RAID keep the tokens safe, Colossal projects need many racks, and an ops manager rents your racks out as a cloud.`
+- `A bot hub's drones look after whole rows of machines at once. Build one, give it power and network and set its jobs.`
+- `A bot looks after machines up to {0} m from its station.`
+- `A buffer tank between the CDU and the racks bridges a CDU failure (level {1}).`
+- `A buffer tank goes between a CDU and its liquid racks.`
+- `A cable can take your own way.`
+- `A cable from each output into a rack's power input.`
+- `A cable is at most 20 m long. A repeater lets the line go on.`
+- `A cable is plugged in here already`
+- `a cable of the rack is damaged`
+- `A clogged air filter: the rack gets less cooling and runs slower.`
+- `A clogged fuel filter: the generator sputters and breaks down if left alone.`
+- `A cooling stage for the hottest racks.`
+- `A cooling stage like the CDU, with 90 kW (45 L/min).`
+- `A cooling stage like the immersion tank, with 600 kW (300 L/min).`
+- `a cooling tower stopped`
+- `A cooling tower takes most of that water off the main.`
+- `A crate is heavy: carry it to a supply shelf, the interact key unpacks it there.`
+- `A desk, seat or coffee machine stands in the red zone: nobody uses it there`
+- `A drive of a storage rack failed: its bay light is orange.`
+- `A drone swaps a faulty blade in a mainframe for a healthy spare from the hub's magazine and brings the faulty one into the bin. With Supply runs on, the cycle runs by itself: the drones carry faulty blades from the bin to a supply shelf, a technician repairs t`
+- `A FRIEND PRESSES %s AT THIS MACHINE`
+- `A full level: the cable takes the next one. Cables on a shelf cannot be damaged.`
+- `A gas turbine delivers medium voltage, a transformer steps it down for the racks.`
+- `A Gen 6 training run on your fastest racks. Recommendation: UPS, buffer tank, bots.`
+- `A generator or air handler has one output. Put a distributor strip behind it to feed several racks.`
+- `a green cable shows the spot.`
+- `A junction built next to the cable: pick it up (G by default) and put it down on the cable.`
+- `A junction feeds up to three racks. For more, a power strip splits one power line into 3, 5 or 8 outputs. Required steps:`
+- `A loan is never required; saving up stays cheaper. It bridges the wait for the next location or more racks.`
+- `A lot of cables on the floor by now.`
+- `A machine has one output. A junction on its cable feeds more.`
+- `A machine has one output. More racks on it need a junction.`
+- `A machine you build in its range is added to its list while there is room (the nearest station or hub with this on). Off: you assign every machine yourself.`
+- `A mainframe counts as 2 racks for projects.`
+- `A mainframe counts as {0} racks.`
+- `A mainframe holds eight blades from the server workbench.`
+- `A mainframe needs power on its own line and network.`
+- `A network cable that runs right next to a power cable catches interference: that rack loses its network more often.`
+- `A network switch does the same for network cables.`
+- `A platform the whole industry builds on. It needs a datacenter of its own.`
+- `A platform the whole industry builds on. Needs a datacenter of its own.`
+- `A power cable and a drain line (its blowdown) into its other inputs at the back.`
+- `A power cable and a drain line from the sewer into its other two inputs at the back.`
+- `A power cable and a network cable into its inputs. Nobody works at a desk without both.`
+- `A power cable from a generator into its input at the back.`
+- `a power cable into its power input at the back (it draws a lot)`
+- `A power cable into its power input at the back.`
+- `A power cable into the CDU's power input at the back, a drain line from its foot into the sewer.`
+- `A power combiner joins two power sources into one line: plug both generators into its inputs.`
+- `A power combiner joins two sources into one line.`
+- `A power junction on a cable splits it to its sides.`
+- `A power strip splits one power line into three, five or eight.`
+- `A purpose-built high-tech datacenter: 30 x 34 m, raised floor, cooling, security. Everything you built moves along.`
+- `a rack`
+- `a rack on projects earns {2}, a move must pay {3}.`
+- `A rack runs while it is switched on and has power, air and a network cable.`
+- `A rack to Mining`
+- `A rack with project work switches when it is done.`
+- `A RAID controller keeps a storage rack online when one of its drives fails.`
+- `A rhythm game at the keyboards speeds up your project racks.`
+- `A running rack of group {1} steps in for a rented rack that is down for {2} s`
+- `A running rack of this group replaces a rented rack that is down`
+- `A server workbench`
+- `A short note on the aim card the first time you look at a new kind of machine. Works with the tutorial off; switch it off here.`
+- `a spare blade (server workbench / shelf)`
+- `a sprinter may kick it loose. Lay it into a cable tray.`
+- `A storage rack holds tokens beyond the built-in storage.`
+- `A storage rack online`
+- `A storage rack with a controller, a power supply and drives adds its capacity to the built-in token storage while it has power and network.`
+- `A switched off rack makes no tokens and costs nothing.`
+- `A ten-billion valuation. At the server workbench you assemble blades for mainframes, technicians keep spares ready, and enterprise customers rent your mainframes.`
+- `A Tier 4 rack`
+- `A training gets free racks after products and updates.`
+- `A training needs racks and token storage.`
+- `A UPS between a generator and its racks bridges a breakdown with its battery.`
+- `A wall cable shelf keeps the floor free: buy one ({Menu}`
+- `a water line from a CDU's output into the rack's water inlet at the back`
+- `A water line from the CDU's output at the front into the rack's water inlet at the back. A water manifold behind the CDU feeds several racks.`
+- `a water line from the water main, a water stage or a cooling tower`
+- `a.AnimNode.StateMachine.EnableRelevancyReset`
+- `a.ClampStateMachineContextStack`
+- `a.EnableQueuedAnimEventsOnServer`
+- `AACF_DriveTrack`
+- `About {0} people (with your model quality). {1} sign up at launch, if your capacity can serve them. {2} stay for good; the rest fades. Work: {3} for your marketing team.`
+- `above that its racks slow down`
+- `above that its racks slow down. {Upgrade} on the strip makes it {Next} (from level {NextLevel})`
+- `ACableActor`
+- `accept an offer your free racks can serve ({Offers} open)`
+- `Accept timeout occurred while waiting server connect`
+- `ACCT rejected by server: %03d`
+- `ACH_DATACENTER`
+- `ACH_FIRST_RACK`
+- `ACH_FULL_RACK`
+- `ACH_RACKS_10`
+- `ACH_RACKS_25`
+- `ActNoPower`
+- `ActNoRacks`
+- `Actor Reference Track`
+- `ActorToTrack`
+- `ADCTArcadeMachine`
+- `ADCTCableDamage`
+- `ADCTCableEditorVisuals`
+- `ADCTCableJunction`
+- `ADCTCableShelf`
+- `ADCTCableTray`
+- `ADCTCoolingPump`
+- `ADCTCoolingStage`
+- `ADCTCoolingTower`
+- `ADCTFedMachine`
+- `ADCTHighCableTray`
+- `ADCTMenuCable`
+- `ADCTPowerCombiner`
+- `ADCTPowerDistributor`
+- `ADCTPowerDistributor3`
+- `ADCTPowerDistributor8`
+- `ADCTPowerGenerator`
+- `ADCTPowerRepeater`
+- `ADCTRackViewCamera`
+- `ADCTServerRack`
+- `ADCTServerWorkbench`
+- `ADCTStorageRack`
+- `ADCTStorageRackS1`
+- `ADCTStorageRackS2`
+- `ADCTSupplyShelf`
+- `ADCTVendingMachine`
+- `Add a corner to the selected cable`
+- `Add a generator and move some racks over (a power distributor splits a cable).`
+- `add a generator or move racks to another one.`
+- `Add a power junction`
+- `Add a second gas turbine with its own transformer and move some racks over, or join the turbines with an MV combiner in front of one transformer.`
+- `Add a technician, a server workbench and a supply shelf nearby.`
+- `Add an air handler or a chiller and move some racks over (an air distributor splits a duct).`
+- `add an air handler or move racks to another one.`
+- `Add power and air`
+- `Add racks`
+- `AddBoneTrack`
+- `AddChildTrack`
+- `AddCustomAnimationTrackUid`
+- `AddedToCheatManager`
+- `AddTrack`
+- `ADL2_OverdriveN_PowerLimit_Get`
+- `After power`
+- `AI platform demand`
+- `AI-powered workflows. Subscription only, of course.`
+- `Aim at a cable`
+- `Aim at a corner or a run of the cable`
+- `Aim at a run of the cable to add a corner there`
+- `Aim at the floor nearby to lay the cable there`
+- `Air filter back in: {0} of its cooling until the filter door is closed. Next: {1}.`
+- `Air filter clogged: {0} of its cooling. Change it at the grille under the screen. Next: {1}.`
+- `Air filter out: {0} of its cooling. Slide one in at the grille under the screen. Next: {1}.`
+- `Air.Racks`
+- `Air: heat of each duct against what cools it.`
+- `airedbracket`
+- `AirRacks`
+- `AirRacksTip`
+- `AKF_PerTrackCompression`
+- `AlertBrokenNoRacks`
+- `AlertCableCut`
+- `AlertCableDamaged`
+- `AlertCableHint`
+- `AlertCablePulled`
+- `AlertCablePulledHintV2`
+- `AlertGeneratorBroken`
+- `AlertNoPowerLineShort`
+- `AlertRackFilterClogged`
+- `AlertRackFilterHint`
+- `AlertRackOutage`
+- `AlertRackOutageHint`
+- `AlertStoppedCooling`
+- `AlertStoppedPower`
+- `AlertTrippedNoRacks`
+- `All built equipment was transferred and stands in its previous position. The new floor is available immediately. Recommendation: keep generators and coolers close to their racks. Cables have a maximum length.`
+- `All liquid racks behind it share its 35 kW (17.5 L/min of water).`
+- `All racks`
+- `All Remote Servers`
+- `AllocateTrack`
+- `Allow 'Not For Dedicated Server' flag on PhysicsAssets`
+- `Allow particles to track their collisions constraints when their DoBufferCollisions flag is enable [def:true]`
+- `Allow Reliable Server Multicasts to be sent to non-Relevant Actors, as long as their is an existing ActorChannel.`
+- `AllowCrashReportClientOnBuildMachine`
+- `AllowNonPowerOfTwo`
+- `Allows the server to accept longer moves than the client is normally allowed to send, to avoid corrections (a value of 1 is old default behavior).`
+- `AllRacksSection`
+- `AllRacksSelector`
+- `Aloha from the server room.`
+- `AlphaPower`
+- `ALPN: asked for '%s' from previous session, but server did not confirm it. Refusing to continue.`
+- `ALPN: asked for '%s' from previous session, but server selected '%.*s'. Refusing to continue.`
+- `ALPN: server accepted %.*s`
+- `ALPN: server confirmed to use '%s'`
+- `ALPN: server did not agree on a protocol. Uses default.`
+- `ALPN: server selected protocol contains NUL. Refusing to continue.`
+- `also one that works on a project or mines. Keep spare racks here, not a mining or project row.`
+- `AlwaysLoadOnServer`
+- `AlwaysShowScrollbarTrack`
+- `AmbientOcclusionPower`
+- `AmdPowerXpressRequestHighPerformance`
+- `An empty rack has no computing capacity. Required steps:`
+- `An empty token pool makes users leave. Recommendation: keep the capacity below the token production.`
+- `An estimate: the racks the problems take out or slow down`
+- `An ops manager takes cloud contracts, switches rack groups and sells coins by your rules (Staff).`
+- `an output of a machine or a strip, or the input at the back of a rack`
+- `and kick a rack's network cable loose (hold E on the rack to restart it).`
+- `and moves into the Datacenter Hall. Micro reactors deliver high voltage for substations; their radiation keeps the staff away, shielding helps. Reverse osmosis and immersion tanks cool the hottest racks.`
+- `and the next machines need its room.`
+- `and VK_KHR_synchronization2 to reduce the reliance on layout tracking (except for defragging).`
+- `and {0} more mining {0}|plural(one=rack,other=racks)`
+- `AndroidFileServer`
+- `AndroidFileServerBPLibrary`
+- `Animation Track`
+- `AnimationCompressionAlgorithm_PerTrackCompression`
+- `AnimationStateMachineLibrary`
+- `AnimationStateMachineReference`
+- `AnimationTrack`
+- `AnimationTrackAddedPayload`
+- `AnimationTrackBaseNode`
+- `AnimationTrackName`
+- `AnimationTrackNode`
+- `AnimationTrackPayload`
+- `AnimationTracks`
+- `AnimationTrackSetInstanceNode`
+- `AnimationTrackSetNode`
+- `AnimationTrackUid`
+- `AnimationTrackUids`
+- `AnimCompress_PerTrackCompression`
+- `AnimNode_StateMachine`
+- `AnimNotifyStateMachineInspectionLibrary`
+- `AnimNotifyTrack`
+- `AnimSequenceTrackAutoPlayData`
+- `AnimSequenceTrackBlendSpaceData`
+- `AnimSequenceTrackContainer`
+- `AnimSequenceTrackManualData`
+- `AnimSequenceTrackPosition`
+- `AnimStateMachineTypes`
+- `AnimTrack`
+- `Another cable tray of this level hangs there`
+- `Another rack: junctions`
+- `Any: they build at the nearest free server workbench. Nearest only: each one uses just the workbench closest to its desk (keep other benches free for yourself).`
+- `AO_Power`
+- `APIServerET`
+- `AppStatusTracker`
+- `Arcade machine`
+- `Array of class names that when wildcard matched will disable the protocol validation between the server and client. Should be only used temporarely to unblock replication while trying to fix the source of the protocol mismatch.`
+- `AServerStatReplicator`
+- `AServerStreamingLevelsVisibility`
+- `Assign its machines in its window (interact key on the hub), as at a bot station: up to {1} within {0} m.`
+- `Assign machines in its window, as at a bot station.`
+- `Assign machines on the Machines page: its drones look after up to {0} machines within {1} m of the hub.`
+- `Assign machines to a bot hub in its window: its drones work them side by side.`
+- `Assign the hub's machines in its window, as at a bot station.`
+- `At capacity`
+- `At the flatscreen, accept an offer your free racks can serve: Agent Ops`
+- `At the front of the rack, under the screen: open the filter door, pull out the clogged filter, slide the new one in, close the door.`
+- `At the generator's service bay: open the hatch, pull out the clogged fuel filter, put the new one into the holder, close the hatch.`
+- `At the generator's service bay: open the hatch. Look at the blown fuse with the new one in your hands and press the interact key: they swap, the old one drops out.`
+- `AtmosphericFogPower`
+- `AtmosphericFogSunPower`
+- `Attach Track`
+- `Attempted add to array '%s' beyond the maximum supported capacity!`
+- `Attempted add to map '%s' beyond the maximum supported capacity!`
+- `Attempted add to set '%s' beyond the maximum supported capacity!`
+- `Attempted append to array '%s' beyond the maximum supported capacity!`
+- `Attempted to set an index on array %s beyond its maximum supported capacity!`
+- `Attempting to call UEngine::Browse and destroy the net driver while the net driver is ticking. Instead try using UWorld::ServerTravel or APlayerController::ClientTravel.`
+- `AttnNoRacksBodyV2`
+- `AttnNoRacksTitle`
+- `AttnRacks`
+- `au.CommandBufferInitialCapacity`
+- `au.Debug.Generator`
+- `au.Debug.Generator.Amp`
+- `au.Debug.Generator.Channel`
+- `au.Debug.Generator.Freq`
+- `au.MetaSound.EnableAsyncGeneratorBuilder`
+- `au.NumGeneratorSources`
+- `Audio Tracks`
+- `AudioAnalyzerRack.BackgroundColor`
+- `AudioGenerator`
+- `AudioGeneratorInterface_Attenuation`
+- `AudioTrackName`
+- `Auto takes free racks: idle ones and mining ones (not group F), the slowest that meet the offer first - they earn the least on projects. A group takes that group's running racks - free ones first, then racks on a project, which leave it at once. When the contr`
+- `auto-staffing is off, add racks`
+- `Auto: waits for a free rack (up to {0})`
+- `AutoCableSeconds`
+- `bad generator`
+- `BadCablePoint`
+- `BakedAnimationStateMachine`
+- `BakedStateMachines`
+- `bAllowNonPowerOfTwo`
+- `bAllowReceiveTickEventOnDedicatedServer`
+- `bAllowTickOnDedicatedServer`
+- `bAlwaysShowScrollbarTrack`
+- `BandwidthGenerator`
+- `BandwidthTestGenerator`
+- `Bank (company menu): your first credit line. Money now, paid back every minute - for more racks or to move sooner.`
+- `BaseDemand`
+- `BaseDemandBonus`
+- `Basics.CableTool`
+- `battery`
+- `Battery`
+- `Battery pack for a UPS. Every bridged second wears it; worn, it holds less.`
+- `Battery pack {0} - swap it (drawer)`
+- `Battery {0}`
+- `battery_alert`
+- `battery_charging_full`
+- `battery_full`
+- `BatteryPack`
+- `BatteryPackDescV2`
+- `BatteryPackUsed`
+- `bAutoRegisterWithObserverRegistry`
+- `bAutotrackActors`
+- `bBacktracking`
+- `bBlocksOtherCables`
+- `bCableDamage`
+- `bCableMessRules`
+- `bCablesThroughWalls`
+- `bCheatFlying`
+- `bClampListenServerTickRate`
+- `bCoolingHandLaid`
+- `bDimOtherCables`
+- `bDrawDebugLookAtTrackingPosition`
+- `bDrawDebugTrackingFocusPoint`
+- `bDrawTileBuildTimesHeatMap`
+- `bEditCablesInPlay`
+- `Behind a cooling tower a cooler draws only {0}.`
+- `BehindRack`
+- `Below its power ({0}/min)`
+- `bEnableBlendTracking`
+- `bEnableLookAtTracking`
+- `bEnableMeshGenerator`
+- `bEnableNewHLSLGenerator`
+- `bEnablePhysicsOnDedicatedServer`
+- `bEnableServerDualMoveScopedMovementUpdates`
+- `BenchHarnessCable`
+- `BenchNoPower`
+- `bEqualPower`
+- `Better rack needed`
+- `Better racks hold better hardware: an HX101 needs a tier 4 rack.`
+- `bExecuteInteractOnServer`
+- `bFirstRackBonusGranted`
+- `bFlattenTracks`
+- `bGenerateOnDropWhenTriggerOnDemand`
+- `bHandleDedicatedServerReplays`
+- `bHasPrevLightPower`
+- `bHasStandbyCheatTriggered`
+- `bHasTransformAnimationTrack`
+- `bHideCablesOfHidden`
+- `Bias resolution of on demand surface cache pages.`
+- `Bidi_Paired_Bracket`
+- `Bidi_Paired_Bracket_Type`
+- `Bigger locations for your datacenter.`
+- `Bigger sizes need more racks and token storage.`
+- `bImportBoneTracks`
+- `bInitialServer`
+- `bInitServerOnClient`
+- `bInLowPowerMode`
+- `bInRackView`
+- `bIsCompileTagGenerator`
+- `bIsRack`
+- `bIsRootTrackInstance`
+- `bIsServer`
+- `bIsTemperatureSupported`
+- `bIsTemperatureWhiteBalance`
+- `Blade roles and blueprints at the server workbench: GPU blades take Compute, Inference or Mining firmware (re-flashed in seconds), Storage blades hold drives; a technician keeps spares of a blueprint`
+- `Blades are built at the server workbench. Carry one to a free bay to slide it in; a faulty one is swapped in one go.`
+- `Blades come from the server workbench: with one in your hands, the interact key at a free bay slides it in; holding it at a bay pulls one out.`
+- `Blades run in a mainframe: keep the blade on a supply shelf until one stands ({Menu}`
+- `bLoadWidgetsOnDedicatedServer`
+- `bNewPoweredOn`
+- `bNotForClientOrServer`
+- `bNotForDedicatedServer`
+- `bOnBattery`
+- `bOnDemand`
+- `BoneAnimationTrack`
+- `BoneAnimationTracks`
+- `BoneToTrackTable`
+- `Bot hub: switch on Blade swaps and Supply runs.`
+- `Bot hubs have no zones any more: assign their machines in the hub's window (Machines), as at a bot station.`
+- `Bot task: failed drives of the storage racks`
+- `Bot task: supply runs`
+- `Bots on their pads with enough battery: ready for the next job.`
+- `Bots only slide in a blade of the kind that was pulled: the same blueprint, or the same role and size. None lies on a supply shelf or in a bot hub - build one at the server workbench, or slide any blade in by hand.`
+- `Bots only swap in a blade of the same kind: the same blueprint, or the same role and size. None lies on a supply shelf or in a bot hub - build one at the server workbench. Until then the faulty blade runs on.`
+- `Bots serve racks, reactors, water-line coolers, water stages and UPS`
+- `Bots: supply runs`
+- `bOverride_AmbientOcclusionPower`
+- `bOverride_TemperatureType`
+- `bPadResolutionToNextPowerOfTwo`
+- `bPickCheapestRacks`
+- `bPlaceCellsOnlyAlongCameraTracks`
+- `bPoweredOn`
+- `bPowerHandLaid`
+- `bPreserveRotation`
+- `bRackAirFilters`
+- `BracketCounter`
+- `bracketleft`
+- `BracketPayload`
+- `bracketright`
+- `bRackOutage`
+- `bRackOutages`
+- `bRandomizeOnDemandAnims`
+- `Breakdowns, overloads, damaged cables, blades and drives. Important only: what is broken or about to break.`
+- `bRemoveRedundantTracks`
+- `Bridges the cooling while the CDU in front of it is down.`
+- `Bridging - fix the power in front of it`
+- `Bring a spare blade for bay {0} (server workbench / shelf)`
+- `Bring it back to power (hold)`
+- `Bring the load below its rating: move racks to another line, or add a second micro reactor with its own substation (an HV combiner joins two reactors in front of one substation).`
+- `Broken machines pay {0}, worn ones {1}. Repair them first for the full price.`
+- `bRoughnessTracking`
+- `bServerAcceptClientAuthoritativePosition`
+- `bServerCheck`
+- `bServerHasBaseComponent`
+- `bServerHasVelocity`
+- `bServerMoveIgnoreRootMotion`
+- `bServerOpen`
+- `bServerSkip`
+- `bShowCablePoints`
+- `bSimulateSkeletalMeshOnDedicatedServer`
+- `bSkipCableUpdateWhenNotOwnerRecentlyRendered`
+- `bSkipCableUpdateWhenNotVisible`
+- `bStartPoweredOn`
+- `bStripAnimationDataOnDedicatedServer`
+- `bStripGrassWhenCookedServer`
+- `bStripPhysicsWhenCookedServer`
+- `bSubstrateRoughnessTracking`
+- `bSupplyStarterDone`
+- `bTrackMovingGoal`
+- `bTrackRecentRPCs`
+- `bTrackTimelineProgress`
+- `bTrackVelocitiesDuringPassThrough`
+- `bTriggerOnDedicatedServer`
+- `BufferCapacity`
+- `Build a bot station with power and network: its bots change air filters and reset network outages by themselves. Their jobs are set at the station.`
+- `Build a cable shelf`
+- `Build a chiller: filtered water in, a drain line out, and air lines to your racks. It cools far more racks than an air handler.`
+- `Build a cooling tower`
+- `build a cooling tower`
+- `Build a cooling tower (Build`
+- `Build a gas turbine for medium voltage and a transformer that steps it down for your racks`
+- `Build a generator ({Menu}`
+- `Build a generator and an air handler ({Menu}`
+- `Build a micro reactor for high voltage and a substation that brings it down to your machines. Keep your staff out of its radiation`
+- `Build a second rack`
+- `Build a second rack ({Menu}`
+- `Build a server blade`
+- `Build a server workbench and a mainframe: at the workbench you design and assemble the blades the mainframe runs on.`
+- `build another cooling tower`
+- `build one at the server workbench ({Use} on the bench), then slide it into {Machine}`
+- `build one at the server workbench. Until then it runs on at {1}.`
+- `Build one at the server workbench: chassis, role, a part per slot.`
+- `build storage racks`
+- `Build storage racks (Build`
+- `Build) and place it on the {Cable}`
+- `Build) and plug in power and network`
+- `Build) and plug their lines into the back of your rack ({Use} on the sockets)`
+- `Build, machines, shop, codex, settings ...`
+- `BuildDataGenerator: ERROR VerifyFile cannot open %s`
+- `BuildDataGenerator: Verify failed on %s`
+- `BuildGenerator`
+- `BuildMenu.CableManagement`
+- `BuildRackGrid`
+- `Builds and repairs server blades at the workbench.`
+- `Builds server blades at the workbench to keep your blueprints' spares ready, repairs faulty ones, puts them on the shelves.`
+- `BuiltOnCables`
+- `BuiltRackName`
+- `Bulk crates come by freight truck: only the Logistics Hall's gate and the Datacenter Hall's loading zone take freight.`
+- `bUpdateOnDedicatedServer`
+- `BurnInAfterCables`
+- `BurnInNoPower`
+- `bUseContinuousGoalTracking`
+- `bUseLightPowerDelta`
+- `bUseMBPOnServer`
+- `bUsePowerOfTwoRenderTarget`
+- `bUseTemperature`
+- `Buy a cable shelf (company menu`
+- `Buy a cable shelf ({Menu}`
+- `Buy a generator (company menu`
+- `Buy a generator ({Menu}`
+- `Buy a junction of the cable's kind: company menu`
+- `Buy a power strip`
+- `Buy a power strip (company menu`
+- `Buy a power strip ({Menu}`
+- `Buy a rack and fill it`
+- `Buy a second rack ({Menu}`
+- `Buy a server rack`
+- `Buy a server rack ({Menu}`
+- `Buy a server workbench ({Menu}`
+- `Buy a supply shelf`
+- `Buy a supply shelf (company menu`
+- `Buy a supply shelf ({Menu}`
+- `Buy a wall cable shelf ({Menu}`
+- `Buy machines and place them`
+- `by freight truck to the Logistics Hall or the Datacenter Hall`
+- `Cable`
+- `cable`
+- `Cable cut`
+- `Cable damaged`
+- `Cable into the rack`
+- `Cable Junction`
+- `Cable laid your way`
+- `Cable management`
+- `Cable management (power, air or network junction).`
+- `Cable management)`
+- `Cable management) and aim at a wall to hang it`
+- `Cable management) and place it near your racks`
+- `Cable management) and place it where your cables run. Hoses go at the bottom, power in the middle, network on top`
+- `Cable management) and place it where your cables run. Three levels: hoses at the bottom, power in the middle, network on top.`
+- `Cable management) and plug the racks in again.`
+- `Cable management) stacks three levels on one floor lane: hoses at the bottom, power in the middle, network on top.`
+- `Cable management).`
+- `Cable management). Power, air and network cables simply cross a pipe shelf over its top level`
+- `Cable management). Press again to unplug {1}.`
+- `Cable management): cables go up into them where a tray hangs, run over machines and walkways and come down again. Two levels: the high trays cross the low ones without joining - one for power, one for network.`
+- `Cable management); a network switch does the same for network cables.`
+- `Cable management: power, air or network junction). The cable runs through it; its free sides feed up to three more racks.`
+- `Cable mess`
+- `Cable not found`
+- `Cable pile`
+- `cable pile ({0} {0}|plural(one=cell,other=cells))`
+- `Cable pulled`
+- `Cable pulled: {0}`
+- `Cable shelf`
+- `Cable shelf / overlay off / tutorial panel`
+- `Cable shelves`
+- `Cable shelves keep the floor free and the cables safe. Required steps:`
+- `Cable too short for this route: {0} (max. {1})`
+- `Cable tool`
+- `Cable tool on / off`
+- `Cable Tray`
+- `CableActor`
+- `CableAddCorner`
+- `CableAddCornerGamepadKey`
+- `CableAddCornerShort`
+- `CableAim`
+- `CableAutoRoute`
+- `CableAutoRouteGamepadKey`
+- `CableAutoRouteShort`
+- `CableCard`
+- `CableCarry`
+- `CableCollision`
+- `CableComponent`
+- `CableComponent0`
+- `CableCut`
+- `CableCutHoldSeconds`
+- `CableDamaged`
+- `CableDamageMeanMinutes`
+- `CableDamageMinLength`
+- `CableDamageSocketClearance`
+- `CableDamageState`
+- `CableDamageToCutSeconds`
+- `CableDropSlack`
+- `CableDropSound`
+- `CableEdit.Answer`
+- `CableEdit.Deselect`
+- `CableEdit.Grab`
+- `CableEdit.Select`
+- `CableEdit.Send`
+- `CableEdit_MakeContext`
+- `CableEditor`
+- `CableEditor.BuilderIdle`
+- `CableEditor.Drag`
+- `CableEditor.Hover`
+- `CableEditor.Move`
+- `CableEditorMove`
+- `CableEnd`
+- `CableFactor`
+- `CableForce`
+- `CableForged`
+- `CableForged.Rejected`
+- `CableGhost`
+- `CableGhostMaterial`
+- `CableGone`
+- `CableGravityScale`
+- `CableHandBone`
+- `CableInHand`
+- `CableJunction`
+- `CableKind`
+- `CableLayout_CheckGrids`
+- `CableLayout_Tick`
+- `CableLayout_UpdateLayout`
+- `CableLength`
+- `CableLockSeconds`
+- `CableLoop`
+- `CableLost`
+- `CableMaterial`
+- `CableMessBody`
+- `CableMessSubject`
+- `CableMeta`
+- `CableNext`
+- `CableNextGamepadKey`
+- `CableNextShort`
+- `CableOfRack`
+- `CablePatched`
+- `CablePickUpSound`
+- `CablePin`
+- `CablePin.Connected`
+- `CablePin.ForgedRejected`
+- `CablePin.Hint`
+- `CablePin.Pinned`
+- `CablePlug`
+- `CablePlugSound`
+- `CablePoint`
+- `CablePointBlocked`
+- `CablePointGamepadKey`
+- `CablePointNoShelf`
+- `CablePointNoTray`
+- `CablePointOutOfReach`
+- `CablePointPipeShelf`
+- `CablePointsGamepadKey`
+- `CablePointShort`
+- `CablePointsToggle`
+- `CablePort`
+- `CablePrev`
+- `CablePrevGamepadKey`
+- `CablePrevShort`
+- `CableRacks`
+- `CableRemovePoint`
+- `CableRemovePointGamepadKey`
+- `CableRemovePointShort`
+- `CableReplaced`
+- `CableRoute`
+- `CableRoute.Laid`
+- `CableRoute_BuildGeometry`
+- `CableRoute_BuildTube`
+- `CableRoute_FindCellPath`
+- `CableRoute_GatherSocketCells`
+- `CableRoute_LayLane`
+- `CableRoute_PlaceStraps`
+- `CableRoute_PlanAutoRoute`
+- `CableRoute_PlanManualRoute`
+- `CableRoute_ShowCable`
+- `CableRoute_TestBlock`
+- `CableRoute_TestCellMask`
+- `CableRoute_TickComponent`
+- `CableRouteTooLongV2`
+- `Cables`
+- `Cables (hold {Use})`
+- `Cables cannot be edited right now`
+- `Cables go with everything you sell. They are free, but you lay them again.`
+- `Cables near a cable shelf climb onto it.`
+- `Cables off the floor`
+- `Cables onto it`
+- `Cables onto this shelf`
+- `Cables removed`
+- `Cables route themselves. For a tidy layout, lay a carried cable along your path, or press C (by default) to show cable points, then look at a laid cable on the floor and move its points (G by default).`
+- `Cables under or right beside a new shelf climb onto it by themselves. Any other cable: cable tool ({CableTool}), select the cable ({Grab}), then {ShelfKey} lays it onto the shelf. A cable you lay can also be pinned on a shelf level ({Point})`
+- `Cables under or right beside it climb on by themselves. Any other cable: cable tool, select it, then the shelf key (B by default) lays it onto the shelf.`
+- `Cables: hold the interact key on the front of the open blade until the ring is full`
+- `CableShelf`
+- `CableShelfShort`
+- `CablesIn`
+- `CablesLaid`
+- `CablesOffConfirmMove`
+- `CablesOffConfirmPlace`
+- `CablesOffV2`
+- `CablesPerRefundedDistributor`
+- `CableStart`
+- `CableTake`
+- `CableTool`
+- `CableTool_BeginDrag`
+- `CableTool_Commit`
+- `CableTool_ComputeAim`
+- `CableTool_Deselect`
+- `CableTool_HidePreview`
+- `CableTool_OnEditResult`
+- `CableTool_PlanAndShowPreview`
+- `CableTool_RebuildHandles`
+- `CableTool_RefreshContext`
+- `CableTool_RefreshEditState`
+- `CableTool_Select`
+- `CableTool_SetOthersDimmed`
+- `CableTool_ShowMarkers`
+- `CableTool_Tick`
+- `CableTool_UpdateCandidates`
+- `CableTool_UpdateDrag`
+- `CableTool_UpdateDragReach`
+- `CableTool_UpdateHighlight`
+- `CableTool_UpdateHover`
+- `CableTool_UpdatePending`
+- `CableTool_UpdateSelection`
+- `CableTool_UpdateVisuals`
+- `CableToolTip`
+- `CableTooShort`
+- `CableUndo`
+- `CableUndoGamepadKey`
+- `CableUndoPing`
+- `CableUndoPingShort`
+- `CableWallPass_Rebuild`
+- `CableWallPass_Tick`
+- `CableWidth`
+- `CableWorkBudgetMs`
+- `CableWraps`
+- `Cable|%d|%s`
+- `CacheEventTrack`
+- `Called to provide sample data for track %d sample number %u, but requested sample number %u.`
+- `Called to provide sample data for track %d which has not requested sample data.`
+- `CallServerMovePacked`
+- `CameraCutTrack`
+- `CameraLookatTrackingSettings`
+- `CameraTrackingFocusSettings`
+- `CampaignDemand`
+- `can't find SRP server param`
+- `CancelIoStoreOnDemandInstallRequest`
+- `Cannot call AddChildTrack with a null folder`
+- `Cannot call AddChildTrack with a null track`
+- `Cannot call AddEventRepeaterSection on a null track`
+- `Cannot call AddEventTriggerSection on a null track`
+- `Cannot call AddSection on a null track`
+- `Cannot call AddTrack on a null sequence`
+- `Cannot call FindTracksByExactType on a null sequence`
+- `Cannot call FindTracksByType on a null sequence`
+- `Cannot call GetByteTrackEnum on a null track`
+- `Cannot call GetChildTracks with a null folder`
+- `Cannot call GetColorTint on a null track`
+- `Cannot call GetDisplayName on a null track`
+- `Cannot call GetMaterialIndex on a null track`
+- `Cannot call GetMaterialInfo on a null track`
+- `Cannot call GetNumChannelsUsed on a null track`
+- `Cannot call GetPropertyName on a null track`
+- `Cannot call GetPropertyPath on a null track`
+- `Cannot call GetSections on a null track`
+- `Cannot call GetSectionToKey on a null track`
+- `Cannot call GetSortingOrder on a null track`
+- `Cannot call GetTrackRowDisplayName on a null track`
+- `Cannot call GetTracks on a null sequence`
+- `Cannot call GetUniqueTrackName on a null track`
+- `Cannot call RemoveChildTrack with a null folder`
+- `Cannot call RemoveChildTrack with a null track`
+- `Cannot call RemoveSection on a null track`
+- `Cannot call RemoveTrack on a null sequence`
+- `Cannot call RemoveTrack on a null track`
+- `Cannot call SetByteTrackEnum on a null track`
+- `Cannot call SetColorTint on a null track`
+- `Cannot call SetDisplayName on a null track`
+- `Cannot call SetMaterialIndex on a null track`
+- `Cannot call SetMaterialInfo on a null track`
+- `Cannot call SetNumChannelsUsed on a null track`
+- `Cannot call SetObjectPropertyClass on a null track`
+- `Cannot call SetPropertyNameAndPath on a null track`
+- `Cannot call SetSectionToKey on a null track`
+- `Cannot call SetSortingOrder on a null track`
+- `Cannot call SetTrackRowDisplayName on a null track`
+- `Cannot clear condition on a null track`
+- `Cannot clear track row condition on a null track`
+- `cannot complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), request rejected because SOCKS server cannot connect to identd on the client.`
+- `Cannot get condition on a null track`
+- `Cannot get track row condition on a null track`
+- `Cannot import texture with non-power of two dimensions`
+- `Cannot set condition on a null track`
+- `Cannot set track row condition on a null track`
+- `CanUseUnversionedPropertySerializationForServerOnly`
+- `Capacity`
+- `Capacity and prices are unchanged.`
+- `Capacity for {0} users`
+- `capacity offline`
+- `Capacity: the tokens per second the platform may take from the token pool (flatscreen`
+- `CapacityKW`
+- `CapacitySection`
+- `CapacityShare`
+- `CapacitySlider`
+- `CapacityStep`
+- `CapRacksCloud`
+- `Caps the frame rate to save power and keep the PC cool.`
+- `CarriedCable`
+- `CarriedCablePoints`
+- `CarriedCableSource`
+- `Carry a crate to a supply shelf to unpack it.`
+- `Carry the crate to a supply shelf: {Use} on a compartment unpacks it. The empty crate goes back onto the dock for its deposit`
+- `carry the faulty blade to the server workbench: it repairs it`
+- `CarryCable`
+- `CarryingCable`
+- `CarryRackDrain`
+- `CarryRackNetwork`
+- `CatCables`
+- `CatCooling`
+- `CategoryCables`
+- `CatPower`
+- `CatRacks`
+- `CatSupply`
+- `CauseAirFilterDoorRackV2`
+- `CauseAirFilterOutRackV2`
+- `CauseAirFilterRackV2`
+- `CauseCableCut`
+- `CauseCableDamaged`
+- `CauseCablePulled`
+- `CauseCooling`
+- `CauseCoolingDown`
+- `CauseCoolingLowPressure`
+- `CauseCoolingNoLines`
+- `CauseCoolingNoPower`
+- `CauseLoopRack`
+- `CauseNoCooling`
+- `CausePower`
+- `CausePowerDown`
+- `CDU water INPUT at its foot: the rack's loop needs {0}`
+- `CDU water, power, drain`
+- `CDUs, cooling towers, immersion tanks`
+- `Change this only when the per-frame estimate is wrong for your content: compare the machine's peak working set against the MB/frame the concurrency log reports. This is a cost model, not a tuning knob - use MemoryBudgetFraction to trade memory for throughput.`
+- `Changes the coolant of chillers and CDUs and flushes liquid-cooled racks at their valves. Only on water + drain lines - a drone carries no canisters.`
+- `ChannelsTracks`
+- `ChannelsTracks_Key`
+- `Chaos Tracked Geometry:`
+- `CharacterServerMovePackedBits`
+- `CheatClass`
+- `CheatCommands`
+- `CheatManager`
+- `CheatManagerExtension`
+- `CheatManagerExtensions`
+- `CheatScript`
+- `CheatScript.%s`
+- `Check your racks' power, cooling and network cables.`
+- `ChecklistCables`
+- `Chicken switch to disable the new code to reset tracking & instance count during OnRegister, if this causes problems.`
+- `ChildTrack_`
+- `ChildTracks`
+- `Chillers and CDUs now only cool on a water line and a drain line. Yours without them stopped cooling, and the racks behind them are throttled.`
+- `Choose machines`
+- `cleartext track 2`
+- `ClearTrackCondition`
+- `ClearTrackRowCondition`
+- `Click two corners on the floor: everything built inside - with the parts in its racks and the cables between the things - becomes a blueprint you can put down again as a whole. Cables to things outside stay yours to plug.`
+- `Click two corners on the floor: everything inside - parts and cables included - becomes a blueprint you can place again.`
+- `ClientCableEditResult`
+- `ClientCheatFly`
+- `ClientCheatGhost`
+- `ClientCheatWalk`
+- `ClientOpenRackService`
+- `CloggedFilterCoolingShare`
+- `CloseBracket`
+- `CloseRackService`
+- `Cloud customers want your racks: at the flatscreen, {Path}`
+- `Cloud rentals: customers rent your racks`
+- `Cloud rentals: customers rent your racks ({0})`
+- `Cluster Server Edition`
+- `Codex) explains every machine and every chain. Each topic has its lessons: Start runs one with the goal panel and the marker. An incident lesson starts right away, the others as soon as they apply.`
+- `CoinNoMiningRacks`
+- `Coins earn less than the power of the mining racks costs. Switch racks back to Projects or pick another coin.`
+- `Coins from your racks`
+- `Colors for cables, sockets, the overlay and line accents that stay apart for this kind of color vision. Also turns on the line symbols.`
+- `Comma separated list of data layer names that aren't allowed to be unloaded or deactivated on the server`
+- `Company): a bot station with a power cable. At its screen (E) you assign up to {0} machines; its bot swaps clogged air filters (spares go into its magazine) and resets network outages by itself.`
+- `Compare the rack modes`
+- `Compare what the rack modes pay: {Path}.`
+- `Component doesn't match track scriptstruct`
+- `CompositePower`
+- `Compress each track independently`
+- `CompressedChannelsTracks`
+- `CompressedChannelsTracks_Key`
+- `CompressedTrack`
+- `Compute) and move rack groups to what pays most.`
+- `ComputeLightPowerDeltaCS`
+- `Connect a generator`
+- `Connect it like a CDU: water, power and a drain.`
+- `Connect power and network only`
+- `Connect power and network, then press <key action="Interact"/>.`
+- `Connect power, air and network to your rack (aim at a socket: {Use} takes and plugs a cable)`
+- `Connect power, cooling and a network cable.`
+- `Connect power, then load spare parts into its magazine.`
+- `Connect the cooling tower`
+- `Connect your rack`
+- `ConnectCooling`
+- `Connection accepted from server`
+- `ConnectPower`
+- `Console settings are saved separately for client/server/other in basedir folder`
+- `Context: %s | Priority: %d | Tracking Mode: %s%s`
+- `Contract {Customer} runs ({Time} left): keep its racks powered, cooled and on the network`
+- `ControlRigReplayTracks`
+- `Controls how many seconds an audio track can be out of sync in a Sequence before we attempt a time correction.`
+- `Controls whether D3D12 RHI should track all allocation information (default = off).`
+- `Controls whether edge fixup tracking is installed on landscape heightmap textures.  Default enabled (1).`
+- `Controls whether observers will get locked during commands flushing.`
+- `Controls whether ray tracing features can be toggled on demand at runtime without restarting the game.`
+- `Controls whether we track global FX budgets.`
+- `ConvertToAnimationStateMachine`
+- `ConvertToAnimationStateMachinePure`
+- `Cool air for the racks up to tier 3`
+- `Cool your rack`
+- `Coolers behind a cooling tower draw far less water from the main.`
+- `Coolers draw 0.5 L/min per kW of heat from the main.`
+- `Coolers draw water in L/min for their heat. Over the budget: low pressure.`
+- `Cooling`
+- `cooling`
+- `cooling ({1}: {2})`
+- `Cooling at {0}`
+- `Cooling Down for %.4g seconds`
+- `Cooling down {0}`
+- `Cooling loop`
+- `Cooling loop fouled`
+- `Cooling loop fouled: {0} of its cooling. Flush it at the panel on its back. Next: {1}.`
+- `cooling points %d, %s`
+- `Cooling problem`
+- `Cooling Pump Enjoyer 3000`
+- `Cooling Tower`
+- `Cooling tower`
+- `Cooling tower and buffer tank`
+- `cooling towers come with level {0}`
+- `Cooling towers come with level {0}: the coolers behind one draw far less water from the main. Until then: fewer water-fed coolers, or air handlers for some racks.`
+- `Cooling)`
+- `Cooling) and a network cable from a hub under the flatscreen to your rack ({Use} on the sockets)`
+- `Cooling) and place them near the rack.`
+- `Cooling) and plug its duct into the rack ({Use} on the sockets)`
+- `Cooling) between the water main and the coolers: the coolers behind it draw only a small share of their water from the main.`
+- `Cooling) in front of the coolers takes most of it: behind it they draw only {4} from the main, for up to {5} L/min. It needs power, a drain line and a fill pack (Supplies) that scales up {6}`
+- `Cooling) in its water line: water chain`
+- `Cooling) into its water line: water in at the CDU, a water line from its front into the rack`
+- `Cooling) into the water line in front of it.`
+- `Cooling) to it.`
+- `Cooling).`
+- `Cooling): a cooling stage like the immersion tank, but {0} kW in one machine on the floor of two tanks`
+- `Cooling): like a CDU it sits in the water line of your liquid racks and cools them`
+- `Cooling): put it into the water line behind a CDU, the liquid racks behind it. It stores chilled water`
+- `Cooling: pure water through a CDU, and a drain line.`
+- `CoolingCablePath`
+- `CoolingCablePoints`
+- `CoolingCapacityKW`
+- `CoolingColor`
+- `CoolingCostPerSecond`
+- `CoolingDemandKW`
+- `CoolingFactor`
+- `CoolingFailed`
+- `CoolingFailedAir`
+- `CoolingFailureEffect`
+- `CoolingLimiter`
+- `CoolingLink`
+- `CoolingOutlet`
+- `CoolingPlugColor`
+- `CoolingPort`
+- `CoolingRadius`
+- `CoolingRoot`
+- `CoolingRoute`
+- `CoolingRow`
+- `CoolingSocketMesh`
+- `CoolingSource`
+- `CoolingSummary`
+- `CoolingSupplyKW`
+- `CoolingTable`
+- `CoolingTower`
+- `CoolingTowerBody`
+- `CoolingTowerShort`
+- `CoolingTowerSubject`
+- `CoolingTowerTip`
+- `Cools the liquid racks behind it on its water line.`
+- `Copy a rack`
+- `Copy a rack with its parts: look at {Rack} and press {Copy}, then put the copy down. Its parts go in by themselves, each paid`
+- `Copy what you look at (buy one more; racks with their parts)`
+- `Copy: the middle mouse button on a rack places copies with the same parts, each paid like one put in by hand.`
+- `CopyRackGamepadKey`
+- `Core.ServerNetConn`
+- `Core.ServerRPCDoS`
+- `Core.ServerRPCDoSEscalation`
+- `Core|Generators`
+- `Costs about {0}: {1} {1}|plural(one=rack,other=racks)`
+- `Costs exceed income. Launch or update products, or switch off spare racks.`
+- `CotfServerConnection`
+- `Could not connect to server`
+- `Could not start the game (server travel failed).`
+- `Couldn't handshake with server`
+- `CRACKURL`
+- `CreateMetaSoundGeneratorHandle`
+- `Crypto mining: racks mine coins`
+- `Crypto mining: racks mine coins ({0})`
+- `CurrentTrackingStatus`
+- `CurveTrack`
+- `Customers rent racks for a fixed time and pay per minute.`
+- `Customers rent racks for a fixed time. They pay per minute while the racks run, and a bonus when the promised availability (SLA) is met. Required steps:`
+- `CustomMeshGenerator`
+- `CustomRackName`
+- `cut {1} {1}|plural(one=step,other=steps) up: the {0} has no live input. Connect it to a generator.`
+- `cuts off {1} {1}|plural(one=rack,other=racks)`
+- `cuts off {2} {2}|plural(one=rack,other=racks)`
+- `D3D12.StablePowerState`
+- `D3D12.TrackAllAllocations`
+- `D:\build\++UE5\Sync\Engine\Plugins\Runtime\Metasound\Source\MetasoundEngine\Private\MetasoundGeneratorHandle.cpp(613)`
+- `D:\build\++UE5\Sync\Engine\Plugins\Runtime\Metasound\Source\MetasoundEngine\Private\MetasoundGeneratorHandle.cpp(631)`
+- `D:\build\++UE5\Sync\Engine\Plugins\Runtime\Metasound\Source\MetasoundEngine\Private\MetasoundGeneratorHandle.cpp(647)`
+- `D:\build\++UE5\Sync\Engine\Plugins\Runtime\Metasound\Source\MetasoundEngine\Private\MetasoundGeneratorHandle.cpp(668)`
+- `D:\build\++UE5\Sync\Engine\Plugins\Runtime\Metasound\Source\MetasoundEngine\Private\MetasoundGeneratorHandle.cpp(718)`
+- `D:\build\++UE5\Sync\Engine\Plugins\Runtime\Metasound\Source\MetasoundGenerator\Private\MetasoundOperatorCache.cpp(273)`
+- `D:\build\++UE5\Sync\Engine\Plugins\Runtime\Metasound\Source\MetasoundGenerator\Private\MetasoundOperatorCache.cpp(336)`
+- `D:\build\++UE5\Sync\Engine\Plugins\Runtime\ResonanceAudio\Source\ResonanceAudio\Private\ResonanceAudioLibrary\resonance_audio\dsp\filter_coefficient_generators.cc`
+- `D:\build\++UE5\Sync\Engine\Source\Runtime\CookOnTheFly\Private\CookOnTheFlyServerConnection.cpp`
+- `D:\build\++UE5\Sync\Engine\Source\Runtime\Engine\Classes\AI\Navigation\NavPathObserverInterface.h`
+- `D:\build\++UE5\Sync\Engine\Source\Runtime\Experimental\IoStore\OnDemand\Private\OnDemandContentInstaller.cpp(1611)`
+- `D:\build\++UE5\Sync\Engine\Source\Runtime\Experimental\IoStore\OnDemand\Private\OnDemandContentInstaller.cpp(1751)`
+- `D:\build\++UE5\Sync\Engine\Source\Runtime\Experimental\IoStore\OnDemand\Private\OnDemandContentInstaller.cpp(1803)`
+- `D:\build\++UE5\Sync\Engine\Source\Runtime\Experimental\IoStore\OnDemand\Private\OnDemandContentInstaller.cpp(1846)`
+- `D:\build\++UE5\Sync\Engine\Source\Runtime\Experimental\IoStore\OnDemand\Private\OnDemandHttpIoDispacher.cpp(1974)`
+- `D:\build\++UE5\Sync\Engine\Source\Runtime\Experimental\IoStore\OnDemand\Private\OnDemandHttpIoDispacher.cpp(2114)`
+- … 4846 additional matches omitted from this readable excerpt.
+## Hardware / compute (196 strings)
+
+- `%d racks; %s: %s, %.1f tokens/s, power %s, cooling %s; %s: %s`
+- `.?AV<lambda_1>@?1???$create@AEBUConfiguration@rl4@@V?$vector@V?$vector@U?$LODSpec@G@rl4@@V?$PolyAllocator@U?$LODSpec@G@rl4@@$07VDefaultMemoryResource@pma@@@pma@@@std@@V?$PolyAllocator@V?$vector@U?$LODSpec@G@rl4@@V?$PolyAllocator@U?$LODSpec@G@rl4@@$07VDefaultMe`
+- `.?AV<lambda_1>@?1???$create@AEBV?$vector@V?$vector@V?$vector@GV?$PolyAllocator@G$07VDefaultMemoryResource@pma@@@pma@@@std@@V?$PolyAllocator@V?$vector@GV?$PolyAllocator@G$07VDefaultMemoryResource@pma@@@pma@@@std@@$07VDefaultMemoryResource@pma@@@pma@@@std@@V?$Po`
+- `.?AV<lambda_1>@?1???$create@V?$unique_ptr@VMachineLearnedBehaviorEvaluator@rl4@@V?$function@$$A6AXPEAVMachineLearnedBehaviorEvaluator@rl4@@@Z@std@@@std@@AEAPEAVMemoryResource@pma@@@?$ManagedInstance@V?$unique_ptr@VMachineLearnedBehavior@rl4@@V?$function@$$A6AX`
+- `.?AV<lambda_1>@?1???$create@V?$unique_ptr@VMachineLearnedBehaviorEvaluator@rl4@@V?$function@$$A6AXPEAVMachineLearnedBehaviorEvaluator@rl4@@@Z@std@@@std@@V?$vector@GV?$PolyAllocator@G$07VDefaultMemoryResource@pma@@@pma@@@2@@?$ManagedInstance@V?$unique_ptr@VMach`
+- `.?AV<lambda_1>@?1??create@Factory@cpu@ml@rl4@@SA?AV?$unique_ptr@VMachineLearnedBehaviorEvaluator@rl4@@V?$function@$$A6AXPEAVMachineLearnedBehaviorEvaluator@rl4@@@Z@std@@@std@@AEBUConfiguration@5@PEAURigMetadata@5@PEBVReader@dna@@PEAVMemoryResource@pma@@@Z@`
+- `0: Do not collapse to a single memory barrier, useful for tracking single resource transitions in external tools`
+- `0: Scale up when memory is below half the limit  1: Scale up when there is enough memory for two more workers, based on the average current worker memory useOnly affects behavior when r.ShaderCompiler.MemoryLimit is non-zero`
+- `5 racks, mainframes and GPUs up to the BX301; storage racks for your tokens.`
+- `5 racks, mainframes, GPUs up to the BX301`
+- `??$?5V?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaultAllocator@$0CA@@@UFImageMemoryCounter@MemoryCounters@Private@Mutable@UE@@@Private@Mutable@UE@@@Private@Mutable@UE@@YAXAEAVFInputArchive@012@AEAV?$TArray@EV?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaul`
+- `??$?5V?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaultAllocator@$0CA@@@UFMeshMemoryCounter@MemoryCounters@Private@Mutable@UE@@@Private@Mutable@UE@@@Private@Mutable@UE@@YAXAEAVFInputArchive@012@AEAV?$TArray@EV?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefault`
+- `??$?6V?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaultAllocator@$0CA@@@UFImageMemoryCounter@MemoryCounters@Private@Mutable@UE@@@Private@Mutable@UE@@@Private@Mutable@UE@@YAXAEAVFOutputArchive@012@AEBV?$TArray@EV?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefau`
+- `??$?6V?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaultAllocator@$0CA@@@UFMeshMemoryCounter@MemoryCounters@Private@Mutable@UE@@@Private@Mutable@UE@@@Private@Mutable@UE@@YAXAEAVFOutputArchive@012@AEBV?$TArray@EV?$TMemoryTrackingAllocatorWrapper@V?$TSizedDefaul`
+- `A drone swaps a faulty blade in a mainframe for a healthy spare from the hub's magazine and brings the faulty one into the bin. With Supply runs on, the cycle runs by itself: the drones carry faulty blades from the bin to a supply shelf, a technician repairs t`
+- `A mainframe counts as 2 racks for projects.`
+- `A mainframe counts as {0} racks.`
+- `A mainframe holds eight blades from the server workbench.`
+- `A mainframe needs power on its own line and network.`
+- `A ten-billion valuation. At the server workbench you assemble blades for mainframes, technicians keep spares ready, and enterprise customers rent your mainframes.`
+- `Allows to cull debug shapes against the view frustum. This helps in high item number situations but incurs a price on the CPU.`
+- `Bigger = more work, a bit more $ per compute, more loyal customers, but slower.`
+- `Blade roles and blueprints at the server workbench: GPU blades take Compute, Inference or Mining firmware (re-flashed in seconds), Storage blades hold drives; a technician keeps spares of a blueprint`
+- `Blades run in a mainframe: keep the blade on a supply shelf until one stands ({Menu}`
+- `Build a server workbench and a mainframe: at the workbench you design and assemble the blades the mainframe runs on.`
+- `CableTool_ComputeAim`
+- `can't find SRP server param`
+- `Caps the frame rate to save power and keep the PC cool.`
+- `Change this only when the per-frame estimate is wrong for your content: compare the machine's peak working set against the MB/frame the concurrency log reports. This is a cost model, not a tuning knob - use MemoryBudgetFraction to trade memory for throughput.`
+- `Cloud: enterprise contracts for mainframes with Inference blades`
+- `Compute) and move rack groups to what pays most.`
+- `ComputeLightPowerDeltaCS`
+- `ComputeTaskWorker_EndOfFrameUpdate`
+- `CpuMesh`
+- `CPUMultiplier`
+- `CpuMultiplier`
+- `Datacenter_Mainframes4`
+- `DatacenterMainframes`
+- `DatacenterMainframesHint`
+- `DCT.Rack.Slot.CPU`
+- `DCT.Rack.Slot.GPU`
+- `DCT.Rack.Slot.RAM`
+- `dh_paramgen_generator`
+- `Draw target states, color coded by which ServerFrame they originate from, replicated targets are large and extrapolated targets are small. There is a Z offset to the draw calls.`
+- `Dump Mutable plugin global tracked memory absolute counter.`
+- `Dump Mutable plugin global tracked memory counter.`
+- `Each blade's role fits one use: Compute for projects, Inference for the AI platform and the cloud, Mining for mining. The bay tiles in the rack view show the factor.`
+- `EInterchangePropertyTracks::CameraPostProcessSettingsDepthOfFieldDepthBlurAmount`
+- `EInterchangePropertyTracks::CameraPostProcessSettingsHistogramLogMax`
+- `EInterchangePropertyTracks::CameraPostProcessSettingsHistogramLogMin`
+- `EInterchangePropertyTracks::CameraPostProcessSettingsMotionBlurAmount`
+- `EInterchangePropertyTracks::HeterogeneousVolumeFrame`
+- `Enable DRED GPU Crash debugging mode to track the current GPU state and logs information what operations the GPU executed last.Has GPU overhead but gives the most information on the current GPU state when it crashes or hangs.`
+- `Enable Lightweight DRED GPU Crash debugging mode to track the current GPU state and logs information what operations the GPU executed last.Gives the basic information on the current GPU state when it crashes or hangs on all PC hardware.`
+- `Enable resource tracking in the GPU Crash Dumps.`
+- `Enable stable power state. This increases GPU timing measurement accuracy but may decrease overall GPU clock rate.`
+- `Enables Mutable plugin global memory tracking, peak and total.`
+- `enough for a whole row of mainframes. Five water outputs at its front; water in and a drain line at its station, power at its back. At full load it draws {1} L/min from the water main: put a cooling tower in front of it (it covers {2} L/min).`
+- `F, rack view) switch many racks at once on the Compute board (Agent Ops`
+- `F, rack view) switch many racks at once on the Compute board; the overlay key until 'Rack modes' shows each rack's mode by colour.`
+- `F: switch racks from Projects to another mode in the rack view or on the Compute board`
+- `FComputeGraphTaskWorker::SubmitWork`
+- `FComputeGraphTaskWorker::SubmitWork::SubmitDesc`
+- `FComputeLightPowerDeltaCS`
+- `For a project it counts as two racks, whatever its blades compute.`
+- `For example, 1.5 means leave at least enough memory for 1.5 times the memory currently used by an average shader compiler worker`
+- `Fraction (0.05..1.0) of each currently-available memory pool - physical and GPU-shared alike - that in-flight readback frames may occupy; the rest is left for the decoder, encoder queue and the rest of the app. A share of what is already free, so it compounds `
+- `Frame [%04d]: Track for Variable '%s' has incorrect type.`
+- `Frame [%04d]: Track for Variable '%s' is missing in replay.`
+- `Frame [%04d]: Variable '%s' for stored track is missing.`
+- `GetVideoTrackFrameRate`
+- `GetVideoTrackFrameRates`
+- `GpuPips`
+- `Healthy spare blades for hot swaps in its mainframes. A bot only swaps in a blade of the failed one's kind: the same blueprint, or the same role and size. With Supply runs on, its drones keep {0} of each size its mainframes hold, spares of the kinds in their b`
+- `How many frames history to use in Niagara's runtime performance trackers.`
+- `How many frames in game performance tracking should store in it's history.`
+- `How much to bias the memory estimated required per worker from the current average across the workers towards the current max of any worker.`
+- `If true, the engine will attempt to load an encryption PacketHandler component and fill in the EncryptionToken parameter of the NMT_Hello message based on the ?EncryptionToken= URL option and call callbacks if it's non-empty. Additionally, a value of '2' will `
+- `Inference blades in a running mainframe open enterprise cloud contracts.`
+- `Install a CPU, PSU, GPU and RAM in your rack ({Use} on the rack)`
+- `Install CPU, PSU, GPU and RAM: <key action="Interact"/> on the rack.`
+- `Its clock only counts while the run reaches the target speed: more racks, mainframes and the Rush help.`
+- `L10FramePower`
+- `Lower this when a file-sequence transcode starves the rest of the machine, or raise it to trade memory headroom for throughput on a machine dedicated to transcoding.`
+- `Lower this when a transcode starves the rest of the machine or the job fails for memory, or raise it to trade memory headroom for throughput on a machine dedicated to transcoding.`
+- `Marketing is done by people now. Every marketing computer was replaced by a workstation at the same place; its power and network cables stay. The racks that got their network through a marketing computer were unplugged: plug them into a switch again.`
+- `Max number of bits allowed in each packed movement RPC. Used to protect against bad data causing the server to allocate too much memory.`
+- `Memory pressure is based on page allocation compared to pool capacity.`
+- `Minimum number of frames closest to the latest received server state that always use Extrapolation (PI + extrapolated target) inside the transition zone.`
+- `mode Mining, or a rack group on the Compute board. It warms up for {Warmup} s, then mines at full power`
+- `MovieSceneCameraFramingZoneTrack`
+- `MovieSceneControlRigParameterTrack`
+- `MovieSceneMaterialParameterCollectionTrack`
+- `MovieSceneNiagaraBoolParameterTrack`
+- `MovieSceneNiagaraColorParameterTrack`
+- `MovieSceneNiagaraFloatParameterTrack`
+- `MovieSceneNiagaraIntegerParameterTrack`
+- `MovieSceneNiagaraParameterTrack`
+- `MovieSceneNiagaraVectorParameterTrack`
+- `MovieSceneParticleParameterTrack`
+- `MovieSceneSkeletalAnimRootMotionTrackParams`
+- `Multiplier applied to the average memory across shader compiler workers to find the soft limit.`
+- `mutable.EnableGlobalMemoryTracking`
+- `My computer has no power!`
+- `net.MaxConnectionsToTickPerServerFrame`
+- `Niagara GPU data buffer allocation chunk size used to round GPU allocations in bytes, must be power of 2 (Default=4096)`
+- `No compute racks yet`
+- `Not enough memory to transcode a single frame: one frame needs ~{0} MB, but only ~{1} MB of the ~{2} MB available can be budgeted for transcoding. Lower the source resolution, close other GPU applications, or transcode on a machine with more memory.`
+- `Number of frames the global FX budget tracking will hold to work out it's average frame time.`
+- `Number of frames to look forward and behind when looking for equivalent actions in proposals when server produces an action or client re-produces an acton during resim, as well as in predicted actions when receiving a confirmed action from the server. A value `
+- `Number of probes along one dimension of the probe atlas cache texture. This controls the memory usage of the cache. Overflow currently results in incorrect rendering. Aligned to the next power of two.`
+- `On: the bots of a group's mainframes swap in blades of blueprints in the group's colour (set the colour in the blueprint at the server workbench) - a new blueprint rolls out at the next swaps. Off: they swap in the same kind of blade.`
+- `One cooling stage for a whole row of mainframes.`
+- `Open a rack to install CPUs, GPUs, RAM and a power supply.`
+- `OptimusNode_ComputeKernelFunctionGeneratorClass`
+- `Per-mip slot ceiling for grow-on-demand. 0 = no cap (grow up to worst-case tile count, returning the clip to its pre-virtualization VRAM footprint). >0 caps slot growth; overflow falls back to the shader's lower-mip upscale path. Default 0.`
+- `PowerTipMainframe`
+- `r.MegaLights.LightPowerDelta.AsyncCompute`
+- `r.PathTracing.CameraMediumTracking`
+- `r.ShaderCompiler.MemoryUsedPerWorkerBiasTowardsMax`
+- `Rack groups switch many racks at once on the Compute board.`
+- `Racks in mining mode compute coins instead of tokens.`
+- `Racks in Mining mode compute coins instead of tokens. Older GPUs mine well relative to what they bring on projects. Required steps:`
+- `Racks of a group switch their mode together on the Compute board (Agent Ops`
+- `Ratio used to compute the maximum numbers of workers allowed during oversubscription.`
+- `Read-only switch to turn off the CPU culling machinery for the project, allows the whole scene extension to be disabled for non-nanite platforms.`
+- `Restore Mutable plugin global tracked memory counter.`
+- `RigVMMemoryStorageGeneratorClass`
+- `Roles: Compute for projects, Inference for the AI platform and the cloud, Mining for mining, Storage for drives. A blade in the wrong use computes less.`
+- `SampleTrackMemoryData`
+- `Sequencer.MaterialParameterEntityLifetimeTracking`
+- `Server blade from the server workbench: 1 CPU, 2 GPUs, 2 RAM. Slide it into a free mainframe bay.`
+- `Server blade from the server workbench: 2 CPUs, 4 GPUs, 4 RAM. Slide it into a free mainframe bay.`
+- `Server workbench: {0} chassis ({1} CPU, {2} GPU, {3} RAM)`
+- `ServerFrame`
+- `ServerReceiveDeltaSourceInputFrame`
+- `ServerReceiveDeltaSourceStateFrame`
+- `Set number of entities per page. Must be power of 2. Larger reduces fixed memory overhead of FEntityData page lookup but requires bigger contiguous memory blocks per page`
+- `SetVideoTrackFrameRate`
+- `Should we compress script bytecode to save memory. Will be uncompressed on demand.`
+- `Specifies a memory limit (in MiB) for all ShaderCompileWorker (SCW) processes.If the total memory consumption of all SCW processes exceeds this limit, the editor will start to suspend workers and reschedule compile jobs.By default 0, effectively disabling the `
+- `SpectrogramRackUnitSettings`
+- `srp_verify_server_param`
+- `status %s, %.1f / %.1f tokens/s, load %.0f W / psu %.0f W, cost %.2f $/s`
+- `Switch a rack group to Mining on the Compute board: mining racks make coins, not tokens.`
+- `Switch a rack to Mining in its rack view, or a whole colour group on the Compute page. It warms up for {1} s, then mines at full power.`
+- `Switch it on so bots of its {0} mainframes swap in blueprints of its colour (set it in the blueprint at the server workbench). A blade of another role runs at {1} there.`
+- `T4 racks need filtered, T5 soft, mainframes pure water.`
+- `the clock waits. Faster racks, mainframes, more racks on the run.`
+- `the clock waits. The run uses at most {1} racks, so only faster racks help: mainframes in Projects mode (each counts as 2 racks). Rush picks the fastest.`
+- `The hash of the racks that mine right now. A rack mines after its warm-up, while it runs; the GPUs its CPU feeds count, throttling lowers it.`
+- `The number of packets lost in a row (in or out) for us to consider the frame as having bursts of packet loss.Not affected by NetAnalytics.MinimumNumberOfPacketsForBurstTracking.`
+- `The ops manager takes over the compute market: accepts cloud offers and assigns racks, switches rack groups between projects and mining, sells mined coins. Rules: company menu`
+- `The preferred ping type reported to the player controller. 1 = RoundTrip (including server frame time), 2 = RoundTripExclFrame, 4 = ICMP, 8 = UDPQoS`
+- `The server workbench builds blades for mainframes.`
+- `They take faulty blades lying on a supply shelf, the floor or a workbench to a free bench, buy the failed part again and put the healthy blade on a shelf. Hot swaps in the mainframes stay yours.`
+- `This adapts the active worker count to changes in the memory usage across the workers, usually before a violation occurs improving stability.`
+- `TmvMediaFrameProducerTrackInfo`
+- `Toggle for runtime cylce counts tracking Niagara's frame time.`
+- `ULiveLinkFrameInterpolationProcessor::FetchWorker`
+- `ULiveLinkFramePreProcessor::FetchWorker`
+- `ULiveLinkFrameTranslator::FetchWorker`
+- `UMovieSceneCameraFramingZoneTrack`
+- `UMovieSceneControlRigParameterTrack`
+- `UMovieSceneMaterialParameterCollectionTrack`
+- `UMovieSceneNiagaraBoolParameterTrack`
+- `UMovieSceneNiagaraColorParameterTrack`
+- `UMovieSceneNiagaraFloatParameterTrack`
+- `UMovieSceneNiagaraIntegerParameterTrack`
+- `UMovieSceneNiagaraParameterTrack`
+- `UMovieSceneNiagaraVectorParameterTrack`
+- `UMovieSceneParticleParameterTrack`
+- `Unique parts for mainframes: built, flashed and repaired at the server workbench.`
+- `Untracked Memory`
+- `UOptimusNode_ComputeKernelFunctionGeneratorClass`
+- `URigVMMemoryStorageGeneratorClass`
+- `URigVMMemoryStorageGeneratorClass_Auxiliary`
+- `Use a worker thread for raw input messages to remove processing from game thread. Mice with high polling rates can take multiple milliseconds per frame even on fast CPUs. When the cvar is changed a CVarSinkHandler will attempt to switch the thread used for han`
+- `Using just the average underestimates the risk of going over the limit when a small number of workers are using a lot of memory.`
+- `Waits for the GPU to be idle after submitting a command buffer. Useful for tracking GPU hangs.`
+- `What approach to use when scaling up or down the active shader compiler workers when running with a memory limit.`
+- `When 1 (default), a virtualized mip buffer doubles its slot count (up to r.TmvMedia.MipBudgetMax) the first time visible tiles exceed its current capacity. Eliminates the lower-mip upscale fallback in exchange for one buffer realloc + GPU copy when a clip's fr`
+- `When enabled if not violating the memory, but there isn't sufficient memory for one more worker at the current average memory consumption scale back by one worker.`
+- `When enabled, pins UComputeDataProvider objects in GC via an FGCObject while the deferred game-thread cleanup lambda is in flight. Prevents a use-after-free when GC runs between ~FPCGComputeGraphContext (worker thread) and the lambda executing (game thread).`
+- `When set, out-of-memory conditions in a local shader compile worker will be treated as regular out-of-memory conditions and propagated to the main process.`
+- `When true, perform server-side input validation through FNetworkPhysicsData::ValidateData on the Game Thread, note that LocalFrame will be the same as ServerFrame on Game Thread. If false, perform the call on the Physics Thread.`
+- `When true, switch over to replicating with Predictive Interpolation temporarily, when the client receive target states from the server for frames that have not yet simulated on the client. When false apply the received target via a resimulation when the client`
+- `Whether to compute light power delta using async compute.`
+- `Whether to stream-in VB/IB buffers required to update dynamic geometry on-demand instead of keeping it in memory.`
+- `Whether to use the same permutation regardless of local lights state. This may improve RT time at expense of some GPU time`
+- `Window size in SVT frames around which requests to a SVT are considered to belong to the same instance. A streaming instance is an internal book keeping object to track playback of a SVT asset in a given context. Default: 5.0`
+- `You need a CPU, a PSU (power supply), at least one GPU and RAM.`
+- `Your compute racks by what they do, weighted by their tok/s: on a project, mining, rented out, idle (making tokens), stalled (idle while the token storage is full) and offline.`
+- `Zero Mutable plugin global tracked memory counter.`
+- `{0} tokens/s`
+- `{Machine}: take the finished blade ({Use}), then carry it to a mainframe`
+
+## High-confidence examples
+
+- `DatacenterCard`, `DatacenterCell`, and `ContractsCard` are project-specific UI/data identifiers.
+- `CoolingCapacityKW`, `CoolingDemandKW`, `CoolingSupplyKW`, `CoolingCostPerSecond`, `CoolingRoute`, `CoolingSource`, and `CoolingSummary` indicate cooling-system data/logic names.
+- Format strings mention offers, contracts, rented racks, reputation, mail/tutorial/research/upgrade counts, machine condition, rack restoration, power, cooling, network links, and cable routes.
+- Economic diagnostics include income per second/minute, expected versus paid amounts, running costs, automatic income, rewards, and products.
+- One embedded format string reads: `DataCenter Tycoon ... %d cores, %.0f GB ...` indicating a hardware/specification display string.
+
+These strings provide much better evidence of game feature areas than the generic Unreal engine symbols, but they do not disclose exact formulas or execution order.

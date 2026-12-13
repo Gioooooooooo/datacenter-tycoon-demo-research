@@ -1,0 +1,53 @@
+﻿# Unreal game research project ignores
+
+# Local game install / copied binaries
+*.exe
+*.dll
+*.pak
+*.utoc
+*.ucas
+*.sig
+*.pdb
+*.uasset
+*.umap
+*.ubulk
+*.uptnl
+*.ushaderbytecode
+
+# Reverse engineering databases / caches
+*.rep/
+*.gpr
+*.gpr.lock
+*.gzf
+*.sla
+*.sla.lock
+*.cache/
+__pycache__/
+*.py[cod]
+
+# Local machine paths / credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Build outputs
+build/
+dist/
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+.venv/
