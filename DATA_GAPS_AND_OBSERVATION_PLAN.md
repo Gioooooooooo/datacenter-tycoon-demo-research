@@ -32,7 +32,7 @@ The machine-readable `BUILD_CATALOG.json` contains all 17 verified definition pa
 | System | Recovered | Still required |
 |---|---|---|
 | Power | Transformer sample: HV→MV 96.3/900 kW at 99%; MV→LV 94.4/600 kW at 98%; source/strip/junction topology | Generator output, per-line limits, transformer loss curve, overload slowdown curve, power cost rates and billing interval |
-| Cooling | 0.5 L/min per kW for described water-fed coolers; CDU 90 kW/45 L/min; immersion 600 kW/300 L/min | Thermal balance, ambient temperature, air cooling curves, cooler efficiency, water quality penalties, pipe limits and failure thresholds |
+| Cooling | 0.5 L/min per kW for described water-fed coolers; CDU 90 kW/45 L/min; immersion 600 kW/300 L/min; T4 filtered water, T5 softened water, mainframes pure water; CDUs/chillers need water + drain; buffer tank bridges CDU failure | Thermal balance, ambient temperature, air cooling curves, cooler efficiency, water-quality thresholds/penalties, pipe limits, buffer capacity and failure thresholds |
 | Network | Switch fan-out, power-line interference and outage concept | Bandwidth, switch capacities, base loss probability, interference modifier and recovery timing |
 | Compute | Model fields, blade roles, example rack output, project progress fields | Per-part throughput, role multipliers, rack tier multipliers, utilization and aggregation curves |
 | Economy | Ledger buckets, SLA penalty, segment modifiers, operating-cost structure, product hype behavior | Price tables, base wages, power/cooling rates, tax/interest, hype curve, customer growth/churn and cost allocation |

@@ -86,3 +86,17 @@ The same process remained in `L_StarterDatacenter`, level 1, with `1 things` and
 ### Later background-session sample (2026-12-13 02:27–02:28 UTC)
 
 Additional records still show `L_StarterDatacenter`, level 1, `1 things`, and `0 cables`. Hitch-triggered samples include 121–200 ms total frame times, with GPU timings varying substantially. One instrumented coverage sample names `Infrastructure_GetDeviceAlerts` at approximately 1.5 ms. The profiler label is evidence that an alert-query path ran; it does not establish alert rules or device-failure behavior. No construction or cable-edit action is recorded in this interval.
+
+### Extended background-session sample (2026-12-13 03:55–04:06 UTC)
+
+The running demo was re-checked without sending input or changing the save. The game remained responsive in `L_StarterDatacenter`, level 1, host mode. The hitch log continued to report `1 things` and `0 cables`; no recorded input actions appeared in the inspected interval. This remains an unpopulated session, so it cannot yield device or economy formulas.
+
+New profiler coverage labels found in this log interval:
+
+- `Infrastructure_DropOverstretchedCables` — observed in a coverage sample alongside `Infrastructure_Simulate` (approximately 0.5 ms and 1.0 ms respectively in that sample). The name establishes an instrumented path for dropping overstretched cables, but not the length threshold, cable selection policy, or whether it is a periodic cleanup pass.
+- `CableTool_UpdateHover` — present in the full log's profiler-label inventory. This adds a hover-update path to the cable interaction target list; it does not establish its selection or highlighting behavior.
+- `CableTool_Tick` and `Infrastructure_Simulate` continue to appear in sparse samples, with recorded examples around 0.5–1.0 ms. These are hitch-triggered coverage timings, not average per-frame costs.
+
+The inspected log's profiler-label inventory now includes `CableTool_ComputeAim`, `CableTool_Tick`, `CableTool_UpdateHover`, `CableWallPass_Tick`, `Infrastructure_DropOverstretchedCables`, `Infrastructure_GetDeviceAlerts`, `Infrastructure_Simulate`, `Infrastructure_UpdateIncidents`, and the `Save_*` functions listed above. A later save file exists in the local SaveGames folder, but its timestamp and size alone do not establish new gameplay state; its contents were not copied or disclosed here.
+
+The interval contains many background-marked hitch samples around 120–337 ms, with occasional higher grouped samples reported by the logger. Because the application was backgrounded and the logger records only threshold-triggered events, these values are not a controlled performance benchmark and must not be used as simulation tick rates or normal frame-time averages.

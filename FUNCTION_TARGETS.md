@@ -39,14 +39,28 @@ The following names were recovered as embedded strings in the Shipping executabl
 - `TokenOverflowPrice`
 - `UpdateFlopRevenueLoss`
 - `ResearchPoints`
+- `UpdateReadyRevenueShare`
+- `GetRevenuePerMinute`
+- `GetRevenuePerSecond`
+- `FastFixRevenueSeconds`
+- `GigRevenueSeconds`
+- `MaxRevenueShare`
+- `CoolingFailureEffect`
+- `CoolingCapacityKW`
+- `CoolingDemandKW`
+- `CoolingSupplyKW`
+- `CoolingCostPerSecond`
+- `BufferCapacity`
 
 ## Runtime profiler labels (observed in the live game log)
 
 - `Infrastructure_Simulate`
 - `Infrastructure_UpdateIncidents`
 - `Infrastructure_GetDeviceAlerts`
+- `Infrastructure_DropOverstretchedCables`
 - `CableTool_Tick`
 - `CableTool_ComputeAim`
+- `CableTool_UpdateHover`
 - `CableWallPass_Tick`
 - `Save_SaveNow`
 - `Save_WriteSlotBytes`
