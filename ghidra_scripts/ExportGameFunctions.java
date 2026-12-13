@@ -1,4 +1,4 @@
-﻿// Export a small, evidence-driven decompiler sample from functions that reference
+// Export a small, evidence-driven decompiler sample from functions that reference
 // project-specific game strings. This is approximate pseudocode, not original source.
 import ghidra.app.decompiler.DecompInterface;
 import ghidra.app.decompiler.DecompileResults;
@@ -23,7 +23,7 @@ public class ExportGameFunctions extends ghidra.app.script.GhidraScript {
         out.println("/* Program: " + currentProgram.getName() + " */\n");
         FunctionManager fm = currentProgram.getFunctionManager();
         Map<String, Function> chosen = new LinkedHashMap<>();
-        String[] keys = {"datacentercard", "datacentercell", "contractscard", "coolingcapacitykw", "coolingdemandkw", "coolingsupplykw", "coolingcostpersecond", "ai platform", "tokens/s", "racks rented", "automatic income", "research points", "model lab", "cloud contracts", "sla", "mainframe", "storage racks", "market events", "power", "cooling"};
+        String[] keys = {"datacentercard", "datacentercell", "contractscard", "coolingcapacitykw", "coolingdemandkw", "coolingsupplykw", "coolingcostpersecond", "ai platform", "tokens/s", "racks rented", "automatic income", "research points", "model lab", "cloud contracts", "sla", "mainframe", "storage racks", "market events", "power", "cooling", "infrastructure_simulate", "infrastructure_updateincidents", "cabletool_tick", "cabletool_computeaim", "cablewallpass_tick", "save_savenow", "save_writeslotbytes", "save_captureworld"};
         DataIterator it = currentProgram.getListing().getDefinedData(true);
         while (it.hasNext() && chosen.size() < 80 && !monitor.isCancelled()) {
             Data d = it.next();

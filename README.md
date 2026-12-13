@@ -11,7 +11,7 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 - **String evidence:** 6,913 unique matching game-domain strings were recovered from native PE sections. They expose names and help text for racks, compute roles, projects/products, cloud contracts/SLAs, reputation, mining, the AI platform, staff, cooling/power, automation, and Project AGI.
 - **Package evidence:** PAK and IoStore headers were inspected. The IoStore TOC exposes a 3,951 entry-count field and 9,504 compressed-block-count field; entries have not yet been enumerated.
 - **Visual evidence:** one installed splash asset plus 23 official Steam-store screenshots are catalogued. Steam screenshots are external references, not captures from the installed demo session.
-- **Live runtime evidence:** the running demo's own `DCTHitches.log` confirms the main-menu map/location actor, startup asset paths, a cable-edit action label, and runtime HUD/settings fields. The inspected sample is still a zero-object/zero-cable main-menu session, not a gameplay capture.
+- **Live runtime evidence:** the running demo transitioned from `L_MainMenu` to playable `L_StarterDatacenter` (level 1). Its own hitch log exposes `Infrastructure_Simulate`, `Infrastructure_UpdateIncidents`, `CableTool_*`, and save-function profiling labels. The first playable sample reports one thing and zero cables; the GVAS save exposes model, finance, staff, market, cloud, AGI, tutorial, and build-definition fields.
 
 ## What is in this repository
 
@@ -29,6 +29,7 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 | `UI_AND_MODELS.md` | UI identifiers, visible screen concepts, mesh evidence, and screenshot status |
 | `LIVE_RUNTIME_OBSERVATIONS.md` | Runtime map/location, action labels, hitch telemetry, and serialized user settings observed from the running demo |
 | `FORMULA_EVIDENCE.md` | Explicit numeric economy, SLA, cooling, pricing, research, and time-control rules recovered from help strings |
+| `DECOMPILATION_PROGRESS.md` | Live Ghidra headless analysis status and targeted export procedure |
 | `Screenshots/` | Installed splash and sourced Steam-store visual references |
 | `*.py` | Small local analysis scripts used to inspect PE metadata and extract strings |
 
@@ -40,7 +41,7 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 
 **Blueprints and assets:** not yet. The installed build uses IoStore containers. Headers were inspected, but a compatible Unreal 5.8 TOC parser/extractor was not available in the environment. The `.sig` file alone is not proof of encryption; no keys were guessed and no DRM or encryption bypass was attempted. No `.uasset`/`.umap` extraction is claimed.
 
-**Gameplay behavior:** help/localization strings and a live main-menu telemetry log support a more concrete behavioral reconstruction. The current live sample has no placed objects or cables; exact tick order, formulas, edge cases, and populated-session behavior remain unverified.
+**Gameplay behavior:** help/localization strings, a playable-map telemetry sample, and the first GVAS save schema support a more concrete reconstruction. Exact tick order, formulas, edge cases, and populated-session behavior remain unverified pending decompiled functions and further live samples.
 
 See `DECOMPILATION_LIMIT.md` for the detailed proof and `GAME_LOOP.md` for the reconstructed systems.
 
@@ -54,5 +55,5 @@ The included Python scripts use local installed binaries and standard PE/disasse
 
 ## Status
 
-The current milestone is **binary reconnaissance + game-system reconstruction + live main-menu runtime observations**. Full native function analysis, populated gameplay capture, and Unreal asset enumeration remain open work items.
+The current milestone is **binary reconnaissance + system/formula extraction + live playable-map runtime observations + targeted native decompilation in progress**. Populated gameplay capture and Unreal asset enumeration remain open work items.
 

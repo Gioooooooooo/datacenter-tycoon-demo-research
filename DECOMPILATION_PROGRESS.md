@@ -1,4 +1,4 @@
-﻿# Targeted decompilation run — 2026-12-12
+# Targeted decompilation run — 2026-12-12
 
 ## Active job
 
@@ -12,11 +12,11 @@ A second Ghidra headless analysis was started against the already-imported Shipp
 - Output target: `DECOMPILED_SAMPLES.c`
 - Process ID at launch: 36480 (Java)
 
-At the latest checkpoint, the Java process remained active, using approximately 1.08 GB of working memory and accumulating CPU time. The Ghidra application log still reports the missing matching PDB. No completed decompilation output has been written yet; the post-script runs only after the analysis stage completes.
+At the latest checkpoint on 2026-12-12 21:04 local time, Java PID 36480 remained active, using approximately 0.8 GB of working memory and accumulating CPU time. The Ghidra application log still reports the missing matching PDB. No completed decompilation output has been written yet; the post-script runs only after the analysis stage completes. The analysis has been left running rather than interrupted.
 
 ## Export strategy
 
-The post-script scans defined data for game-domain strings (e.g. `DatacenterCard`, `ContractsCard`, cooling fields, AI-platform and contract terms), finds code references to those data items, selects containing non-thunk functions, and asks Ghidra's decompiler for up to 30 C-like pseudocode bodies. The output is approximate decompiler output, not recovered original C++ source.
+The post-script scans defined data for game-domain strings (e.g. `DatacenterCard`, `ContractsCard`, cooling fields, AI-platform and contract terms), plus function labels observed in live profiling (`Infrastructure_Simulate`, `CableTool_Tick`, `CableWallPass_Tick`, and save routines). It finds code references to those data items, selects containing non-thunk functions, and asks Ghidra's decompiler for up to 30 C-like pseudocode bodies. The output is approximate decompiler output, not recovered original C++ source. The script was updated before the post-analysis script stage to include the newly observed live function labels.
 
 ## Validation still required
 

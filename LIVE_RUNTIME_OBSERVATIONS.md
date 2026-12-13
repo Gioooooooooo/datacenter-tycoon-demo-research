@@ -23,9 +23,23 @@ The game-created file `%LOCALAPPDATA%\AITycoon\Saved\Logs\DCTHitches.log` contai
 - Frame cap: 60 FPS
 - Hitch threshold: 120 ms
 
-The observed records show the game in `L_MainMenu`, with location actor `BP_DCT_Location_Garage_C_1`, level 0, and initially `solo` then `host` mode. At the inspected points, the world reported `0 things` and `0 cables`; no placed equipment or cabling was observed. A recorded action was `CableEdit.Deselect`. Startup synchronously loaded `/Game/DCT/Maps/L_MainMenu` and `/Game/DCT/Input/IMC_Default` among other assets. These are runtime observations, not proof of the full playable simulation.
+The session first appeared in `L_MainMenu`, with location actor `BP_DCT_Location_Garage_C_1`, level 0, and `solo` then `host` mode. The same running process subsequently transitioned through `L_Transition` into the playable `L_StarterDatacenter` map, with location actor `BP_DCT_Location_Garage_C_0` and level 1. In the latest inspected sample, the world reported `1 things` and `0 cables`. This confirms that a playable map was entered; it does not yet establish a populated build or complete simulation loop. A recorded input action was `CableEdit.Deselect`. Startup synchronously loaded `/Game/DCT/Maps/L_MainMenu`, `/Game/DCT/Input/IMC_Default`, and later `/Game/DCT/Data/DA_DCT_BuildCatalog` among other assets.
 
-The log contains hitch samples over 120 ms while the main menu was active. Some samples identify game, render, and GPU timings; the samples are not representative of a populated data center and should not be used as gameplay performance benchmarks.
+The playable-map telemetry exposes concrete instrumented function labels and timings:
+
+- `Infrastructure_Simulate` — 3.2 ms in the map-transition sample.
+- `Infrastructure_UpdateIncidents` — 0.6 ms in that sample.
+- `Save_SaveNow` — 5.0 ms; `Save_WriteSlotBytes` — 2.1 ms; `Save_SaveGameToMemory` — 1.9 ms; `Save_CaptureWorld` — 0.8 ms during the same save/hitch sample.
+- `CableTool_Tick` and `CableTool_ComputeAim` appear in later cable-tool coverage samples.
+- `CableWallPass_Tick` appears during the transition.
+
+These are observed profiling labels, not decompiled bodies. They provide high-value names for targeted native function selection.
+
+The log contains hitch samples over 120 ms in both the menu and initial playable map. The transition sample is dominated by map loading, garbage collection, and save capture; it is not a representative steady-state performance benchmark.
+
+## First playable save snapshot
+
+The game wrote an Unreal `GVAS` save with class `/Script/AITycoon.DCTSaveGame` and engine marker `++UE5+Release-5.8`. The serialized property names expose a useful schema: `Money`, `Finance`, `ElapsedSeconds`, `XPMarks`, `Models`, `TutorialChainStep`, `Players`, `ParcelTray`, `Staff`, `Policy`, `Market`, `Cloud`, `Agi`, `Guide`, and `BuiltDefinitions`. The saved model list includes `OpenLlama Clone 8B` with an `Allround` focus. `BuiltDefinitions` includes `DA_Build_ParcelStation`. The tutorial log records `Welcome` opening and advancing from step 0 to step 1. Personal player-name data and the save payload itself are deliberately not copied into this repository.
 
 ## User-facing settings recovered from the live profile
 
@@ -46,16 +60,19 @@ The observed profile has tutorial guidance and hints enabled, full HUD labels, A
 | Target | Result | Confidence |
 |---|---|---|
 | Live executable launch | Confirmed responding process and game-created runtime log | High |
-| Main-menu map and garage location actor | Explicit identifiers in runtime log | High |
-| Input/action naming | `CableEdit.Deselect` observed once | High for the label; low for its full behavior |
+| Main-menu to playable-map transition | `L_MainMenu` → `L_Transition` → `L_StarterDatacenter`, level 1 | High |
+| Playable world state | One thing, zero cables in latest inspected sample | High for that sample |
+| Instrumented simulation/save/cable functions | `Infrastructure_Simulate`, `Infrastructure_UpdateIncidents`, `Save_*`, `CableTool_*`, `CableWallPass_Tick` | High for labels/timing; behavior not yet decompiled |
+| Input/action naming | `CableEdit.Deselect` observed | High for the label; low for its full behavior |
 | HUD/settings surface | Concrete serialized setting names and values | High |
-| Active construction loop | Not observed; log reports zero things and zero cables | Not established |
+| Save schema | GVAS property names, model entry, tutorial state and build-definition name | High for serialized names; partial value decoding |
+| Active construction/cabling loop | Playable map entered; no cables yet and only one thing recorded | Partially established |
 | Simulation formulas/balancing | No numeric gameplay samples yet | Not established |
 | Full UI layout and interaction flow | Settings names only; no validated game-frame capture | Not established |
 | 3D asset inventory | Map path observed, but no asset payload enumerated | Not established |
 
 ## Next live-session capture needed
 
-The next useful sample must be taken after entering an actual playable location and performing ordinary gameplay actions: place a rack/device, connect a cable, open a management panel, and advance simulation time. The telemetry log should then reveal non-zero world/cable counts, map/location changes, action labels, and any exposed simulation counters. A genuine game-window screenshot is still needed to document the visual UI and object appearance.
+The next useful sample should capture a populated playable state: place a rack/device, connect a cable, open a management panel, and advance simulation time. The telemetry log should then reveal increased world/cable counts, more action labels, and exposed simulation counters. A genuine game-window screenshot is still needed to document the visual UI and object appearance.
 
 No save data, account identifiers, crash-report identifiers, or proprietary asset payloads are copied into this repository.
