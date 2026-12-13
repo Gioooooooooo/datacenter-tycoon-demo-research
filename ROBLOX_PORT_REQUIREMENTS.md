@@ -23,6 +23,7 @@ This document separates confirmed game rules from missing values. It is a portin
 - A cooling tower increases the water main's available supply.
 - A CDU example is rated 90 kW and 45 L/min in a sealed loop.
 - An immersion-tank example is rated 600 kW and 300 L/min.
+- A further liquid-rack cooling-stage example is 35 kW and 17.5 L/min shared by downstream liquid racks.
 - A water softener supports automatic coolant changes for CDUs; some liquid-cooled equipment needs water and drain lines.
 - A coolant/water-related service network is distinct from ordinary power/network connections.
 
@@ -62,6 +63,16 @@ This document separates confirmed game rules from missing values. It is a portin
 - Saved AI model records track `Quality`, `Speed`, `Viral`, `Flop`, `Benchmark`, `FineTune`, and `TrainingTokens`, plus generation, tier, focus/alignment settings and trainer metadata.
 - Staff roles include researchers, developers, marketing, project managers, technicians, and ops management; their exact output/pay formulas remain unknown.
 - Ops management can accept cloud offers, switch rack groups, and sell mined coins according to player rules.
+
+### Automation and logistics
+
+- A bot hub requires power and network, then has machines explicitly assigned to it in its management window; the hub's drones service assigned machines side by side.
+- Bot jobs include blade swaps and supply runs. With blade swaps enabled, drones replace a failed mainframe blade with a healthy spare from the hub magazine and move the failed blade to a bin.
+- A replacement must match the failed blade's blueprint, or at minimum its role and size. The hub can maintain configurable spare quantities by blade size/kind.
+- With supply runs enabled, drones move faulty blades from the bin/floor/workbench to a supply shelf; technicians take faulty blades to a free workbench, repurchase the failed part, repair the blade and return it to a shelf.
+- Water softeners can automate coolant changes for CDUs/chillers and flushing of liquid-cooled racks, but only when the equipment has water and drain connections. Drones operate the valves; they do not carry coolant canisters.
+- An ops manager can accept cloud contracts, switch rack groups and sell mined coins according to player-defined rules.
+- Staff role descriptions: developers maintain AI-platform stability/features, marketing staff run campaigns, project managers keep products updated, researchers generate research points, technicians repair equipment/blades, and ops managers automate operations. Exact wages/productivity curves remain unknown.
 
 ## Roblox implementation modules
 

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "provenance": "Steam reference screenshot steam_10.jpg. These are visible item-card examples from a progression state, not a verified complete demo inventory.",
+  "workbenchExample": {"outputTokensPerSecond":4.7,"powerKW":1.0,"bladeSlotsUsed":0,"bladeSlotsTotal":5,"installedCPU":"EPYC 9965","selectedGPU":"RTX 4090"},
+  "parts": [
+    {"id":"GTX1080","type":"GPU","tokensPerSecond":3.0,"memoryGB":8,"price":400,"confidence":"Visible Steam UI item card"},
+    {"id":"RTX4070","type":"GPU","tokensPerSecond":6.0,"memoryGB":16,"price":1200,"confidence":"Visible Steam UI item card"},
+    {"id":"RTX4090","type":"GPU","tokensPerSecond":14.0,"memoryGB":32,"price":3500,"confidence":"Visible Steam UI item card"},
+    {"id":"A100","type":"GPU","tokensPerSecond":28.0,"memoryGB":64,"price":9000,"confidence":"Visible Steam UI item card"},
+    {"id":"H100","type":"GPU","tokensPerSecond":55.0,"memoryGB":128,"price":22000,"confidence":"Visible Steam UI item card"},
+    {"id":"EPYC 9965","type":"CPU","tokensPerSecond":null,"memoryGB":null,"price":null,"confidence":"Name visible in installed CPU slot; performance and price not visible"},
+    {"id":"RAM 1","type":"RAM","tokensPerSecond":null,"memoryGB":null,"price":null,"confidence":"Slot label visible; item specification not visible"},
+    {"id":"RAM 2","type":"RAM","tokensPerSecond":null,"memoryGB":null,"price":null,"confidence":"Slot label visible; item specification not visible"}
+  ],
+  "roles": ["Compute","Inference","Mining","Storage"],
+  "bladeRules": ["A basic rack needs a CPU, PSU, at least one GPU and RAM.","A documented blade layout uses 1 CPU, 2 GPUs and 2 RAM.","A larger documented blade layout uses 2 CPUs, 4 GPUs and 4 RAM.","A part is required for every occupied slot.","GPU blades can be flashed for Compute, Inference or Mining.","Storage blades hold drives.","Mainframes have eight blade bays.","A blade requires a free bay and is carried from the workbench to the mainframe."],
+  "unknowns": ["Complete CPU/RAM inventory","Part compatibility by chassis and role","Chassis variants and costs","Role multipliers","Power draw by part","Failure and replacement rules","Upgrade and unlock progression"]
+}

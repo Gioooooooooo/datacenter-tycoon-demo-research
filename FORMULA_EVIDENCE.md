@@ -24,12 +24,17 @@ This document extracts only explicit numeric rules and calculation descriptions 
 | AI platform | Users pay for each token used every minute. This revenue does not decay like product hype. The platform uses the company's best owned model; a better model attracts more users and earns more per token. | Token price, user growth, churn and stability functions |
 | Customer segments | Embedded text specifies token-price modifiers: developers **+12%**, big companies **+20%**, and governments/banks **+25%**. A separate government/bank help line also mentions **+60% users without marketing**. | Whether modifiers stack with other bonuses and their exact application order |
 | Business agents | Business-agent help text describes **+15% price**, **15% faster growth**, and **+60% users without marketing**. Keep this separate from the customer-segment modifiers until the stacking rules are observed. | Eligibility, cap, and compounding behavior |
+| Whole teams | A customer-segment string describes **+10% price** and **20% faster growth**. | Exact segment identity, eligibility and stacking |
+| Specialist market modifier | A separate string describes **+15% on AI platform and cloud contracts** and **−10% elsewhere**. | Trigger/segment identity and duration |
+| Launch-day segment | A string describes **+10% of launch-day value**, fewer loyal customers and faster revenue fade. | Segment identity and exact fade/retention curves |
+| Flopped update | Help text says a flopped update costs the product **10% revenue**. | Whether applied to current recurring revenue, total product value or a fixed period |
 | Model Lab | Training can be up to **2× faster**; between trainings, fine-tuning can raise best-model quality by up to **15%**. | Quality-to-price/throughput conversion |
 | Research | Each working researcher produces research points per second; Project AGI alignment consumes them. | Role productivity, upgrades, diminishing returns |
 
 ## Cooling and market
 
 - Water-fed coolers draw **0.5 L/min per kW of heat** from the main (explicit help text). Two equipment examples independently match this ratio: a CDU at **90 kW / 45 L/min** and an immersion tank at **600 kW / 300 L/min**.
+- A further liquid-rack stage example states **35 kW / 17.5 L/min** shared by the liquid racks behind it, matching the same 0.5 L/min per kW ratio.
 - The directly supported water-demand relationship is `waterLitresPerMinute = coolingHeatKW × 0.5` for the described water-fed coolers. It does not establish the cooling-efficiency or rack-temperature equation.
 - A cooling tower increases the water main's available supply. A clogged air filter reduces cooling and slows the rack. A water softener supports automatic coolant changes for CDUs; liquid-cooling equipment can require separate water and drain connections.
 - Cooling systems expose separate capacity, demand, supply, cost, route, and failure fields; exact failure thresholds and thermal simulation equations remain unknown.
@@ -45,14 +50,37 @@ This document extracts only explicit numeric rules and calculation descriptions 
 - A separate help string says offers, contracts, and their SLA wait while time is stopped.
 - Project AGI is described as four stages: data, training run, alignment research, and launch; after the finale, endless mode continues.
 
+## Staff and automation behavior
+
+- Researchers produce research points per second; Project AGI alignment consumes them.
+- Developers maintain AI-platform stability and build features/roadmap; low stability costs demand. Spare developer work can raise token price and unlock platform features.
+- Marketing staff run campaigns; project managers keep products updated; technicians repair equipment and blades; ops managers accept cloud contracts, switch rack groups and sell mined coins according to configured rules.
+- Bot hubs require power and network and use explicit machine assignments. Drones can swap failed mainframe blades and run supply logistics. Blade swaps require the same blueprint or matching role/size; supply runs move failed blades to shelves for technician repair and return healthy spares.
+- Drones can operate coolant valves for water-fed chillers/CDUs and flush liquid-cooled racks, but require water and drain connections.
+- These role/job descriptions establish behavior only. Hiring cost, wages, output, task speed, spare-stock policy and automation priority remain unknown.
+
 ## Infrastructure and hardware constraints
 
 - A rack only runs when switched on and supplied with **power, air/cooling, and network**.
 - A cable junction feeds up to **three** racks. Power strips split one input into **3, 5, or 8** outputs. Each strip/junction has a kW carrying limit; exceeding it slows downstream racks. The base and upgrade capacities remain unknown.
 - A network cable routed immediately beside a power cable increases network-loss frequency through interference. Network switches provide network fan-out.
 - A UPS between a generator and racks bridges generator breakdowns with its battery; every bridged second wears the battery.
+- A progression hint explicitly mentions a **30 kW UPS** bridging whole rows; this is an example tier/value, not proof that all UPS models are 30 kW.
 - Built-in token storage is **200,000 tokens**; storage racks add capacity. A storage rack requires a controller, PSU, drives, power, and network to contribute its capacity.
 - A mainframe holds **eight blades**, requires its own power line and network, and counts as **two racks** for projects in the described context.
+
+## Visual operating-point samples (Steam screenshots)
+
+These are values visibly displayed in specific screenshots, not full formulas or guaranteed demo defaults:
+
+- HV→MV transformer: **96.3 / 900 kW**, **99%** displayed efficiency (`steam_17.jpg`).
+- MV→LV transformer: **94.4 / 600 kW**, **98%** displayed efficiency (`steam_13.jpg`, `steam_19.jpg`).
+- Workbench GPU cards: GTX 1080 **3 tok/s / 8 GB / $400**; RTX 4070 **6 tok/s / 16 GB / $1,200**; RTX 4090 **14 tok/s / 32 GB / $3,500**; A100 **28 tok/s / 64 GB / $9,000**; H100 **55 tok/s / 128 GB / $22,000** (`steam_10.jpg`).
+- A displayed rack row shows **82.5 / 275 tok/s** and **3,200 / 3,500 W** with a **30%** throttle indicator (`steam_07.jpg`). This is an observed throttled state, not the overload curve.
+- One AI pod placement ghost displays **$75,000** (`steam_00.jpg`). This is a single UI example, not a verified demo default price.
+- A T6 mainframe screenshot shows **2,484 tok/s** and **1,863 tok/s** on two separate eight-bay units (`steam_11.jpg`). These are populated-state outputs, not base ratings.
+
+Keep these in `SCREENSHOT_OBSERVATIONS.json` and `HARDWARE_PART_CATALOG.json` as reference-state samples. Do not substitute them for missing DataAsset defaults or continuous simulation curves.
 
 ## Reproduction status
 

@@ -40,6 +40,8 @@ These names occur in help text or reflected native class strings, but no matchin
 - Reverse-osmosis / pure-water support for high-tier liquid cooling.
 - Mainframe (eight blade bays), blades, supply shelf, bot hub, technician workstation and cable junction.
 - Solar panels, vending machines, supply shelves and wall revenue board are mentioned in game-domain strings; only the vending machine has a matching build-data path in the current inventory.
+- `DA_Build_WallRevenueBoard` also occurs as a build-definition-style identifier in the string inventory, but its complete `/Game/DCT/Data/...` path was not among the 17 confirmed paths. Keep it as an additional candidate until its package reference is verified.
+- An **AI pod** is visibly selectable in the Steam placement screenshot (`steam_00.jpg`) at a displayed $75,000 price, but no corresponding `DA_Build_*` path was recovered. Treat it as a screenshot-confirmed buildable concept with unverified demo availability.
 
 ## Hardware and blade catalog clues
 

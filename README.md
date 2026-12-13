@@ -7,7 +7,7 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 - **Game:** DataCenter Tycoon — developer metadata identifies Baqu.
 - **Build:** Unreal Engine 5.8 Windows Shipping build (`++UE5+Release-5.8-CL-58210709`).
 - **Native executable:** 177,851,136-byte AMD64 PE32+ binary.
-- **Debug-symbol boundary:** executable references `AITycoonDemo-Win64-Shipping.pdb` (RSDS, age 1, GUID `ab677652-2a43-487b-d12a-b102081f0fb7`); that PDB is absent. Ghidra explicitly skipped PDB processing. A timed-out pass built 319,357 functions but found zero game-string cross-references; a memory/RIP-relative fallback has not yet recovered a confirmed call site. A separate optimized analysis pass remains active; no gameplay pseudocode has been recovered.
+- **Debug-symbol boundary:** executable references `AITycoonDemo-Win64-Shipping.pdb` (RSDS, age 1, GUID `ab677652-2a43-487b-d12a-b102081f0fb7`); that PDB is absent. Ghidra explicitly skipped PDB processing. A timed-out pass built 319,357 functions but found zero game-string cross-references; memory/RIP-relative fallbacks recovered no confirmed gameplay call sites. The optimized analysis pass remains active in `ConstantPropagationAnalyzer`; no gameplay pseudocode has been recovered.
 - **String evidence:** 6,913 unique matching game-domain strings were recovered from native PE sections. They expose names and help text for racks, compute roles, projects/products, cloud contracts/SLAs, reputation, mining, the AI platform, staff, cooling/power, automation, and Project AGI.
 - **Package evidence:** PAK and IoStore headers were inspected. A CUE4Parse-based UE5.8 probe identified the main PAK/IoStore containers as locked and requires the main AES key (GUID `00000000000000000000000000000000`). No key was guessed or searched for. The executable string scan identifies 36 unique `/Game/DCT/` object paths, including 17 build-data definitions and 14 meshes, but the package payload remains unmounted.
 - **Visual evidence:** one installed splash asset plus 23 official Steam-store screenshots are catalogued. Steam screenshots are external references, not captures from the installed demo session.
@@ -32,9 +32,15 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 | `DECOMPILATION_PROGRESS.md` | Live Ghidra headless analysis status and targeted export procedure |
 | `ASSET_PATH_INVENTORY.md` | 36 embedded `/Game/DCT/` asset path references grouped by type |
 | `BUILD_CATALOG.md` | 17 build-data asset names plus other help/reflection-identified equipment, with missing definition fields clearly marked |
+| `BUILD_CATALOG.json` | Machine-readable 17-row build catalog; unknown serialized fields remain `null` |
+| `HARDWARE_PART_CATALOG.md` / `.json` | Workbench assembly flow, blade roles and five GPU item-card examples |
 | `CONSTRUCTION_AND_CABLES.md` | Grid placement, move/upgrade/blueprint rules, cable tool workflow, distribution limits and a measured cable UI sample |
 | `GAMEPLAY_UI_REFERENCES.md` | Indexed Steam gameplay screens, UI patterns and Roblox-character scope decision |
+| `SCREENSHOT_OBSERVATIONS.json` | Machine-readable example values transcribed from selected Steam UI screenshots, explicitly marked as reference-state only |
+| `EQUIPMENT_VISUAL_REFERENCE.md` | Equipment-only modelling reference for racks, transformers, generators, cooling, cable trays and connectors |
 | `ROBLOX_PORT_REQUIREMENTS.md` | Evidence-backed gameplay rules and a Roblox module-by-module port specification |
+| `ROBLOX_IMPLEMENTATION_PLAN.md` | Multiplayer plot defaults, server-authoritative module contracts, data schemas, milestones and acceptance tests |
+| `DATA_GAPS_AND_OBSERVATION_PLAN.md` | Field-by-field extraction gaps, numeric formula gaps, live-session measurement procedure and access blockers |
 | `FUNCTION_TARGETS.md` | Static embedded function-name candidates and live runtime profiler labels for targeted decompilation |
 | `ghidra_scripts/` | Headless Ghidra scripts for slow-analyzer control, option inspection, and string-reference / RIP-relative function export |
 | `SAVE_SCHEMA.md` | Sanitized UE5.8 GVAS schema, finance ledger categories, AI model, mail, player-stat, tray, staff and progression records |
@@ -63,5 +69,5 @@ The included Python scripts use local installed binaries and standard PE/disasse
 
 ## Status
 
-The current milestone is **binary reconnaissance + save-schema extraction + system/formula extraction + build-catalog reconstruction + construction/cable rules + indexed gameplay UI references + Roblox port requirements**. The 17 build-data asset names and their categories are catalogued, but serialized prices, footprints, meshes, capacities and unlocks remain blocked by the locked IoStore payloads. Roblox characters replace the original people/mascots, so character-body extraction is out of scope. Ghidra analysis is still running in two isolated projects; no gameplay pseudocode has been exported yet. Populated live gameplay capture and function export remain open work items.
+The current milestone is **binary reconnaissance + save-schema extraction + system/formula extraction + build-catalog reconstruction + construction/cable rules + indexed gameplay UI references + Roblox implementation plan**. The 17 build-data asset names and their categories are catalogued in Markdown and JSON, but serialized prices, footprints, meshes, capacities and unlocks remain blocked by the locked IoStore payloads. Roblox characters replace the original people/mascots, so character-body extraction is out of scope. The optimized Ghidra analysis remains active; no gameplay pseudocode has been exported. A live gameplay window exists, but `PrintWindow` cannot capture its Unreal frame; official Steam imagery is catalogued separately. Populated live gameplay telemetry and function export remain open work items.
 
