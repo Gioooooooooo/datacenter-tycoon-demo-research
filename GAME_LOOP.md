@@ -103,4 +103,5 @@ Examples copied from the binary's embedded text include:
 
 ## Important caveat
 
-This is a behavioral reconstruction from embedded strings/localization/help text and is not a recovered source-code game loop. The native decompiler pass is still in progress. Exact tick order, formulas, state transitions, save behavior, and demo-vs-full-game feature availability require decompiled functions, parsed assets, or live tests.
+This is a behavioral reconstruction from embedded strings/localization/help text and is not a recovered source-code game loop. The first full Ghidra auto-analysis attempt timed out after 600 seconds. No game-specific gameplay function has yet been validated as decompiled pseudocode. Exact tick order, formulas, state transitions, save behavior, and demo-vs-full-game feature availability require a successful targeted decompiler pass, parsed assets, or live tests.
+

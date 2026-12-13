@@ -52,3 +52,4 @@ The included Python scripts use local installed binaries and standard PE/disasse
 ## Status
 
 The current milestone is **binary reconnaissance + game-system reconstruction + proof of decompilation limits**. Full native function analysis and Unreal asset enumeration remain open work items.
+
