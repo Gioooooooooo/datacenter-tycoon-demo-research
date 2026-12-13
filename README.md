@@ -31,6 +31,9 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 | `FORMULA_EVIDENCE.md` | Explicit numeric economy, SLA, cooling, pricing, research, and time-control rules recovered from help strings |
 | `DECOMPILATION_PROGRESS.md` | Live Ghidra headless analysis status and targeted export procedure |
 | `ASSET_PATH_INVENTORY.md` | 36 embedded `/Game/DCT/` asset path references grouped by type |
+| `BUILD_CATALOG.md` | 17 build-data asset names plus other help/reflection-identified equipment, with missing definition fields clearly marked |
+| `CONSTRUCTION_AND_CABLES.md` | Grid placement, move/upgrade/blueprint rules, cable tool workflow, distribution limits and a measured cable UI sample |
+| `GAMEPLAY_UI_REFERENCES.md` | Indexed Steam gameplay screens, UI patterns and Roblox-character scope decision |
 | `ROBLOX_PORT_REQUIREMENTS.md` | Evidence-backed gameplay rules and a Roblox module-by-module port specification |
 | `FUNCTION_TARGETS.md` | Static embedded function-name candidates and live runtime profiler labels for targeted decompilation |
 | `SAVE_SCHEMA.md` | Sanitized UE5.8 GVAS schema, finance ledger categories, AI model, mail, player-stat, tray, staff and progression records |
@@ -59,5 +62,5 @@ The included Python scripts use local installed binaries and standard PE/disasse
 
 ## Status
 
-The current milestone is **binary reconnaissance + system/formula extraction + live playable-map runtime observations + asset-path catalog + Roblox port requirements + targeted native decompilation in progress**. Full asset enumeration is blocked pending the required key; populated gameplay capture and decompiled function export remain open work items.
+The current milestone is **binary reconnaissance + save-schema extraction + system/formula extraction + build-catalog reconstruction + construction/cable rules + indexed gameplay UI references + Roblox port requirements**. The 17 build-data asset names and their categories are catalogued, but serialized prices, footprints, meshes, capacities and unlocks remain blocked by the locked IoStore payloads. Roblox characters replace the original people/mascots, so character-body extraction is out of scope. Ghidra analysis is still running in two isolated projects; no gameplay pseudocode has been exported yet. Populated live gameplay capture and function export remain open work items.
 

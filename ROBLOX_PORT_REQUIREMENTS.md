@@ -50,6 +50,9 @@ This document separates confirmed game rules from missing values. It is a portin
 - Coin-price events can cause a 40% drop followed by gradual recovery.
 - Loan repayment occurs each minute and takes at most half of revenue; pausing company time pauses repayment.
 - The game's save ledger separates per-minute totals into products, investor bonus, sales, power, cooling, hardware, construction, location, other, platform, marketing, supplies, staff, mining, and cloud. This is a confirmed accounting schema, not proof of the calculation behind each bucket.
+- Product launches/updates pay an upfront amount plus a recurring component that fades over a hype duration; loyal customers remain longer than launch hype. An update's impact rises as hype decays and reaches 100% when hype is fully gone. The exact curve and displayed thresholds are runtime parameters.
+- Mining UI defines net mining income as coin value per minute less the rack's allocated power and cooling costs. Cost allocation is not recovered.
+- Generator/cooler running costs are a base fee plus a per-kW-delivered charge, only while supplying a running rack. Distributors, hubs and solar panels are described as free to operate.
 
 ### Progression and staffing
 
@@ -78,6 +81,17 @@ This document separates confirmed game rules from missing values. It is a portin
 | `StaffService` | Hiring, role output, wages, mood and automation | Role identifiers found; complete behavior unknown |
 | `IncidentService` | Breakdowns, alerts, repairs, spares and downtime | Incident/alert profiler labels found; probability and severity curves unknown |
 | `SaveService` | Persist plot, buildings, cables, economy and progression | Save property names known; binary value decoding incomplete |
+
+## Quantitative rules ready to implement
+
+Keep the following as server-authoritative equations, with the unknown terms configurable:
+
+- Water demand for the described water-fed coolers: `litresPerMinute = heatKW × 0.5`.
+- SLA shortfall penalty: `contractPay × 0.02 × missedSLAPoints` (subject to unknown rounding/caps).
+- Generator/cooler operating cost: `baseFee + deliveredKW × ratePerKW` for the period in which a running rack is supplied; exact billing interval and allocation are unknown.
+- Mining net: `coinValuePerMinute − allocatedPowerCost − allocatedCoolingCost`.
+- Product income: upfront launch/update payment plus a hype-dependent recurring component; do not invent a linear fade curve.
+- AI platform income: usedTokensPerMinute × pricePerToken; user growth, churn, load stability and final token-price modifiers remain tunable.
 
 ## Exact build-definition paths found in executable strings
 
