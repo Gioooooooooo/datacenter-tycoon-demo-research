@@ -1,4 +1,4 @@
-﻿# Unreal game research project ignores
+# Unreal game research project ignores
 
 # Local game install / copied binaries
 *.exe
@@ -55,4 +55,11 @@ node_modules/
 
 ghidra_targeted_analysis.log
 ghidra_targeted_analysis.err
+ghidra_fast_analysis.log
+ghidra_fast_analysis.err
+ghidra_quick_analysis.log
+ghidra_quick_analysis.err
+ghidra_script_test*.log
 DECOMPILED_SAMPLES.c
+DECOMPILED_SAMPLES_FAST.c
+DECOMPILED_SAMPLES_QUICK.c

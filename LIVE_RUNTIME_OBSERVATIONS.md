@@ -41,6 +41,8 @@ The log contains hitch samples over 120 ms in both the menu and initial playable
 
 The game wrote an Unreal `GVAS` save with class `/Script/AITycoon.DCTSaveGame` and engine marker `++UE5+Release-5.8`. The serialized property names expose a useful schema: `Money`, `Finance`, `ElapsedSeconds`, `XPMarks`, `Models`, `TutorialChainStep`, `Players`, `ParcelTray`, `Staff`, `Policy`, `Market`, `Cloud`, `Agi`, `Guide`, and `BuiltDefinitions`. The saved model list includes `OpenLlama Clone 8B` with an `Allround` focus. `BuiltDefinitions` includes `DA_Build_ParcelStation`. The tutorial log records `Welcome` opening and advancing from step 0 to step 1. Personal player-name data and the save payload itself are deliberately not copied into this repository.
 
+The save was subsequently parsed with the UE5.8 property-tag layout. Its root has `Version`, `Info` (`DCTSaveInfo`), and `Data` (`DCTSaveData`). `DCTFinanceSaveData.History` is an array of per-minute records with separate product, investor bonus, sales, power, cooling, hardware, construction, location, other, platform, marketing, supplies, staff, mining, and cloud buckets. `DCTAIModel` records include quality, speed, viral, flop, benchmark, fine-tune and training-token fields. The schema is documented separately in `SAVE_SCHEMA.md`; no player-name, mail-body, or saved numeric values were exported.
+
 ## User-facing settings recovered from the live profile
 
 `%LOCALAPPDATA%\AITycoon\Saved\Config\Windows\GameUserSettings.ini` identifies the Unreal settings class as `/Script/AITycoon.DCTUserSettings` and exposes these setting groups:

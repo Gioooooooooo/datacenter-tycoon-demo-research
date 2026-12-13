@@ -1,5 +1,6 @@
 // Export a small, evidence-driven decompiler sample from functions that reference
 // project-specific game strings. This is approximate pseudocode, not original source.
+import ghidra.app.script.GhidraScript;
 import ghidra.app.decompiler.DecompInterface;
 import ghidra.app.decompiler.DecompileResults;
 import ghidra.program.model.listing.Data;
@@ -8,13 +9,14 @@ import ghidra.program.model.listing.Function;
 import ghidra.program.model.listing.FunctionIterator;
 import ghidra.program.model.listing.FunctionManager;
 import ghidra.program.model.symbol.Reference;
+import ghidra.program.model.symbol.ReferenceIterator;
 import java.io.File;
 import java.io.PrintWriter;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Locale;
 
-public class ExportGameFunctions extends ghidra.app.script.GhidraScript {
+public class ExportGameFunctions extends GhidraScript {
     @Override
     public void run() throws Exception {
         File outFile = new File("C:/Users/gio/DataCenterTycoon_Research/DataCenterTycoon_Research/DECOMPILED_SAMPLES.c");
@@ -23,7 +25,7 @@ public class ExportGameFunctions extends ghidra.app.script.GhidraScript {
         out.println("/* Program: " + currentProgram.getName() + " */\n");
         FunctionManager fm = currentProgram.getFunctionManager();
         Map<String, Function> chosen = new LinkedHashMap<>();
-        String[] keys = {"datacentercard", "datacentercell", "contractscard", "coolingcapacitykw", "coolingdemandkw", "coolingsupplykw", "coolingcostpersecond", "ai platform", "tokens/s", "racks rented", "automatic income", "research points", "model lab", "cloud contracts", "sla", "mainframe", "storage racks", "market events", "power", "cooling", "cabletool_tick", "cabletool_commit", "cabletool_computeaim", "cabletool_updatecandidates", "cabletool_updatedrag", "cabletool_updateselection", "cableroute_planautoroute", "cableroute_planmanualroute", "cableroute_findcellpath", "cablewallpass_tick", "coolingfactor", "coolinglimiter", "buildrackgrid", "buildgenerator", "researchpoints", "serverupgradebuildable", "tokenoverflowprice", "updatefloprevenueloss"};
+        String[] keys = {"datacentercard", "datacentercell", "contractscard", "coolingcapacitykw", "coolingdemandkw", "coolingsupplykw", "coolingcostpersecond", "ai platform", "tokens/s", "racks rented", "automatic income", "research points", "model lab", "cloud contracts", "sla", "mainframe", "storage racks", "market events", "power", "cooling", "cablelayout_tick", "cablelayout_updatelayout", "cableroute_buildgeometry", "cableroute_buildtube", "cableroute_planautoroute", "cableroute_planmanualroute", "cableroute_findcellpath", "cableroute_tickcomponent", "cabletool_tick", "cabletool_commit", "cabletool_computeaim", "cabletool_planandshowpreview", "cabletool_updatecandidates", "cabletool_updatedrag", "cabletool_updatedragreach", "cabletool_updatehighlight", "cabletool_updatehover", "cabletool_updatepending", "cabletool_updateselection", "cabletool_updatevisuals", "cablewallpass_tick", "coolingfactor", "coolinglimiter", "buildrackgrid", "buildgenerator", "researchpoints", "serverupgradebuildable", "tokenoverflowprice", "updatefloprevenueloss"};
         DataIterator it = currentProgram.getListing().getDefinedData(true);
         while (it.hasNext() && chosen.size() < 80 && !monitor.isCancelled()) {
             Data d = it.next();
@@ -34,8 +36,9 @@ public class ExportGameFunctions extends ghidra.app.script.GhidraScript {
             boolean match = false;
             for (String key : keys) { if (low.contains(key)) { match = true; break; } }
             if (!match) continue;
-            Reference[] refs = currentProgram.getReferenceManager().getReferencesTo(d.getAddress());
-            for (Reference ref : refs) {
+            ReferenceIterator refs = currentProgram.getReferenceManager().getReferencesTo(d.getAddress());
+            while (refs.hasNext()) {
+                Reference ref = refs.next();
                 Function f = fm.getFunctionContaining(ref.getFromAddress());
                 if (f != null && !f.isThunk()) {
                     chosen.put(f.getEntryPoint().toString(), f);

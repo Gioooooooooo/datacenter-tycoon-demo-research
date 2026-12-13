@@ -29,7 +29,8 @@ This document extracts only explicit numeric rules and calculation descriptions 
 
 ## Cooling and market
 
-- Water-fed coolers draw **0.5 L/min per kW of heat** from the main (explicit help text).
+- Water-fed coolers draw **0.5 L/min per kW of heat** from the main (explicit help text). Two equipment examples independently match this ratio: a CDU at **90 kW / 45 L/min** and an immersion tank at **600 kW / 300 L/min**.
+- A cooling tower increases the water main's available supply. A clogged air filter reduces cooling and slows the rack. A water softener supports automatic coolant changes for CDUs; liquid-cooling equipment can require separate water and drain connections.
 - Cooling systems expose separate capacity, demand, supply, cost, route, and failure fields; exact failure thresholds and thermal simulation equations remain unknown.
 - Market events occur every few minutes and temporarily change cloud pay, coin prices, or AI-platform demand.
 - One market-event description says coin prices drop by **40%** and recover slowly toward the end of the event; the exact recovery curve and event duration are not embedded in that sentence.
@@ -41,6 +42,15 @@ This document extracts only explicit numeric rules and calculation descriptions 
 - The time-stop description says money, projects, tokens, the AI platform, hype, breakdowns, and overdrive stop; building, cabling, and selling continue.
 - A separate help string says offers, contracts, and their SLA wait while time is stopped.
 - Project AGI is described as four stages: data, training run, alignment research, and launch; after the finale, endless mode continues.
+
+## Infrastructure and hardware constraints
+
+- A rack only runs when switched on and supplied with **power, air/cooling, and network**.
+- A cable junction feeds up to **three** racks. Power strips split one input into **3, 5, or 8** outputs. Each strip/junction has a kW carrying limit; exceeding it slows downstream racks. The base and upgrade capacities remain unknown.
+- A network cable routed immediately beside a power cable increases network-loss frequency through interference. Network switches provide network fan-out.
+- A UPS between a generator and racks bridges generator breakdowns with its battery; every bridged second wears the battery.
+- Built-in token storage is **200,000 tokens**; storage racks add capacity. A storage rack requires a controller, PSU, drives, power, and network to contribute its capacity.
+- A mainframe holds **eight blades**, requires its own power line and network, and counts as **two racks** for projects in the described context.
 
 ## Reproduction status
 

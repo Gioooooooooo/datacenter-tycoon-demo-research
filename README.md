@@ -7,9 +7,9 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 - **Game:** DataCenter Tycoon — developer metadata identifies Baqu.
 - **Build:** Unreal Engine 5.8 Windows Shipping build (`++UE5+Release-5.8-CL-58210709`).
 - **Native executable:** 177,851,136-byte AMD64 PE32+ binary.
-- **Debug-symbol boundary:** executable references `AITycoonDemo-Win64-Shipping.pdb` (RSDS, age 1, GUID `ab677652-2a43-487b-d12a-b102081f0fb7`); that PDB is absent. Ghidra explicitly skipped PDB processing. A full Ghidra analysis attempt hit its 600-second timeout.
+- **Debug-symbol boundary:** executable references `AITycoonDemo-Win64-Shipping.pdb` (RSDS, age 1, GUID `ab677652-2a43-487b-d12a-b102081f0fb7`); that PDB is absent. Ghidra explicitly skipped PDB processing. Two full/targeted analyses are still spending substantial time in analysis passes; no gameplay pseudocode export is confirmed.
 - **String evidence:** 6,913 unique matching game-domain strings were recovered from native PE sections. They expose names and help text for racks, compute roles, projects/products, cloud contracts/SLAs, reputation, mining, the AI platform, staff, cooling/power, automation, and Project AGI.
-- **Package evidence:** PAK and IoStore headers were inspected. The IoStore TOC exposes a 3,951 entry-count field and 9,504 compressed-block-count field; entries have not yet been enumerated.
+- **Package evidence:** PAK and IoStore headers were inspected. A CUE4Parse-based UE5.8 probe identified the main PAK/IoStore containers as locked and requires the main AES key (GUID `00000000000000000000000000000000`). No key was guessed or searched for. The executable string scan identifies 36 unique `/Game/DCT/` object paths, including 17 build-data definitions and 14 meshes, but the package payload remains unmounted.
 - **Visual evidence:** one installed splash asset plus 23 official Steam-store screenshots are catalogued. Steam screenshots are external references, not captures from the installed demo session.
 - **Live runtime evidence:** the running demo transitioned from `L_MainMenu` to playable `L_StarterDatacenter` (level 1). Its own hitch log exposes `Infrastructure_Simulate`, `Infrastructure_UpdateIncidents`, `CableTool_*`, and save-function profiling labels. The first playable sample reports one thing and zero cables; the GVAS save exposes model, finance, staff, market, cloud, AGI, tutorial, and build-definition fields.
 
@@ -30,6 +30,10 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 | `LIVE_RUNTIME_OBSERVATIONS.md` | Runtime map/location, action labels, hitch telemetry, and serialized user settings observed from the running demo |
 | `FORMULA_EVIDENCE.md` | Explicit numeric economy, SLA, cooling, pricing, research, and time-control rules recovered from help strings |
 | `DECOMPILATION_PROGRESS.md` | Live Ghidra headless analysis status and targeted export procedure |
+| `ASSET_PATH_INVENTORY.md` | 36 embedded `/Game/DCT/` asset path references grouped by type |
+| `ROBLOX_PORT_REQUIREMENTS.md` | Evidence-backed gameplay rules and a Roblox module-by-module port specification |
+| `FUNCTION_TARGETS.md` | Static embedded function-name candidates and live runtime profiler labels for targeted decompilation |
+| `SAVE_SCHEMA.md` | Sanitized UE5.8 GVAS schema, finance ledger categories, AI model, mail, player-stat, tray, staff and progression records |
 | `Screenshots/` | Installed splash and sourced Steam-store visual references |
 | `*.py` | Small local analysis scripts used to inspect PE metadata and extract strings |
 
@@ -39,7 +43,7 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 
 **Original C++ source:** no. The matching PDB is not shipped, source files are absent, and Ghidra's first full analysis timed out after 600 seconds. Decompiled output cannot restore original comments, source formatting, local names, macros/templates, or exact source structure. The current repository does not claim a full gameplay-function decompilation.
 
-**Blueprints and assets:** not yet. The installed build uses IoStore containers. Headers were inspected, but a compatible Unreal 5.8 TOC parser/extractor was not available in the environment. The `.sig` file alone is not proof of encryption; no keys were guessed and no DRM or encryption bypass was attempted. No `.uasset`/`.umap` extraction is claimed.
+**Blueprints and assets:** package payloads remain inaccessible without the main AES key identified by the CUE4Parse probe. The `.sig` file alone is not proof of encryption; no keys were guessed and no DRM or encryption bypass was attempted. The 36 executable-embedded object-path references are catalogued, but no `.uasset`/`.umap` extraction is claimed.
 
 **Gameplay behavior:** help/localization strings, a playable-map telemetry sample, and the first GVAS save schema support a more concrete reconstruction. Exact tick order, formulas, edge cases, and populated-session behavior remain unverified pending decompiled functions and further live samples.
 
@@ -55,5 +59,5 @@ The included Python scripts use local installed binaries and standard PE/disasse
 
 ## Status
 
-The current milestone is **binary reconnaissance + system/formula extraction + live playable-map runtime observations + targeted native decompilation in progress**. Populated gameplay capture and Unreal asset enumeration remain open work items.
+The current milestone is **binary reconnaissance + system/formula extraction + live playable-map runtime observations + asset-path catalog + Roblox port requirements + targeted native decompilation in progress**. Full asset enumeration is blocked pending the required key; populated gameplay capture and decompiled function export remain open work items.
 

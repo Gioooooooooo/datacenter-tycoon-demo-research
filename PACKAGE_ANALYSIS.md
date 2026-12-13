@@ -1,4 +1,4 @@
-﻿# Package Analysis
+# Package Analysis
 
 ## Containers observed
 
@@ -22,3 +22,11 @@
 ## Status and limitations
 
 The archive entries have not yet been listed or extracted. The PAK footer and IoStore header do not alone establish the encryption state of all content; `.sig` does not prove encryption. A matching UE 5.8 IoStore/Pak inspection tool was not installed in the game directory or PATH. No encryption key was sought or guessed. See `PACKAGE_HEADER_EVIDENCE.md` for raw observations.
+
+## CUE4Parse mount probe (2026-12-13)
+
+Installed the self-contained `uex` 0.1.0 CLI (built on CUE4Parse) outside the repository at `%LOCALAPPDATA%\uex-bin\uex.exe`. `uex setup detect` correctly identified the game root, `AITycoon\Content\Paks`, IoStore, and `GAME_UE5_8` from the executable's `++UE5+Release-5.8` marker. Downloaded the supported Oodle and zlib-ng native decompression libraries to `%APPDATA%\uex\natives`.
+
+`uex setup probe --paks ... --version GAME_UE5_8` returned `needs_aes`: zero archives mounted, two archives locked, and one required key GUID `00000000000000000000000000000000` (main key) for `AITycoon-Windows.utoc` and `AITycoon-Windows.pak`. No key was supplied, searched for, or guessed. As a result, the probe saw zero files/packages and could not test mappings or export assets. The `.usmap` mapping requirement remains untested until the container is legitimately unlocked. The two global container files were not reported as mounted by this probe.
+
+The executable string scan independently identifies 36 unique `/Game/DCT/` asset object paths, including 17 build-data definitions and 14 meshes; see `ASSET_PATH_INVENTORY.md`. These are path references only, not extracted package payloads.
