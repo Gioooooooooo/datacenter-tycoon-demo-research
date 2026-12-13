@@ -51,3 +51,8 @@ Thumbs.db
 .idea/
 node_modules/
 .venv/
+# Local Ghidra analysis output
+
+ghidra_targeted_analysis.log
+ghidra_targeted_analysis.err
+DECOMPILED_SAMPLES.c

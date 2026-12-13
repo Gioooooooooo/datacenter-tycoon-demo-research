@@ -1,0 +1,27 @@
+﻿# Targeted decompilation run — 2026-12-12
+
+## Active job
+
+A second Ghidra headless analysis was started against the already-imported Shipping executable using Ghidra 12.1.3:
+
+- Project: `C:\Users\gio\dc_tycoon_ghidra\DataCenterTycoon`
+- Executable: `AITycoonDemo-Win64-Shipping.exe`
+- Analysis timeout: 3,600 seconds (increased from the earlier 600-second attempt)
+- CPU limit: 4 workers
+- Post-analysis script: `ghidra_scripts/ExportGameFunctions.java`
+- Output target: `DECOMPILED_SAMPLES.c`
+- Process ID at launch: 36480 (Java)
+
+At the latest checkpoint, the Java process remained active, using approximately 1.08 GB of working memory and accumulating CPU time. The Ghidra application log still reports the missing matching PDB. No completed decompilation output has been written yet; the post-script runs only after the analysis stage completes.
+
+## Export strategy
+
+The post-script scans defined data for game-domain strings (e.g. `DatacenterCard`, `ContractsCard`, cooling fields, AI-platform and contract terms), finds code references to those data items, selects containing non-thunk functions, and asks Ghidra's decompiler for up to 30 C-like pseudocode bodies. The output is approximate decompiler output, not recovered original C++ source.
+
+## Validation still required
+
+- Confirm the analysis process exits successfully.
+- Confirm the Java post-script compiles and runs.
+- Confirm `DECOMPILED_SAMPLES.c` exists and contains emitted functions.
+- Inspect each selected function and distinguish gameplay functions from generic Unreal Engine/runtime code.
+- If full analysis again times out, use the partially analyzed database or a narrower, explicitly scoped function-selection pass rather than describing the whole executable as decompiled.
