@@ -62,3 +62,24 @@ Next decompilation pass should use a new project and the corrected `DisableSlowA
 - Expanded formula evidence with the product hype/update behavior, AI platform recurring token income, generator/cooler base-plus-per-kW operating cost and mining net-income relationship. Unknown curves and allocations remain explicitly unset.
 - The main asset package remains inaccessible to the current UEX probe (`needs_aes`). No body/character asset extraction will be pursued for the Roblox port; Roblox characters will be used instead.
 - Corrected `DisableSlowAnalyzers.java` after this run so future passes change only exact boolean analyzer-enable options and no longer try to write `false` into numeric timeout/threshold fields. The corrected script compiled successfully with JDK 21 (`-proc:none`); the already-running quick process uses the earlier pre-script version.
+
+## Updated checkpoint — 2026-12-13 03:00 UTC
+
+- Fast PID 37304 passed its configured 1,800-second analysis timeout. Ghidra reports `Disassemble Entry Points` consumed about 1,833 seconds and then invoked `ExportGameFunctionsFast.java`. The exporter is now actively running at line 33 while iterating defined data and references. `DECOMPILED_SAMPLES_FAST.c` has been created but remains 0 bytes because the script's `PrintWriter` has not been closed/flushed; this is not yet a completed export.
+- Quick PID 25220 remains in `HeadlessAnalyzer.analyzeProgram` after about 917 seconds elapsed and about 1,121 process CPU seconds. It has not reached its post-scripts. The log still has no `InspectAnalysisOptions` or `ExportGameFunctionsQuick` execution.
+- Both Java processes are still active and their project databases are preserved. Do not stop them while the fast exporter is working. Inspect the output only after the process finishes or the file grows and is flushed.
+
+## Updated checkpoint — 2026-12-13 03:07 UTC
+
+- Fast PID 37304 has now completed. Ghidra's `ExportGameFunctionsFast.java` post-script ran successfully, but it found **319,357** functions and **zero** defined-data references to the target game strings, so it emitted **zero** pseudocode functions. `DECOMPILED_SAMPLES_FAST.c` is a 320-byte metadata-only report, not a source-code recovery.
+- Ran `ExportGameFunctionsMemory.java` against the saved fast project with `-noanalysis`. It found 60 occurrences of the selected strings in `.rdata`/`.data`, but the existing project contains zero references to those addresses and therefore zero candidate functions. This confirms the fast timed-out analysis did not build useful cross-references; it is not evidence the strings are unreferenced in the original program.
+- Added `ExportGameFunctionsRIP.java`, which scans executable blocks for x64 RIP-relative `LEA`/`MOV` references to the located game strings, then validates/disassembles candidate call sites and decompiles containing functions. The script compiles with JDK 21 and is currently running against the saved fast project. Its output currently contains only the header; no result is claimed yet.
+- Quick PID 25220 remains in its isolated analysis pass; at the latest sample it had about 1,509 process CPU seconds and 1.3 GB working set. It has not yet reached the post-scripts.
+- Removed the previously tracked `ghidra_fast_analysis.log` from the Git index while retaining the local log; `.gitignore` now prevents the volatile analysis log from being re-added.
+
+## Updated checkpoint — 2026-12-13 03:08 UTC
+
+- The RIP-relative fallback completed. It located 60 game-string targets and 132 raw x64 RIP-relative `LEA`/`MOV` opcode patterns in executable blocks, but none validated as a reference to the target strings after disassembly. Result: 0 candidate functions and 0 pseudocode. The 132 count is a raw-pattern count, not 132 verified code references.
+- `DECOMPILED_SAMPLES_MEMORY.c` and `DECOMPILED_SAMPLES_RIP.c` are local diagnostic reports only and are now ignored by Git. Neither contains gameplay pseudocode.
+- Quick PID 25220 remains active in its isolated analysis; the latest process sample was about 1,546 CPU seconds and 1.27 GB working set. Its post-scripts have not run.
+- The current evidence-led gameplay port specification is therefore based on embedded help strings, the sanitized save schema, runtime profiler labels, asset-path names and official Steam reference screenshots—not recovered C++/Blueprint source.

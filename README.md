@@ -7,7 +7,7 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 - **Game:** DataCenter Tycoon — developer metadata identifies Baqu.
 - **Build:** Unreal Engine 5.8 Windows Shipping build (`++UE5+Release-5.8-CL-58210709`).
 - **Native executable:** 177,851,136-byte AMD64 PE32+ binary.
-- **Debug-symbol boundary:** executable references `AITycoonDemo-Win64-Shipping.pdb` (RSDS, age 1, GUID `ab677652-2a43-487b-d12a-b102081f0fb7`); that PDB is absent. Ghidra explicitly skipped PDB processing. Two full/targeted analyses are still spending substantial time in analysis passes; no gameplay pseudocode export is confirmed.
+- **Debug-symbol boundary:** executable references `AITycoonDemo-Win64-Shipping.pdb` (RSDS, age 1, GUID `ab677652-2a43-487b-d12a-b102081f0fb7`); that PDB is absent. Ghidra explicitly skipped PDB processing. A timed-out pass built 319,357 functions but found zero game-string cross-references; a memory/RIP-relative fallback has not yet recovered a confirmed call site. A separate optimized analysis pass remains active; no gameplay pseudocode has been recovered.
 - **String evidence:** 6,913 unique matching game-domain strings were recovered from native PE sections. They expose names and help text for racks, compute roles, projects/products, cloud contracts/SLAs, reputation, mining, the AI platform, staff, cooling/power, automation, and Project AGI.
 - **Package evidence:** PAK and IoStore headers were inspected. A CUE4Parse-based UE5.8 probe identified the main PAK/IoStore containers as locked and requires the main AES key (GUID `00000000000000000000000000000000`). No key was guessed or searched for. The executable string scan identifies 36 unique `/Game/DCT/` object paths, including 17 build-data definitions and 14 meshes, but the package payload remains unmounted.
 - **Visual evidence:** one installed splash asset plus 23 official Steam-store screenshots are catalogued. Steam screenshots are external references, not captures from the installed demo session.
@@ -36,6 +36,7 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 | `GAMEPLAY_UI_REFERENCES.md` | Indexed Steam gameplay screens, UI patterns and Roblox-character scope decision |
 | `ROBLOX_PORT_REQUIREMENTS.md` | Evidence-backed gameplay rules and a Roblox module-by-module port specification |
 | `FUNCTION_TARGETS.md` | Static embedded function-name candidates and live runtime profiler labels for targeted decompilation |
+| `ghidra_scripts/` | Headless Ghidra scripts for slow-analyzer control, option inspection, and string-reference / RIP-relative function export |
 | `SAVE_SCHEMA.md` | Sanitized UE5.8 GVAS schema, finance ledger categories, AI model, mail, player-stat, tray, staff and progression records |
 | `Screenshots/` | Installed splash and sourced Steam-store visual references |
 | `*.py` | Small local analysis scripts used to inspect PE metadata and extract strings |

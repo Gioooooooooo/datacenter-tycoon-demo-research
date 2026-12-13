@@ -33,6 +33,16 @@ The images in `Screenshots/Steam_Reference/` are Steam reference screenshots, no
 - Tutorial panel: numbered task, progress fraction and action prompt.
 - Incident panel: failed machine status and a step-by-step repair instruction.
 
+## Visible example values (reference-state only)
+
+- Rack detail (`steam_01.jpg`): T5 / Running, output 154 with a displayed `+19 tok/s`, power 2,006 W with `+450 W`, 8/10 hardware slots, Projects mode and RackPilot group. The panel also exposes the rack's current balance and a scrollable hardware list.
+- Early Agent Ops (`steam_02.jpg`): net +$214/min, 2k tokens with +6/s, compute 6/6, and a Garage Startup tutorial task at 3/13.
+- Advanced Agent Ops (`steam_05.jpg`): net +$22,637/min, 389.2k tokens with +3.8k/s, compute 3,850/3.8k, a balance readout and project-progress row.
+- Generator repair (`steam_07.jpg`): broken Diesel Generator status, move/sell controls, and a contextual repair task instructing the player to replace a blown fuse.
+- Workbench (`steam_10.jpg`): chassis/role/parts/build steps, output 4.7 tok/s, 1.0 kW, and five visible GPU options with token-rate/memory specs and prices.
+
+These are UI layout and formatting references from different progression states, not a coherent save snapshot. Do not use them as default balance values or as proof that all shown devices are in the demo's starter build.
+
 ## Character art decision
 
 The port will use Roblox player/NPC characters for people/mascots. The reference images are useful only as UI/layout and facility-equipment guidance. No Unreal character body, skeletal mesh, animation or player avatar asset needs to be extracted for the Roblox version.

@@ -22,7 +22,7 @@ These are named or described by embedded text. The live user profile also confir
 
 ## Models and meshes
 
-The binary contains identifiers including `CpuMesh` and other hardware/graphics metadata. Actual static/skeletal mesh package paths, vertex counts, materials, and previews remain unavailable until the IoStore asset index is parsed with compatible tooling.
+The binary contains identifiers including `CpuMesh` and 14 `/Game/DCT/Art/Meshes/SM_DCT_*` package-path references for cable clips/plugs/sockets, cable shelves, a battery pack, a power combiner, a supply shelf and cable core. These are path strings only; mesh geometry, vertex counts, materials, collision, LODs and previews remain unavailable until the IoStore payload can be mounted. See `ASSET_PATH_INVENTORY.md` for the exact path list.
 
 ## Screenshots
 
