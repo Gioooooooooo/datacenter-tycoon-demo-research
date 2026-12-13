@@ -23,7 +23,7 @@ public class ExportGameFunctions extends ghidra.app.script.GhidraScript {
         out.println("/* Program: " + currentProgram.getName() + " */\n");
         FunctionManager fm = currentProgram.getFunctionManager();
         Map<String, Function> chosen = new LinkedHashMap<>();
-        String[] keys = {"datacentercard", "datacentercell", "contractscard", "coolingcapacitykw", "coolingdemandkw", "coolingsupplykw", "coolingcostpersecond", "ai platform", "tokens/s", "racks rented", "automatic income", "research points", "model lab", "cloud contracts", "sla", "mainframe", "storage racks", "market events", "power", "cooling", "infrastructure_simulate", "infrastructure_updateincidents", "cabletool_tick", "cabletool_computeaim", "cablewallpass_tick", "save_savenow", "save_writeslotbytes", "save_captureworld"};
+        String[] keys = {"datacentercard", "datacentercell", "contractscard", "coolingcapacitykw", "coolingdemandkw", "coolingsupplykw", "coolingcostpersecond", "ai platform", "tokens/s", "racks rented", "automatic income", "research points", "model lab", "cloud contracts", "sla", "mainframe", "storage racks", "market events", "power", "cooling", "cabletool_tick", "cabletool_commit", "cabletool_computeaim", "cabletool_updatecandidates", "cabletool_updatedrag", "cabletool_updateselection", "cableroute_planautoroute", "cableroute_planmanualroute", "cableroute_findcellpath", "cablewallpass_tick", "coolingfactor", "coolinglimiter", "buildrackgrid", "buildgenerator", "researchpoints", "serverupgradebuildable", "tokenoverflowprice", "updatefloprevenueloss"};
         DataIterator it = currentProgram.getListing().getDefinedData(true);
         while (it.hasNext() && chosen.size() < 80 && !monitor.isCancelled()) {
             Data d = it.next();
