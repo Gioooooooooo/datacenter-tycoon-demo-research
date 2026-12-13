@@ -1,4 +1,4 @@
-﻿# DataCenter Tycoon Demo — Reverse-Engineering Research
+# DataCenter Tycoon Demo — Reverse-Engineering Research
 
 A reproducible, evidence-led analysis of the installed Windows demo build. This repository documents what can be established from the shipped executable, Unreal package headers, embedded game strings, and public Steam-store imagery. It deliberately distinguishes recovered evidence from inferred mechanics.
 
@@ -11,6 +11,7 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 - **String evidence:** 6,913 unique matching game-domain strings were recovered from native PE sections. They expose names and help text for racks, compute roles, projects/products, cloud contracts/SLAs, reputation, mining, the AI platform, staff, cooling/power, automation, and Project AGI.
 - **Package evidence:** PAK and IoStore headers were inspected. The IoStore TOC exposes a 3,951 entry-count field and 9,504 compressed-block-count field; entries have not yet been enumerated.
 - **Visual evidence:** one installed splash asset plus 23 official Steam-store screenshots are catalogued. Steam screenshots are external references, not captures from the installed demo session.
+- **Live runtime evidence:** the running demo's own `DCTHitches.log` confirms the main-menu map/location actor, startup asset paths, a cable-edit action label, and runtime HUD/settings fields. The inspected sample is still a zero-object/zero-cable main-menu session, not a gameplay capture.
 
 ## What is in this repository
 
@@ -26,6 +27,8 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 | `PACKAGE_ANALYSIS.md` / `PACKAGE_HEADER_EVIDENCE.md` | PAK/IoStore header observations and extraction status |
 | `ASSET_CATALOG.md` | Packaged asset inventory status and missing metadata |
 | `UI_AND_MODELS.md` | UI identifiers, visible screen concepts, mesh evidence, and screenshot status |
+| `LIVE_RUNTIME_OBSERVATIONS.md` | Runtime map/location, action labels, hitch telemetry, and serialized user settings observed from the running demo |
+| `FORMULA_EVIDENCE.md` | Explicit numeric economy, SLA, cooling, pricing, research, and time-control rules recovered from help strings |
 | `Screenshots/` | Installed splash and sourced Steam-store visual references |
 | `*.py` | Small local analysis scripts used to inspect PE metadata and extract strings |
 
@@ -37,7 +40,7 @@ A reproducible, evidence-led analysis of the installed Windows demo build. This 
 
 **Blueprints and assets:** not yet. The installed build uses IoStore containers. Headers were inspected, but a compatible Unreal 5.8 TOC parser/extractor was not available in the environment. The `.sig` file alone is not proof of encryption; no keys were guessed and no DRM or encryption bypass was attempted. No `.uasset`/`.umap` extraction is claimed.
 
-**Gameplay behavior:** help/localization strings support a detailed behavioral reconstruction, but exact tick order, formulas, edge cases, and demo feature reachability remain unverified without parsed assets or a working play session.
+**Gameplay behavior:** help/localization strings and a live main-menu telemetry log support a more concrete behavioral reconstruction. The current live sample has no placed objects or cables; exact tick order, formulas, edge cases, and populated-session behavior remain unverified.
 
 See `DECOMPILATION_LIMIT.md` for the detailed proof and `GAME_LOOP.md` for the reconstructed systems.
 
@@ -51,5 +54,5 @@ The included Python scripts use local installed binaries and standard PE/disasse
 
 ## Status
 
-The current milestone is **binary reconnaissance + game-system reconstruction + proof of decompilation limits**. Full native function analysis and Unreal asset enumeration remain open work items.
+The current milestone is **binary reconnaissance + game-system reconstruction + live main-menu runtime observations**. Full native function analysis, populated gameplay capture, and Unreal asset enumeration remain open work items.
 

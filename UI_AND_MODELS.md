@@ -1,4 +1,4 @@
-﻿# UI and Asset Evidence
+# UI and Asset Evidence
 
 ## Recovered project UI identifiers
 
@@ -18,7 +18,7 @@
 - Staff / company menu for ops manager, developers, researchers, marketing, and project managers.
 - Rack/hardware details for blade role, power, cooling, storage, and cabling.
 
-These are named or described by embedded text; the exact screen composition and navigation are not yet captured from a live session.
+These are named or described by embedded text. The live user profile also confirms audio, input, HUD, subtitle/accessibility, tutorial, AI-information, FOV, and graphics settings (see `LIVE_RUNTIME_OBSERVATIONS.md`). The exact screen composition and navigation are not yet captured from a valid game-frame image.
 
 ## Models and meshes
 
@@ -27,4 +27,4 @@ The binary contains identifiers including `CpuMesh` and other hardware/graphics 
 ## Screenshots
 
 - `Screenshots/Splash.png`: converted from the installed `AITycoon/Content/Splash/Splash.bmp` (640×320). This is the shipped splash image, not a gameplay screenshot.
-- No gameplay UI or 3D model screenshots have been captured. Attempts to launch the game through the bootstrapper, direct Shipping executable, and Steam app launch did not leave a game process running in the observed session.
+- The demo is now confirmed running and responsive, and its own telemetry log has been inspected. The current recorded state is the main menu with zero placed things and zero cables. A desktop capture attempt returned the ChatGPT desktop rather than game pixels, so no invalid image is labelled as a gameplay screenshot. No 3D model geometry or texture payload has been extracted yet.

@@ -1,4 +1,4 @@
-﻿# Systems and Mechanics Evidence
+# Systems and Mechanics Evidence
 
 This file collects concrete game-domain identifiers and help text recovered from the Shipping executable. It is evidence of terminology, UI labels, and documented mechanics, not a substitute for the original implementation.
 
@@ -59,6 +59,10 @@ The binary includes format strings exposing:
 - Income/expense per minute, automatic income, rewards, products.
 - Machine condition, storage-rack modules, network links, cable routes.
 - Tutorial, level-up, research, and upgrade mail counts.
+
+## Numeric mechanics extracted from help text
+
+The executable's help strings explicitly describe a 2% contract-pay penalty per SLA point missed, 2–5 minute offer expiry, a 1–5 star cloud reputation scale, hot spares from 3 stars, 0.5 L/min water per kW of cooler heat, and several customer-segment token-price modifiers. See `FORMULA_EVIDENCE.md` for the complete evidence table and unknown constants. These values are text evidence; they are not yet verified against live simulation output.
 
 ## Confidence boundary
 
