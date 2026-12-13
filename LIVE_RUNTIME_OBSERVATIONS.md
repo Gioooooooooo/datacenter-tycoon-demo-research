@@ -76,3 +76,7 @@ The observed profile has tutorial guidance and hints enabled, full HUD labels, A
 The next useful sample should capture a populated playable state: place a rack/device, connect a cable, open a management panel, and advance simulation time. The telemetry log should then reveal increased world/cable counts, more action labels, and exposed simulation counters. A genuine game-window screenshot is still needed to document the visual UI and object appearance.
 
 No save data, account identifiers, crash-report identifiers, or proprietary asset payloads are copied into this repository.
+
+### Later background-session sample (2026-12-13 02:09–02:15 UTC)
+
+The same process remained in `L_StarterDatacenter`, level 1, with `1 things` and `0 cables`. New background-marked hitch records ranged from 123 ms to 207 ms total frame time; the associated GPU timings ranged roughly 50–154 ms. Several records were also unmarked but still exceeded the configured 120 ms hitch threshold. These are sparse hitch-triggered samples, not a continuous frame-time trace, and the game was in a background state for many of them; they should not be treated as a controlled performance benchmark. No new player action or constructed object was recorded in this interval.
