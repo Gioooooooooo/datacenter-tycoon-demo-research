@@ -80,3 +80,7 @@ No save data, account identifiers, crash-report identifiers, or proprietary asse
 ### Later background-session sample (2026-12-13 02:09–02:15 UTC)
 
 The same process remained in `L_StarterDatacenter`, level 1, with `1 things` and `0 cables`. New background-marked hitch records ranged from 123 ms to 207 ms total frame time; the associated GPU timings ranged roughly 50–154 ms. Several records were also unmarked but still exceeded the configured 120 ms hitch threshold. These are sparse hitch-triggered samples, not a continuous frame-time trace, and the game was in a background state for many of them; they should not be treated as a controlled performance benchmark. No new player action or constructed object was recorded in this interval.
+
+### Later background-session sample (2026-12-13 02:27–02:28 UTC)
+
+Additional records still show `L_StarterDatacenter`, level 1, `1 things`, and `0 cables`. Hitch-triggered samples include 121–200 ms total frame times, with GPU timings varying substantially. One instrumented coverage sample names `Infrastructure_GetDeviceAlerts` at approximately 1.5 ms. The profiler label is evidence that an alert-query path ran; it does not establish alert rules or device-failure behavior. No construction or cable-edit action is recorded in this interval.
